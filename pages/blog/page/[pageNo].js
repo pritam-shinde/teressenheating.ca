@@ -109,13 +109,13 @@ const BlogPagination = ({ data, sidebarBlogs, category, currentPage, totalPages,
   return (
     <>
       <Head>
-        <title>{`Blog - Page ${currentPage} - Airlinx Heating`}</title>
+        <title>HVAC, Heating &amp; Cooling Advice Blogs - Airlinx Heating</title>
         <meta
           name='description'
-          content='Browse more HVAC articles, repair tips, heating advice, and air conditioning insights from the Airlinx Heating blog archive.'
+          content='Stay comfortable all year! Explore the Airlinx Heating blog for expert advice on furnace maintenance, AC energy savings, and troubleshooting tips.'
         />
         <meta name='robots' content='index, follow' />
-        <link rel='canonical' href={`https://airlinxheating.ca/blog/page/${currentPage}/`} />
+        <link rel='canonical' href='https://airlinxheating.ca/blog/' />
       </Head>
       <main>
         <BlogArchiveView
