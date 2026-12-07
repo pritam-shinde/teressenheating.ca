@@ -1119,8 +1119,21 @@ const HeatPumpRebatePage = () => {
                     <Typography className="para" sx={{ fontSize: '0.95rem !important', lineHeight: 1.75, mb: 1.5 }}>
                       Serving Vancouver, Burnaby, North Vancouver, West Vancouver, Coquitlam, Richmond, New Westminster, Port Moody, Pitt Meadows, Maple Ridge, White Rock and Tsawwassen.
                     </Typography>
-                    <Typography className="para" sx={{ fontSize: '0.88rem !important', fontStyle: 'italic', color: '#64748b', lineHeight: 1.7, m: 0 }}>
-                      Rebate information is based on publicly available Government of Canada program details and may change. Please confirm current requirements on Canada.ca before applying.
+                    <Typography className="para" sx={{ fontSize: '0.92rem !important', fontWeight: 700, color: 'var(--navy)', lineHeight: 1.7, mb: 1 }}>
+                      <strong>
+                        Rebate information is based on publicly available Government of Canada program details and may change. Please confirm current requirements on Canada.ca before applying.
+                      </strong>
+                    </Typography>
+                    <Typography className="para" sx={{ fontSize: '0.92rem !important', color: '#475569', lineHeight: 1.7, m: 0 }}>
+                      Source :{' '}
+                      <a
+                        href="https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: 'var(--blue)', fontWeight: 600, textDecoration: 'underline' }}
+                      >
+                        National Heat Pump Rebate
+                      </a>
                     </Typography>
                   </Box>
                 </Box>
