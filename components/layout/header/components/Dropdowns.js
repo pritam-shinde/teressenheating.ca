@@ -18,6 +18,7 @@ const Dropdowns = ({ menu, closeMobileMenu }) => {
                                 { id: "services-menu-1.1", link: "/fireplace/", text: "FIREPLACE" },
                                 { id: "services-menu-1.2", link: "/furnace/", text: "FURNACE" },
                                 { id: "services-menu-1.3", link: "/heat-pump/", text: "HEAT PUMP" },
+                                { id: "services-menu-1.4", link: "/heat-pump-rebate/", text: "HEAT PUMP REBATE" },
                             ]
                         },
                         {

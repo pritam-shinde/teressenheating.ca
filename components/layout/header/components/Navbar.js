@@ -87,6 +87,11 @@ const Navbar = () => {
                                   <a className="nav-link dropdown-item">Heat Pump</a>
                                 </Link>
                               </li>
+                              <li className="nav-item">
+                                <Link className='nav-link' legacyBehavior={true} href="/heat-pump-rebate/">
+                                  <a className="nav-link dropdown-item">Heat Pump Rebate</a>
+                                </Link>
+                              </li>
                             </ul>
                           </li>
                           <li className="nav-item dropdown dropdown-cooling">
