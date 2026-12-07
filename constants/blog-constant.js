@@ -20,6 +20,8 @@ export const blog_slugs = {
 
 export const blog_slugs_string = Object.keys(blog_slugs).join(",");
 
+export const BLOGS_PER_PAGE = 10;
+
 export const isAllowedBlogSlug = (slug) => {
     return Boolean(slug && blog_slugs[slug]);
 };
@@ -27,6 +29,34 @@ export const isAllowedBlogSlug = (slug) => {
 export const filterAllowedBlogs = (blogs) => {
     if (!Array.isArray(blogs)) return [];
     return blogs.filter((item) => item && item.slug && blog_slugs[item.slug]);
+};
+
+export const sortBlogsByDateDesc = (blogs) => {
+    if (!Array.isArray(blogs)) return [];
+    const seen = new Set();
+    const unique = [];
+    for (const item of blogs) {
+        if (item && item.slug && !seen.has(item.slug)) {
+            seen.add(item.slug);
+            unique.push(item);
+        }
+    }
+    return unique.sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
+};
+
+export const getPaginatedBlogs = (blogs, page = 1, perPage = BLOGS_PER_PAGE) => {
+    const sorted = sortBlogsByDateDesc(filterAllowedBlogs(blogs));
+    const totalPosts = sorted.length;
+    const totalPages = Math.max(1, Math.ceil(totalPosts / perPage));
+    const currentPage = Number.isInteger(page) && page >= 1 ? page : 1;
+    const start = (currentPage - 1) * perPage;
+    return {
+        allSortedPosts: sorted,
+        posts: sorted.slice(start, start + perPage),
+        totalPosts,
+        totalPages,
+        currentPage
+    };
 };
 
 export const sanitizePostSummary = (post) => {
@@ -54,7 +84,7 @@ export const sanitizePostSummary = (post) => {
 
 export const sanitizeSidebarBlogs = (blogs) => {
     if (!Array.isArray(blogs)) return [];
-    return filterAllowedBlogs(blogs).slice(0, 5).map(item => ({
+    return sortBlogsByDateDesc(filterAllowedBlogs(blogs)).slice(0, 5).map(item => ({
         id: item.id || null,
         date: item.date || '',
         slug: item.slug || '',
