@@ -44,7 +44,12 @@ const CommercialHVAC = () => {
     {
       id: 'faq-3',
       que: 'How often should commercial HVAC be serviced?',
-      ans: 'Twice a year suits most buildings, in spring before cooling season and in fall before heating season. Kitchens and heavily used spaces can need more. Regular visits catch worn parts before they cause a breakdown.',
+      ans: (
+        <>
+          <strong>Twice a year</strong> suits most buildings, in spring before cooling season and in fall before heating season. Kitchens and heavily used spaces can need more. Regular visits catch worn parts before they cause a breakdown.
+        </>
+      ),
+      schemaAns: 'Twice a year suits most buildings, in spring before cooling season and in fall before heating season. Kitchens and heavily used spaces can need more. Regular visits catch worn parts before they cause a breakdown.',
       list: null
     },
     {
@@ -80,7 +85,12 @@ const CommercialHVAC = () => {
     {
       id: 'faq-9',
       que: 'Do you offer scheduled maintenance plans?',
-      ans: 'Yes. We can set up visits twice a year, or on another schedule that suits your building, and give you a written report after each one.',
+      ans: (
+        <>
+          Yes. We can set up visits <strong>twice a year</strong>, or on another schedule that suits your building, and give you a written report after each one.
+        </>
+      ),
+      schemaAns: 'Yes. We can set up visits twice a year, or on another schedule that suits your building, and give you a written report after each one.',
       list: null
     },
     {
@@ -474,7 +484,7 @@ const CommercialHVAC = () => {
                       <Box
                         sx={{
                           height: '100%',
-                          p: { xs: 3, md: 3.5 },
+                          p: { xs: 2.5, md: 3, lg: 3.5 },
                           backgroundColor: '#ffffff',
                           borderRadius: '16px',
                           border: '1px solid #e2e8f0',
@@ -499,7 +509,8 @@ const CommercialHVAC = () => {
                             justifyContent: 'center',
                             backgroundColor: 'rgba(19, 148, 205, 0.08)',
                             color: 'var(--blue)',
-                            mb: 2
+                            mb: 2,
+                            flexShrink: 0
                           }}
                         >
                           <service.Icon sx={{ fontSize: 26 }} />
@@ -508,11 +519,15 @@ const CommercialHVAC = () => {
                           component="h3"
                           variant="h3"
                           sx={{
-                            fontSize: '1.2rem',
-                            fontWeight: 700,
+                            fontSize: { xs: '1.15rem !important', md: '1.1rem !important', lg: '1.2rem !important' },
+                            fontWeight: '700 !important',
                             color: 'var(--navy)',
-                            mb: 1.25,
-                            lineHeight: 1.35
+                            mb: 1.5,
+                            lineHeight: '1.35 !important',
+                            minHeight:
+                              idx < 3
+                                ? { xs: 'auto', sm: '3.1rem', md: '4.6rem', lg: '3.3rem' }
+                                : { xs: 'auto', sm: '3.1rem', md: '1.6rem' }
                           }}
                         >
                           {service.title}
@@ -701,7 +716,7 @@ const CommercialHVAC = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    Commercial equipment runs harder than a home system, and when it fails, you lose trading time as well as comfort. Regular commercial HVAC maintenance services are the cheapest way to avoid that. Most buildings do best with a visit twice a year, in spring before cooling season and in fall before heating season. Kitchens and heavily used spaces may need more.
+                    Commercial equipment runs harder than a home system, and when it fails, you lose trading time as well as comfort. Regular commercial HVAC maintenance services are the cheapest way to avoid that. Most buildings do best with a visit <strong style={{ color: 'var(--navy)' }}>twice a year</strong>, in spring before cooling season and in fall before heating season. Kitchens and heavily used spaces may need more.
                   </Typography>
                 </Box>
 
