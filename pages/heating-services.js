@@ -221,17 +221,29 @@ const HeatingService = () => {
   ]
 
   const federalRebatePoints = [
-    'Up to $10,000 for eligible households with below-median incomes',
-    '$2,000 for other eligible households',
-    'Expected to open in early 2027, and installs done from November 1, 2026, may qualify once it does',
+    <>
+      <strong style={{ color: 'var(--navy)' }}>Up to $10,000</strong> for eligible households with below-median incomes
+    </>,
+    <>
+      <strong style={{ color: 'var(--navy)' }}>$2,000</strong> for other eligible households
+    </>,
+    <>
+      Expected to <strong style={{ color: 'var(--navy)' }}>open in early 2027</strong>, and installs done from November 1, 2026, may qualify once it does
+    </>,
     "The heat pump has to be on the government's list of eligible models",
     'You can sign up for updates on the Canada.ca website.'
   ]
 
   const bcRebatePoints = [
-    'CleanBC Better Homes rebates, funded by the province with BC Hydro and FortisBC',
-    'FortisBC dual fuel rebates if you pair a heat pump with a gas furnace',
-    'Income-qualified programs that can cover heat pump upgrades at little or no cost for eligible households'
+    <>
+      <strong style={{ color: 'var(--navy)' }}>CleanBC Better Homes rebates</strong>, funded by the province with BC Hydro and FortisBC
+    </>,
+    <>
+      <strong style={{ color: 'var(--navy)' }}>FortisBC dual fuel rebates</strong> if you pair a heat pump with a gas furnace
+    </>,
+    <>
+      <strong style={{ color: 'var(--navy)' }}>Income-qualified programs</strong> that can cover heat pump upgrades at little or no cost for eligible households
+    </>
   ]
 
   const rebateQualifierPoints = [
@@ -443,13 +455,25 @@ const HeatingService = () => {
                   <SectionalHeading simpletext="Our Heating Services" variant="h2" />
                 </Box>
 
-                <Grid container spacing={3} alignItems="stretch">
+                <Grid
+                  container
+                  spacing={3}
+                  alignItems="stretch"
+                  sx={{
+                    '& .blueFilledBtn': {
+                      fontSize: { xs: '0.78rem !important', md: '0.72rem !important', lg: '0.82rem !important' },
+                      lineHeight: '1.35 !important',
+                      padding: { xs: '0.45rem 0.9rem !important', md: '0.4rem 0.8rem !important', lg: '0.5rem 1rem !important' },
+                      letterSpacing: { md: '0.01em !important', lg: '0.02857em' },
+                    },
+                  }}
+                >
                   {heatingCards.map((card, idx) => (
                     <Grid item xs={12} sm={6} md={4} key={idx}>
                       <Box
                         sx={{
                           height: '100%',
-                          p: { xs: 3, md: 3.5 },
+                          p: { xs: 3, md: 2.75, lg: 3.5 },
                           backgroundColor: '#ffffff',
                           borderRadius: '16px',
                           border: '1px solid #e2e8f0',
@@ -637,13 +661,13 @@ const HeatingService = () => {
                   Still not sure? Send us a photo of the unit or its label, and we&apos;ll identify it.
                 </Typography>
 
-                {/* Furnace, Boilers, Heat Pumps, Heating System Repair */}
+                {/* Furnace, Boilers, Heat Pumps */}
                 <Grid container spacing={3.5}>
-                  <Grid item xs={12} lg={6}>
+                  <Grid item xs={12} lg={4}>
                     <Box
                       sx={{
                         height: '100%',
-                        p: { xs: 3, sm: 4 },
+                        p: { xs: 3, sm: 3.5 },
                         backgroundColor: '#f8fafc',
                         borderRadius: '16px',
                         border: '1px solid #e2e8f0'
@@ -658,11 +682,11 @@ const HeatingService = () => {
                     </Box>
                   </Grid>
 
-                  <Grid item xs={12} lg={6}>
+                  <Grid item xs={12} lg={4}>
                     <Box
                       sx={{
                         height: '100%',
-                        p: { xs: 3, sm: 4 },
+                        p: { xs: 3, sm: 3.5 },
                         backgroundColor: '#f8fafc',
                         borderRadius: '16px',
                         border: '1px solid #e2e8f0'
@@ -697,11 +721,11 @@ const HeatingService = () => {
                     </Box>
                   </Grid>
 
-                  <Grid item xs={12} lg={6}>
+                  <Grid item xs={12} lg={4}>
                     <Box
                       sx={{
                         height: '100%',
-                        p: { xs: 3, sm: 4 },
+                        p: { xs: 3, sm: 3.5 },
                         backgroundColor: '#f8fafc',
                         borderRadius: '16px',
                         border: '1px solid #e2e8f0'
@@ -715,38 +739,6 @@ const HeatingService = () => {
                       </Typography>
                       <Typography className="para" sx={{ fontSize: '1rem !important', lineHeight: 1.8, m: 0 }}>
                         Already have one? A yearly heat pump service keeps it efficient. If yours has stopped, our heat pump repair service covers the usual faults: icing, no heat, noises and tripped breakers.
-                      </Typography>
-                    </Box>
-                  </Grid>
-
-                  <Grid item xs={12} lg={6}>
-                    <Box
-                      sx={{
-                        height: '100%',
-                        p: { xs: 3, sm: 4 },
-                        backgroundColor: '#f8fafc',
-                        borderRadius: '16px',
-                        border: '1px solid #e2e8f0'
-                      }}
-                    >
-                      <Typography variant="h3" sx={{ fontSize: '1.3rem', fontWeight: 700, color: 'var(--navy)', mb: 2 }}>
-                        Heating System Repair Service
-                      </Typography>
-                      <Typography className="para" sx={{ fontSize: '1rem !important', lineHeight: 1.8, mb: 2 }}>
-                        Not every problem is the furnace, boiler or heat pump. Our heating system repair service also covers the parts around them:
-                      </Typography>
-                      <Box sx={{ display: 'flex', flexDirection: 'column', gap: 1.25, mb: 2 }}>
-                        {heatingSystemRepairItems.map((item, idx) => (
-                          <Box key={idx} sx={{ display: 'flex', alignItems: 'flex-start', gap: 1.25 }}>
-                            <CheckCircleOutline sx={{ color: 'var(--blue)', fontSize: '1.25rem', mt: '3px', flexShrink: 0 }} />
-                            <Typography className="para" sx={{ fontSize: '0.96rem !important', lineHeight: 1.6, m: 0 }}>
-                              {item}
-                            </Typography>
-                          </Box>
-                        ))}
-                      </Box>
-                      <Typography className="para" sx={{ fontSize: '0.98rem !important', fontWeight: 600, color: 'var(--navy)', m: 0 }}>
-                        Call us with what you&apos;re seeing, and we&apos;ll tell you which service fits.
                       </Typography>
                     </Box>
                   </Grid>
@@ -886,7 +878,48 @@ const HeatingService = () => {
           </Container>
         </section>
 
-        {/* SECTION 5: Emergency Heating Service Across Vancouver, the Lower Mainland and the North Shore */}
+        {/* SECTION 5: Heating System Repair Service */}
+        <section className="py-md-5 py-4" style={{ backgroundColor: '#ffffff' }}>
+          <Container maxWidth="xxl">
+            <Grid container>
+              <Grid item xs={12} md={10} className="mx-auto">
+                <Box
+                  p={{ xs: 3, sm: 4, md: 5 }}
+                  sx={{
+                    backgroundColor: '#f8fafc',
+                    borderRadius: '16px',
+                    border: '1px solid #e2e8f0',
+                    borderTop: '5px solid var(--blue)'
+                  }}
+                >
+                  <Typography variant="h3" sx={{ fontSize: '1.45rem', fontWeight: 700, color: 'var(--navy)', mb: 2 }}>
+                    Heating System Repair Service
+                  </Typography>
+                  <Typography className="para" sx={{ fontSize: '1.05rem !important', lineHeight: 1.8, mb: 2.5 }}>
+                    Not every problem is the furnace, boiler or heat pump. Our heating system repair service also covers the parts around them:
+                  </Typography>
+                  <Grid container spacing={2} sx={{ mb: 2.5 }}>
+                    {heatingSystemRepairItems.map((item, idx) => (
+                      <Grid item xs={12} sm={6} key={idx}>
+                        <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: 1.25 }}>
+                          <CheckCircleOutline sx={{ color: 'var(--blue)', fontSize: '1.25rem', mt: '3px', flexShrink: 0 }} />
+                          <Typography className="para" sx={{ fontSize: '0.98rem !important', lineHeight: 1.65, m: 0 }}>
+                            {item}
+                          </Typography>
+                        </Box>
+                      </Grid>
+                    ))}
+                  </Grid>
+                  <Typography className="para" sx={{ fontSize: '1.02rem !important', fontWeight: 600, color: 'var(--navy)', m: 0 }}>
+                    Call us with what you&apos;re seeing, and we&apos;ll tell you which service fits.
+                  </Typography>
+                </Box>
+              </Grid>
+            </Grid>
+          </Container>
+        </section>
+
+        {/* SECTION 6: Emergency Heating Service Across Vancouver, the Lower Mainland and the North Shore */}
         <section className="py-md-5 py-4" style={{ backgroundColor: '#ffffff' }}>
           <Container maxWidth="xxl">
             <Grid container>
