@@ -33,7 +33,7 @@ const AirConditioningService = () => {
     "serviceType": "Air Conditioning Service",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fcooling.b9df0621.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fcooling.b9df0621.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/air-conditioning-service/",
@@ -106,8 +106,8 @@ const AirConditioningService = () => {
                               <Box>
                                 <Image
                                   src={Cooling}
-                                  alt="Air Conditioning Services by Airlinx Technician"
-                                  title='Air Conditioning Services by Airlinx Technician'
+                                  alt="Air Conditioning Services by Airlinx Heating, Cooling & Plumbing Ltd. Technician"
+                                  title='Air Conditioning Services by Airlinx Heating, Cooling & Plumbing Ltd. Technician'
                                   sizes="100vw"
                                   style={{
                                     width: "100%",
@@ -141,7 +141,7 @@ const AirConditioningService = () => {
                             </Grid>
                             <Grid item xs={12} className="m-0 pt-0">
                               <Box>
-                                <Typography className='para'> Airlinx heating and air conditioning location is independently owned and operated. So, you can trust us as your local expert. We will arrive at your home on time and work with your needs, budget, and preferences to make sure that you are satisfied with our work. We also value your time. So, if we do not arrive at your home when you expect, we will pay you back. With us, there is no more waiting around all day for getting the best HVAC technician at home.</Typography>
+                                <Typography className='para'> Airlinx Heating, Cooling &amp; Plumbing Ltd. location is independently owned and operated. So, you can trust us as your local expert. We will arrive at your home on time and work with your needs, budget, and preferences to make sure that you are satisfied with our work. We also value your time. So, if we do not arrive at your home when you expect, we will pay you back. With us, there is no more waiting around all day for getting the best HVAC technician at home.</Typography>
                               </Box>
                             </Grid>
                           </Grid>
@@ -151,7 +151,7 @@ const AirConditioningService = () => {
 
                     <section className='mt-md-5 mt-3'>
                       <Container maxWidth="xxl">
-                        <SectionalHeading simpletext="Airlinx Heating LTD: We provide superior air conditioning services" variant="h2" />
+                        <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd.: We provide superior air conditioning services" variant="h2" />
                         <Box mt={3}>
                           <Grid container>
                             <Grid item xs={12} md={6}>
@@ -178,8 +178,8 @@ const AirConditioningService = () => {
                     <section className='mt-md-3 mt-2'>
                       <Container maxWidth="xxl">
                         <Box>
-                          <SectionalHeading simpletext="Airlinx air conditioning repairs:" variant="h2" />
-                          <Typography className='para'>When it is hot and humid, everyone loves the sanctuary of a comfortable place. So, if your air cooler isn't functioning well, then call Airlinx air conditioning repair service. Whether it is heat pumps, Air conditioning systems, or thermostats, we fix everything. Our air conditioning experts are certified and have expert knowledge of home air conditioning services.</Typography>
+                          <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. air conditioning repairs:" variant="h2" />
+                          <Typography className='para'>When it is hot and humid, everyone loves the sanctuary of a comfortable place. So, if your air cooler isn't functioning well, then call Airlinx Heating, Cooling &amp; Plumbing Ltd. air conditioning repair service. Whether it is heat pumps, Air conditioning systems, or thermostats, we fix everything. Our air conditioning experts are certified and have expert knowledge of home air conditioning services.</Typography>
                         </Box>
                       </Container>
                     </section>
@@ -196,7 +196,7 @@ const AirConditioningService = () => {
                       <Container maxWidth="xxl">
                         <Box>
                           <SectionalHeading simpletext="When you need reliability, count on us:" variant="h2" />
-                          <Typography className='para'>At Airlinx heating ltd, we have built our entire business around the idea that our clients deserve the best treatment, starting with our trustworthy experts. In many circumstances, <a href="/">Airlinx heating ltd</a> is owned by experts who have been serving and building trust with their local community for years.
+                          <Typography className='para'>At Airlinx Heating, Cooling & Plumbing Ltd., we have built our entire business around the idea that our clients deserve the best treatment, starting with our trustworthy experts. In many circumstances, <a href="/">Airlinx Heating, Cooling &amp; Plumbing Ltd.</a> is owned by experts who have been serving and building trust with their local community for years.
                           </Typography>
                           <Typography className='para'>Our experts are licensed and qualified and receive regular training to stay updated with the latest developments and products. We want you to be happy and leave all your worries to us. This way, you can also be certain that we are accountable for providing you with high-level services on our visit.
                           </Typography>
@@ -218,7 +218,7 @@ const AirConditioningService = () => {
         <PopularService color='blue' />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
         <BrandSlider />
       </main>
     </>

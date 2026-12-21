@@ -54,7 +54,7 @@ const Arcoaire = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -83,7 +83,7 @@ const Arcoaire = () => {
                             <Box p={3} className="border--grey">
                               <Image
                                 src={BBB}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -228,7 +228,7 @@ const Arcoaire = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

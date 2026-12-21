@@ -31,7 +31,7 @@ const index = () => {
         <Facilities />
         <About />
         <Service />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="left" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="left" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="left" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="left" />
         <WhyChoose />
         <BrandSlider />
         <Appointment />

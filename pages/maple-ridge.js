@@ -24,7 +24,7 @@ const MapleRidge = () => {
     "serviceType": "Maple Ridge Furnace Heating & Air Conditioning Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fmaple-ridge.a55c4d0d.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fmaple-ridge.a55c4d0d.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/maple-ridge/",
@@ -105,8 +105,8 @@ const MapleRidge = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s Heating And Air Conditioning Services At Maple Ridge</Typography>
-                      <Typography className='para'>Airlinx&apos;s air conditioning services at Maple Ridge are one of the best services you can get. We have professional furnace installation services from <a href="/commercial-hvac/">certified HVAC</a> technicians near you. Our Technicians and installers are licensed professionals who look after everything. We are just a call away when you need those <a href="/furnace/">professional maple furnace heating</a> and air conditioning services. Our certified experts will reach you as soon as possible. We understand your problem and, help you with the best possible solutions.</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd. And Air Conditioning Services At Maple Ridge</Typography>
+                      <Typography className='para'>Airlinx Heating, Cooling & Plumbing Ltd.&apos;s air conditioning services at Maple Ridge are one of the best services you can get. We have professional furnace installation services from <a href="/commercial-hvac/">certified HVAC</a> technicians near you. Our Technicians and installers are licensed professionals who look after everything. We are just a call away when you need those <a href="/furnace/">professional maple furnace heating</a> and air conditioning services. Our certified experts will reach you as soon as possible. We understand your problem and, help you with the best possible solutions.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
                       </Box>
@@ -117,7 +117,7 @@ const MapleRidge = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -129,7 +129,7 @@ const MapleRidge = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

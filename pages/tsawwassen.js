@@ -25,7 +25,7 @@ const Tsawwasses = () => {
     "serviceType": "Tsawwassen Water Heater And Air Conditioning Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Ftsawwassen.2f87babe.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Ftsawwassen.2f87babe.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/tsawwassen/",
@@ -106,7 +106,7 @@ const Tsawwasses = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s water heater repair services in Tsawwassen will never leave you disappointed</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s water heater repair services in Tsawwassen will never leave you disappointed</Typography>
                       <Typography className='para'>We are a name for reliability, affordability, and quality. We have been considered one of the <Link href="/air-conditioning-service/">best air conditioning installation, maintenance, and repair service</Link> providers in Tsawwassen. We have a team of certified experts who look into the tune-up matters and also make sure that you are served with the best. We understand all your concerns and give you expert advice. We start addressing your concerns right from your first call till things are resolved in later stages. You simply have to leave all your worries on us and we will get it done as soon as possible.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -118,7 +118,7 @@ const Tsawwasses = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -130,7 +130,7 @@ const Tsawwasses = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

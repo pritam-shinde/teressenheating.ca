@@ -219,7 +219,7 @@ const HeatPumpRebatePage = () => {
     ],
     provider: {
       '@type': 'LocalBusiness',
-      name: 'Airlinx Heating & Air Conditioning',
+      name: 'Airlinx Heating, Cooling & Plumbing Ltd.',
       image: 'https://airlinxheating.ca/heat-pump-rebate/heat-pump-rebate-hero.webp',
       '@id': 'https://airlinxheating.ca/heat-pump-rebate/',
       url: 'https://airlinxheating.ca/heat-pump-rebate/',
@@ -321,7 +321,7 @@ const HeatPumpRebatePage = () => {
                         The new National Heat Pump Rebate could put $2,000 to $10,000 back in your pocket when you install an eligible heat pump. The online application portal is expected to open in early 2027, and installations completed from November 1, 2026, may already qualify.
                       </Typography>
                       <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                        If you are thinking about replacing an aging furnace, adding cooling, or switching away from oil, propane, or electric baseboards, this is a good time to plan. Airlinx Heating is a licensed Burnaby heating contractor with more than 10 years of experience. Below, we explain how this heat pump rebate works, what it takes to qualify, and what to do before your installation day.
+                        If you are thinking about replacing an aging furnace, adding cooling, or switching away from oil, propane, or electric baseboards, this is a good time to plan. Airlinx Heating, Cooling &amp; Plumbing Ltd. is a licensed Burnaby heating contractor with more than 10 years of experience. Below, we explain how this heat pump rebate works, what it takes to qualify, and what to do before your installation day.
                       </Typography>
                       <Box mt={3.5} sx={{ display: 'flex', flexWrap: 'wrap', gap: 2 }}>
                         <BlueFilledBtn navlink={true} btnlink="/contact-us/" btnTitle="Get a Free Quote" />
@@ -780,7 +780,7 @@ const HeatPumpRebatePage = () => {
                         ))}
                       </Box>
                       <Typography className="para" sx={{ mt: 2.25, fontWeight: 600, color: 'var(--navy)', fontSize: '0.98rem !important', lineHeight: 1.7 }}>
-                        At Airlinx, our written quotes and invoices are itemized, so you have what you need when it is time to apply.
+                        At Airlinx Heating, Cooling &amp; Plumbing Ltd., our written quotes and invoices are itemized, so you have what you need when it is time to apply.
                       </Typography>
                     </Box>
                   </Grid>
@@ -936,7 +936,7 @@ const HeatPumpRebatePage = () => {
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box mb={{ xs: 3, md: 4 }}>
                   <SectionalHeading
-                    simpletext="How Airlinx Heating Helps You Get the Most From the Rebate"
+                    simpletext="How Airlinx Heating, Cooling & Plumbing Ltd. Helps You Get the Most From the Rebate"
                     variant="h2"
                   />
                 </Box>
@@ -1114,7 +1114,7 @@ const HeatPumpRebatePage = () => {
                     }}
                   >
                     <Typography className="para" sx={{ fontWeight: 600, color: 'var(--navy)', fontSize: '0.98rem !important', mb: 1 }}>
-                      Airlinx Heating, 201-3701 Hastings St, Burnaby, BC V5C 2H6.
+                      Airlinx Heating, Cooling &amp; Plumbing Ltd., 201-3701 Hastings St, Burnaby, BC V5C 2H6.
                     </Typography>
                     <Typography className="para" sx={{ fontSize: '0.95rem !important', lineHeight: 1.75, mb: 1.5 }}>
                       Serving Vancouver, Burnaby, North Vancouver, West Vancouver, Coquitlam, Richmond, New Westminster, Port Moody, Pitt Meadows, Maple Ridge, White Rock and Tsawwassen.

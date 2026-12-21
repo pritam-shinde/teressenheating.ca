@@ -25,7 +25,7 @@ const WestVancouver = () => {
     "serviceType": "West Vancouver Heating And Cooling Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://heating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fwest-vancouver.d9d04a35.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fwest-vancouver.d9d04a35.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/west-vancouver/",
@@ -106,9 +106,9 @@ const WestVancouver = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s heating and air conditioning services in West Vancouver</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd. services in West Vancouver</Typography>
                       <Typography className='para'>Now get the best installation, tune-ups, repair, and replacement services for your Central <Link href="/heating-services/">home heating systems</Link> in West Vancouver and its nearby areas. </Typography>
-                      <Typography className='para'>We provide <a href="/furnace/">professional furnace installation services</a> from the certified HVAC technicians available near you. Airlinx&apos;s technicians and installers are licensed professionals who take care of everything. We have experts who assure comfort and happy living for you and your loved ones.</Typography>
+                      <Typography className='para'>We provide <a href="/furnace/">professional furnace installation services</a> from the certified HVAC technicians available near you. Airlinx Heating, Cooling & Plumbing Ltd.&apos;s technicians and installers are licensed professionals who take care of everything. We have experts who assure comfort and happy living for you and your loved ones.</Typography>
                       <Typography className='para'>We are one of the <Link href="/">best heating and cooling service experts</Link> in West Vancouver. So, if you are facing any issues with heating and cooling problems, you already know whom to call, right?</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -120,20 +120,20 @@ const WestVancouver = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
           <Container maxWidth="xxl">
             <Grid container>
               <Grid item xs={12} md={10} className="mx-auto">
-                <Typography className='para'>Airlinx&apos;s fast and affordable heating and cooling services are one of the reasons why people choose us. </Typography>
+                <Typography className='para'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s fast and affordable heating and cooling services are one of the reasons why people choose us. </Typography>
                 <Typography className='para'>Also, we provide installation, maintenance, and repairs of all models, furnaces, boilers, and heat pumps.</Typography>
               </Grid>
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

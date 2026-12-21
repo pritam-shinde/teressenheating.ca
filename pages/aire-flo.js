@@ -55,8 +55,8 @@ const AireFlo = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -220,7 +220,7 @@ const AireFlo = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

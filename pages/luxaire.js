@@ -29,7 +29,7 @@ const Luxair = () => {
     { id: "faq-5", que: "Why do Burnaby homeowners trust Airlinx for Luxaire HVAC services?", ans: "Our local HVAC specialists provide accurate diagnostics, professional installations, transparent recommendations, and dependable ongoing support to help keep Luxaire systems operating at their best.", list: null },
   ]
 
-  const ListArray = ["We have trained Luxaire HVAC experienced professionals.", "Our technicians are well-trained and skilled.", "We are the best Luxaire heating and installation service provider.", "Airlinx's Heating and Air conditioning services has been providing heating services proudly in the world."]
+  const ListArray = ["We have trained Luxaire HVAC experienced professionals.", "Our technicians are well-trained and skilled.", "We are the best Luxaire heating and installation service provider.", "Airlinx Heating, Cooling & Plumbing Ltd. and Air conditioning services has been providing heating services proudly in the world."]
   return (
     <>
       <Head>
@@ -54,8 +54,8 @@ const Luxair = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -130,7 +130,7 @@ const Luxair = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Airlinx&apos;s Luxaire product servicing is the best' list={true} ListArray={ListArray} />
+                      <BrandDetails title='Airlinx Heating, Cooling & Plumbing Ltd.&apos;s Luxaire product servicing is the best' list={true} ListArray={ListArray} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -266,7 +266,7 @@ const Luxair = () => {
         <FeaturedHeatingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
 
       </main>
     </>

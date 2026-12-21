@@ -318,7 +318,7 @@ const CommercialHVAC = () => {
     serviceType: 'Commercial HVAC Services',
     provider: {
       '@type': 'LocalBusiness',
-      name: 'Airlinx Heating & Air Conditioning',
+      name: 'Airlinx Heating, Cooling & Plumbing Ltd.',
       image: 'https://airlinxheating.ca/commercialHVAC/commercial-rooftop-service.webp',
       '@id': 'https://airlinxheating.ca/commercial-hvac/',
       url: 'https://airlinxheating.ca/commercial-hvac/',
@@ -422,7 +422,7 @@ const CommercialHVAC = () => {
                         >
                           <Image
                             src={CommercialRTUImg}
-                            alt="Airlinx technician servicing a rooftop HVAC unit on a commercial building"
+                            alt="Airlinx Heating, Cooling & Plumbing Ltd. technician servicing a rooftop HVAC unit on a commercial building"
                             title="Commercial Rooftop HVAC Service"
                             priority
                             style={{
@@ -441,7 +441,7 @@ const CommercialHVAC = () => {
                         <Typography className="para" sx={{ mt: 2, fontSize: '1.03rem !important', lineHeight: 1.8 }}>
                           When the heating or cooling fails in a shop, office or clinic, customers leave, and staff goes home.{' '}
                           <Link href="/" style={{ color: 'var(--blue)', fontWeight: 600, textDecoration: 'underline' }}>
-                            Airlinx Heating
+                            Airlinx Heating, Cooling &amp; Plumbing Ltd.
                           </Link>{' '}
                           provides commercial HVAC services for businesses and property managers across Vancouver, Burnaby, the North Shore and the rest of the Lower Mainland: scheduled maintenance, repairs, new installations and emergency calls at any hour.
                         </Typography>
@@ -674,7 +674,7 @@ const CommercialHVAC = () => {
             <Grid container>
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box mb={{ xs: 3, md: 4 }}>
-                  <SectionalHeading simpletext="Why Businesses Choose Airlinx" variant="h2" />
+                  <SectionalHeading simpletext="Why Businesses Choose Airlinx Heating, Cooling & Plumbing Ltd." variant="h2" />
                 </Box>
 
                 <Grid container spacing={2.5}>

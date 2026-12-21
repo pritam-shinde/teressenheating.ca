@@ -46,7 +46,7 @@ const RebatesAndPromotion = () => {
                   <Grid item xs={12} lg={8}>
                     <section>
                       <Container maxWidth="xxl">
-                        <Typography className='para'>To encourage the most comfortable means of heating and cooling your space, Airlinx services offer heating and cooling rebates. So, when you choose to install a furnace system with our team, you get an experienced dealer, products, and expert heating and cooling services. Our <Link href="/commercial-hvac/">HVAC rebate services</Link> are ideal for you and your family. </Typography>
+                        <Typography className='para'>To encourage the most comfortable means of heating and cooling your space, Airlinx Heating, Cooling &amp; Plumbing Ltd. services offer heating and cooling rebates. So, when you choose to install a furnace system with our team, you get an experienced dealer, products, and expert heating, cooling, and plumbing services. Our <Link href="/commercial-hvac/">HVAC rebate services</Link> are ideal for you and your family. </Typography>
                       </Container>
                     </section>
                     <section className='mt-md-3 mt-2 bg--grey'>
@@ -66,7 +66,7 @@ const RebatesAndPromotion = () => {
                     <section className='mt-md-3 mt-2'>
                       <Container maxWidth="xxl">
                         <Box>
-                          <SectionalHeading simpletext="What should you expect from Airlinx?" variant="h2" />
+                          <SectionalHeading simpletext="What should you expect from Airlinx Heating, Cooling & Plumbing Ltd.?" variant="h2" />
                           <List>
                             <ListItem>
                               <ListItemIcon>
@@ -106,7 +106,7 @@ const RebatesAndPromotion = () => {
         <PopularService color="red" />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
         <BrandSlider />
       </main>
     </>

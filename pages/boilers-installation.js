@@ -246,7 +246,7 @@ const BoilerInstallationPage = () => {
     serviceType: "Boiler Installation & Replacement",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/boilerInstallation/boilerInstallation.webp",
       telephone: "604-363-6622",
       priceRange: "$$$",
@@ -342,7 +342,7 @@ const BoilerInstallationPage = () => {
                         variant="h2"
                       />
                       <Typography className="para" sx={{ mt: 2.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                        Replacing a boiler is a big job, and who does it matters. Airlinx handles boiler installation for houses, townhomes and condos across Burnaby, Vancouver, the North Shore and the rest of the Lower Mainland. Our head office is in Burnaby, in the middle of Metro Vancouver, so our crews reach Richmond, Coquitlam and <Link href="/west-vancouver/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>West Vancouver</Link> as easily as they reach the house next door.
+                        Replacing a boiler is a big job, and who does it matters. Airlinx Heating, Cooling & Plumbing Ltd. handles boiler installation for houses, townhomes and condos across Burnaby, Vancouver, the North Shore and the rest of the Lower Mainland. Our head office is in Burnaby, in the middle of Metro Vancouver, so our crews reach Richmond, Coquitlam and <Link href="/west-vancouver/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>West Vancouver</Link> as easily as they reach the house next door.
                       </Typography>
                       <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                         We install new gas boilers, including high-efficiency condensing and combi models, and we replace old ones. A licensed gas fitter does the gas work, we pull the permit, and you get a written quote before anything starts. If you&apos;re looking for a licensed boiler installer in Burnaby, or an expert boiler installation company anywhere in the region, that&apos;s what we do.
@@ -373,8 +373,8 @@ const BoilerInstallationPage = () => {
                     >
                       <Image
                         src={Installation}
-                        alt="Airlinx technician installing a new gas boiler in a Metro Vancouver home"
-                        title="Airlinx technician installing a new gas boiler in a Metro Vancouver home"
+                        alt="Airlinx Heating, Cooling & Plumbing Ltd. technician installing a new gas boiler in a Metro Vancouver home"
+                        title="Airlinx Heating, Cooling & Plumbing Ltd. technician installing a new gas boiler in a Metro Vancouver home"
                         sizes="(max-width: 900px) 100vw, 560px"
                         style={{
                           width: "100%",
@@ -885,7 +885,7 @@ const BoilerInstallationPage = () => {
                       The gas side is regulated for good reason. We use licensed gas fitters, pull the permit and book the inspection, and we&apos;d ask you to check any installer&apos;s licence number before agreeing to the work. Once the new boiler is running, put a carbon monoxide alarm outside the bedrooms.
                     </Typography>
                     <Typography align="center" className="para" sx={{ mt: 1.5 }}>
-                      Airlinx has fitted heating equipment across Metro Vancouver for over two decades. Once your boiler is in, the same company does your <Link href="/boilers-maintenance/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>yearly maintenance</Link> and repairs, and the emergency line is answered daily. Call 604-363-6622.
+                      Airlinx Heating, Cooling & Plumbing Ltd. has fitted heating equipment across Metro Vancouver for over two decades. Once your boiler is in, the same company does your <Link href="/boilers-maintenance/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>yearly maintenance</Link> and repairs, and the emergency line is answered daily. Call 604-363-6622.
                     </Typography>
                   </Box>
                   <Box mt={4} className="d-flex justify-content-center">

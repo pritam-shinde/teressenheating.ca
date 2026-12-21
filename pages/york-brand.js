@@ -54,7 +54,7 @@ const YorkBrand = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -83,7 +83,7 @@ const YorkBrand = () => {
                             <Box p={3} className="border--grey">
                               <Image
                                 src={BBB}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -140,7 +140,7 @@ const YorkBrand = () => {
                 <Box>
                   <Box>
                     <SectionalHeading simpletext="Looking for repairing of York furnaces and air conditioners?" variant="h2" />
-                    <Typography className='para'>For Trane furnaces and air conditioners, Airlinx&apos;s HVAC services work the best. We help you with the best installation, repair, and <Link href="/boilers-maintenance/">maintenance services</Link>. Also, our specialists have a lot of expertise working with various brands. So, you get the best of everything with us.</Typography>
+                    <Typography className='para'>For Trane furnaces and air conditioners, Airlinx Heating, Cooling & Plumbing Ltd. services work the best. We help you with the best installation, repair, and <Link href="/boilers-maintenance/">maintenance services</Link>. Also, our specialists have a lot of expertise working with various brands. So, you get the best of everything with us.</Typography>
                   </Box>
                   <Box>
                     <SectionalHeading simpletext="Need a York Furnace and AC repair company with certification?" variant="h2" />
@@ -204,7 +204,7 @@ const YorkBrand = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quot" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quot" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

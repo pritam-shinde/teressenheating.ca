@@ -117,7 +117,7 @@ const FurnacePage = () => {
     serviceType: "Furnace Repair, Installation & Maintenance",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Ffurnace.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/furnace/",
       url: "https://airlinxheating.ca/furnace/",
@@ -302,7 +302,7 @@ const FurnacePage = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    Furnace quit on you? Airlinx handles furnace repair in Burnaby every day of the year, and yes, that includes the middle of a January night. We're a licensed, insured <Link href="/"> HVAC contractor Burnaby</Link>, and for 10 years we've been fixing, installing, and replacing furnaces across Metro Vancouver.
+                    Furnace quit on you? Airlinx Heating, Cooling & Plumbing Ltd. handles furnace repair in Burnaby every day of the year, and yes, that includes the middle of a January night. We're a licensed, insured <Link href="/"> HVAC contractor Burnaby</Link>, and for 10 years we've been fixing, installing, and replacing furnaces across Metro Vancouver.
                   </Typography>
                   <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                     Every technician who comes to your door has passed a background check and works on gas furnaces for a living. You get the price before we start. If your furnace can be saved, we&apos;ll fix it. If it can&apos;t, we&apos;ll show you why and talk through a furnace replacement, with no pressure to decide on the spot.
@@ -429,7 +429,7 @@ const FurnacePage = () => {
                   {/* Heading visible on screens smaller than lg */}
                   <Box sx={{ display: { xs: 'block', lg: 'none' }, mb: 3 }}>
                     <SectionalHeading
-                      simpletext="Why Choose Airlinx as Your Furnace Repair Technician in Burnaby?"
+                      simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. as Your Furnace Repair Technician in Burnaby?"
                       variant="h2"
                     />
                   </Box>
@@ -463,7 +463,7 @@ const FurnacePage = () => {
                         {/* Heading visible on large screens */}
                         <Box sx={{ display: { xs: 'none', lg: 'block' } }}>
                           <SectionalHeading
-                            simpletext="Why Choose Airlinx as Your Furnace Repair Technician in Burnaby?"
+                            simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. as Your Furnace Repair Technician in Burnaby?"
                             variant="h2"
                           />
                         </Box>

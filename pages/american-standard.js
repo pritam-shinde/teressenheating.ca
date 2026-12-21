@@ -28,7 +28,7 @@ const AmericanStandard = () => {
     { id: "faq-5", que: "Why choose Airlinx for American Standard HVAC services in Burnaby?", ans: "Our experienced local technicians provide expert American Standard installations, repairs, and maintenance with quality workmanship, honest recommendations, and dependable service for customers across Burnaby and surrounding areas.", list: null },
   ]
 
-  const ListArray = ["We have American standard furnace experienced professionals.", "We provide professional services at affordable pricing.", "We have insured and licensed products.", "American standard heating, maintenance, and repair services.", "Airlinx's heating and air conditioning services for all our clients who trust us."]
+  const ListArray = ["We have American standard furnace experienced professionals.", "We provide professional services at affordable pricing.", "We have insured and licensed products.", "American standard heating, maintenance, and repair services.", "Airlinx Heating, Cooling & Plumbing Ltd. services for all our clients who trust us."]
   return (
     <>
       <Head>
@@ -53,8 +53,8 @@ const AmericanStandard = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -129,7 +129,7 @@ const AmericanStandard = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Airlinx&apos;s American standard products and services' list={true} ListArray={ListArray} />
+                      <BrandDetails title='Airlinx Heating, Cooling & Plumbing Ltd.&apos;s American standard products and services' list={true} ListArray={ListArray} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -142,7 +142,7 @@ const AmericanStandard = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

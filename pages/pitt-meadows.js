@@ -25,7 +25,7 @@ const PittMeadows = () => {
     "serviceType": "Pitt Meadows Heating Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fpitt-meadows.90609843.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fpitt-meadows.90609843.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/pitt-meadows/",
@@ -106,7 +106,7 @@ const PittMeadows = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx Is One Of The Best Heating Services In Pitt Meadows That Takes Care Of Everything</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd. Is One Of The Best Heating Services In Pitt Meadows That Takes Care Of Everything</Typography>
                       <Typography className='para'>These days, many people are facing issues with furnace installation, maintenance, and repair services. And we understand your worries and concerns. So, whenever you have any issues related to <Link href="/furnace/">furnace installation, maintenance, and repair</Link>, we are a name. We make sure that everything is done on time so that you live a stress-free life. Our certified technicians are always there for you to look after everything. Our clients have always relied on us because they know that we will serve them with the best. You can also read our client reviews to know more about our services. At Pitt Meadows, we are one of the most renowned <Link href="/heating-services/">heating service providers</Link> who will never leave you disappointed.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -118,7 +118,7 @@ const PittMeadows = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -130,7 +130,7 @@ const PittMeadows = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

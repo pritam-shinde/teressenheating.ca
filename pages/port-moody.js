@@ -25,7 +25,7 @@ const PortMoody = () => {
     "serviceType": "Port Moody Air Conditioning And Heating Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fport-moody.75a6b7b0.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fport-moody.75a6b7b0.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/port-moody/",
@@ -106,7 +106,7 @@ const PortMoody = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx’s Air Conditioning Services At Port Moody Will Make Your Mood</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.’s Air Conditioning Services At Port Moody Will Make Your Mood</Typography>
                       <Typography className='para'>We understand that air conditioning and <Link href="/heating-services/">heating issues</Link> are big problems. And calling an expert who understands your problem solves half your matter. Hence, we are available <Link href="/emergency/">24*7*365 days</Link> to personally understand your problems and provide expert help. We are spontaneous with solutions and make sure that things are done as the top priority. So, call us whenever you need expert guidance and we promise to be there for you through all thick and thins.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -118,7 +118,7 @@ const PortMoody = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -130,7 +130,7 @@ const PortMoody = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

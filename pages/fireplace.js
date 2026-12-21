@@ -222,7 +222,7 @@ const FireplacePage = () => {
     serviceType: "Gas Fireplace Service, Repair & Installation",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Ffireplace.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/fireplace/",
       url: "https://airlinxheating.ca/fireplace/",
@@ -317,7 +317,7 @@ const FireplacePage = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    Won&apos;t the pilot stay lit? Glass gone cloudy? Thinking about a new gas fireplace for your home? Airlinx provides professional gas fireplace service, maintenance, repair and installation in Burnaby, Vancouver, the Lower Mainland and North Shore.
+                    Won&apos;t the pilot stay lit? Glass gone cloudy? Thinking about a new gas fireplace for your home? Airlinx Heating, Cooling &amp; Plumbing Ltd. provides professional gas fireplace service, maintenance, repair and installation in Burnaby, Vancouver, the Lower Mainland and North Shore.
                   </Typography>
                   <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                     From freestanding units and gas inserts to log sets and outdoor fireplaces, our licensed technicians serve homeowners throughout the region. Based in <Link href="/burnaby/">Burnaby</Link>, we&apos;ve worked on heating equipment across Metro Vancouver for more than 10 years.
@@ -611,7 +611,7 @@ const FireplacePage = () => {
                   {/* Mobile Heading */}
                   <Box sx={{ display: { xs: 'block', lg: 'none' }, mb: 3 }}>
                     <SectionalHeading
-                      simpletext="Why Choose Airlinx for Gas Fireplace Service?"
+                      simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. for Gas Fireplace Service?"
                       variant="h2"
                     />
                   </Box>
@@ -629,8 +629,8 @@ const FireplacePage = () => {
                       >
                         <Image
                           src={Fireplace}
-                          alt="Airlinx technician servicing a gas fireplace in a Burnaby home"
-                          title="Airlinx technician servicing a gas fireplace in a Burnaby home"
+                          alt="Airlinx Heating, Cooling & Plumbing Ltd. technician servicing a gas fireplace in a Burnaby home"
+                          title="Airlinx Heating, Cooling & Plumbing Ltd. technician servicing a gas fireplace in a Burnaby home"
                           sizes="100vw"
                           style={{
                             width: "100%",
@@ -646,7 +646,7 @@ const FireplacePage = () => {
                         {/* Desktop Heading */}
                         <Box sx={{ display: { xs: 'none', lg: 'block' } }}>
                           <SectionalHeading
-                            simpletext="Why Choose Airlinx for Gas Fireplace Service?"
+                            simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. for Gas Fireplace Service?"
                             variant="h2"
                           />
                         </Box>

@@ -34,7 +34,7 @@ const AirConditioningMaintenance = () => {
                         <Grid container>
                             <Grid item xs={12} md={10} className="mx-auto">
                                 <Box mt={5}>
-                                    <SectionalHeading simpletext="Airlinx AC Maintenance Services Are Always On-Point For You" variant="h2" />
+                                    <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. AC Maintenance Services Are Always On-Point For You" variant="h2" />
                                     <Typography className='para'>For over 20 years, we have been providing the best AC maintenance services to Vancouver homeowners. We are a locally-owned operated organization that is proud to be the only experts giving you the best services.</Typography>
                                 </Box>
                             </Grid>
@@ -147,7 +147,7 @@ const AirConditioningMaintenance = () => {
                 <PopularService color="blue" />
                 <HighlySkilled />
                 <Testimonial />
-                <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+                <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
             </main>
         </>
     );

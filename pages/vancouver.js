@@ -26,7 +26,7 @@ const Vancouver = () => {
     "serviceType": "Heating Services Vancouver",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://heating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fvancouver.80604495.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fvancouver.80604495.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/vancouver/",
@@ -111,8 +111,8 @@ const Vancouver = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s 24*7 heating services in Vancouver offer you a stress-free living</Typography>
-                      <Typography className='para'>Airlinx&apos;s heating and <a href="/blog/what-to-know-before-hiring-a-company-for-air-conditioning-maintenance-services-in-canada/">air conditioning services in Vancouver</a> are probably one of the best services you will get in the Vancouver area. Installation and replacement for central <Link href="/heating-services/">home heating systems</Link>, installation, repairs, and tune-ups are one of the best things that can happen to our clients.</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s 24*7 heating services in Vancouver offer you a stress-free living</Typography>
+                      <Typography className='para'>Airlinx Heating, Cooling & Plumbing Ltd. and <a href="/blog/what-to-know-before-hiring-a-company-for-air-conditioning-maintenance-services-in-canada/">air conditioning services in Vancouver</a> are probably one of the best services you will get in the Vancouver area. Installation and replacement for central <Link href="/heating-services/">home heating systems</Link>, installation, repairs, and tune-ups are one of the best things that can happen to our clients.</Typography>
                       <Typography className='para'>We provide <a href="/furnace/">professional furnace installation</a> from certified HVAC technicians near you, 24*7. We are the only <a href="/commercial-hvac/">HVAC suppliers in Vancouver</a> you can easily count on. Our heating services in Vancouver are undoubtedly the best. With great services, quick assistance, and timely help you can always lead a happy life.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -124,10 +124,10 @@ const Vancouver = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="What makes Airlinx different?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="What makes Airlinx Heating, Cooling & Plumbing Ltd. different?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

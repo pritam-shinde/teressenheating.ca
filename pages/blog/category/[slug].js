@@ -7,7 +7,7 @@ import Banner from '../../../public/blog/blog.webp'
 import { BlogCommonSidebar, CommonBanner, BlueFilledBtn, GreyFilledBtn } from '../../../components/components'
 import { Box, Container, Grid, Card, CardContent, CardMedia, Typography } from '@mui/material'
 import Styles from '../../../styles/Blog.module.css'
-import { filterAllowedBlogs, blog_slugs_string, sanitizeSidebarBlogs } from '../../../constants/blog-constant'
+import { filterAllowedBlogs, blog_slugs_string, sanitizePostSummary, sanitizeSidebarBlogs } from '../../../constants/blog-constant'
 import fallbackBlogs from '../../../constants/fallback-blogs.json'
 
 
@@ -65,7 +65,7 @@ const SingleCategory = ({ data, sidebarBlogs = [], category = [] }) => {
 
     const fetchBlogs = async (id) => {
         const posts = await wp.posts().embed().param({ categories: [id] }).perPage(99).page(1).get()
-        setBlogs(filterAllowedBlogs(posts))
+        setBlogs(filterAllowedBlogs(posts).map(sanitizePostSummary))
     }
 
     useEffect(() => {

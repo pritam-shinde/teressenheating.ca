@@ -48,7 +48,7 @@ const FaqAndForm = ({
                           <SectionalHeading variant={addressVariant} align={addresstitleAlign} simpletext={addressSimpleTitle} />
                         ) : null}
                         <Box mt={3}>
-                          <Typography variant='h3'>Airlinx Heating & Air Conditioning</Typography>
+                          <Typography variant='h3'>Airlinx Heating, Cooling &amp; Plumbing Ltd.</Typography>
                           <Box mt={3}>
                             <List>
                               {[
@@ -69,7 +69,7 @@ const FaqAndForm = ({
                         <a href="https://www.google.com/maps/place/3701+Hastings+St+Ste+201,+Burnaby,+BC+V5C+2H6,+Canada" target="_blank" rel="noreferrer">
                           <Box style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', zIndex: 10, cursor: 'pointer' }}></Box>
                           <iframe
-                            title='Google Maps Location of Airlinx Heating & Air Conditioning'
+                            title='Google Maps Location of Airlinx Heating, Cooling & Plumbing Ltd.'
                             src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3229.6859770496226!2d-123.02220399999999!3d49.281569999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x548670c55ab2981b%3A0x1c3dfe02e4635069!2s3701%20Hastings%20St%20Ste%20201%2C%20Burnaby%2C%20BC%20V5C%202H6%2C%20Canada!5e1!3m2!1sen!2sin!4v1787116886968!5m2!1sen!2sin'
                             width='100%'
                             height='300px'
@@ -164,7 +164,7 @@ const FaqAndForm = ({
                             <a href="https://www.google.com/maps/place/3701+Hastings+St+Ste+201,+Burnaby,+BC+V5C+2H6,+Canada" target="_blank" rel="noreferrer">
                               <Box style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', zIndex: 10, cursor: 'pointer' }}></Box>
                               <iframe
-                                title='Google Maps Location of Airlinx Furnace Heating & Air Conditioning HVAC'
+                                title='Google Maps Location of Airlinx Heating, Cooling & Plumbing Ltd.'
                                 src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3229.6859770496226!2d-123.02220399999999!3d49.281569999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x548670c55ab2981b%3A0x1c3dfe02e4635069!2s3701%20Hastings%20St%20Ste%20201%2C%20Burnaby%2C%20BC%20V5C%202H6%2C%20Canada!5e1!3m2!1sen!2sin!4v1787116886968!5m2!1sen!2sin'
                                 width='100%'
                                 height='300px'

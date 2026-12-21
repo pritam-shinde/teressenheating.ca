@@ -121,7 +121,7 @@ const FinancingOption = () => {
                     </section>
                     <section className='mt-md-5 mt-3'>
                       <Container maxWidth="xxl">
-                        <SectionalHeading simpletext="What to expect from Airlinx?" variant="h2" align="left" />
+                        <SectionalHeading simpletext="What to expect from Airlinx Heating, Cooling & Plumbing Ltd.?" variant="h2" align="left" />
                         <List>
                           <ListItem>
                             <ListItemIcon>
@@ -175,7 +175,7 @@ const FinancingOption = () => {
                               <ListItemText primary={<strong>Our service for all brands</strong>} secondary={<>We do services for all brands like Rheem, <a href="/goodman/">Goodman</a>, Carrier, Lennox, and Trane.</>} />
                             </ListItem>
                           </List>
-                          <Typography className='para'>Airlinx <a href="/furnace/">professional furnace installation services</a> are fast and affordable. You can call us 24*7 to service all your major brands. We are a one-stop destination for your <Link href="/furnace/">professional furnace installation services</Link> that take care of everything without any hidden charges. All our technicians and installers are well-groomed and provide you with the best competitor price match guarantee.</Typography>
+                          <Typography className='para'>Airlinx Heating, Cooling &amp; Plumbing Ltd. <a href="/furnace/">professional furnace installation services</a> are fast and affordable. You can call us 24*7 to service all your major brands. We are a one-stop destination for your <Link href="/furnace/">professional furnace installation services</Link> that take care of everything without any hidden charges. All our technicians and installers are well-groomed and provide you with the best competitor price match guarantee.</Typography>
                         </Box>
                       </Container>
                     </section>
@@ -194,7 +194,7 @@ const FinancingOption = () => {
         <PopularService color="red" />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
         <BrandSlider />
       </main>
     </>

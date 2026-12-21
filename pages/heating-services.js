@@ -291,7 +291,7 @@ const HeatingService = () => {
     serviceType: 'Heating Services',
     provider: {
       '@type': 'LocalBusiness',
-      name: 'Airlinx Heating & Air Conditioning',
+      name: 'Airlinx Heating, Cooling & Plumbing Ltd.',
       image: 'https://airlinxheating.ca/heating-service/heating-service-home.webp',
       '@id': 'https://airlinxheating.ca/heating-services/',
       url: 'https://airlinxheating.ca/heating-services/',
@@ -395,7 +395,7 @@ const HeatingService = () => {
                         >
                           <Image
                             src={HeatingHomeImg}
-                            alt="Airlinx technician providing heating service in a Metro Vancouver home"
+                            alt="Airlinx Heating, Cooling & Plumbing Ltd. technician providing heating service in a Metro Vancouver home"
                             title="Residential Heating Service Inspection"
                             priority
                             style={{
@@ -412,7 +412,7 @@ const HeatingService = () => {
                           variant="h2"
                         />
                         <Typography className="para" sx={{ mt: 2, fontSize: '1.03rem !important', lineHeight: 1.8 }}>
-                          When the heat is off, you want one number to call. Airlinx Heating provides heating service for homes and businesses across{' '}
+                          When the heat is off, you want one number to call. Airlinx Heating, Cooling &amp; Plumbing Ltd. provides heating service for homes and businesses across{' '}
                           <Link href="/vancouver/" style={{ color: 'var(--blue)', fontWeight: 600, textDecoration: 'underline' }}>
                             Vancouver
                           </Link>

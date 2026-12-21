@@ -42,7 +42,7 @@ const LennoxHVAC = () => {
           "serviceType": "Lennox HVAC ",
           "provider": {
             "@type": "LocalBusiness",
-            "name": "Airlinx Heating & Air Conditioning",
+            "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
           "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fdlsc-family-new.821e9b16.webp&w=1920&q=75",
           "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fdlsc-family-new.821e9b16.webp&w=1920&q=75",
           "url": "https://airlinxheating.ca/lennox-hvac/",
@@ -122,7 +122,7 @@ const LennoxHVAC = () => {
                     <section className='mt-md-3 mt-2 bg--grey'>
                       <Container maxWidth="xxl">
                         <Box p={3}>
-                          <SectionalHeading simpletext="Airlinx is one of the top-rated companies that specialize in Lennox products installation and services" variant="h2" align={width > 600 ? 'left' : 'center'} />
+                          <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. is one of the top-rated companies that specialize in Lennox products installation and services" variant="h2" align={width > 600 ? 'left' : 'center'} />
                           <Typography className='para'>So, when you are looking for someone who has <a href="/commercial-hvac/">HVAC experience</a>, it is crucial to find the one who will work hard until your satisfaction is assured. With the right experts available, we make sure that there are no delays in your work. We are here to <Link href="/emergency/">assist you 24*7</Link> to ensure you with optimal indoor air quality by helping you with equipment that is maintained regularly as per the manufacturer&apos;s recommendations. Also, these systems help you ensure protection from potential malfunctions resulting due to dirt buildup. This leads to not only increasing energy bills but also safety hazards such as carbon monoxide poisoning if left just like that.</Typography>
                           <Typography className='para'>Now, installing a new heating and <a href="/air-conditioning-service/">cooling system</a> is one of the biggest decisions you will make. Our certified experts understand that each home is different and they need different solutions. We work closely with homeowners like you to assure stress-free living. So, whatever installation problems you are facing, just make sure that you give us a call today.</Typography>
                         </Box>
@@ -176,7 +176,7 @@ const LennoxHVAC = () => {
         <PopularService color="red" />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
         <BrandSlider />
       </main>
     </>

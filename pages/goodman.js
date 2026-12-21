@@ -59,8 +59,8 @@ const Goodman = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -151,7 +151,7 @@ const Goodman = () => {
                   <SectionalHeading simpletext="Repairing a Goodman gas furnace is a necessity" variant="h2" />
                   <Typography className='para'>Every heating system requires routine upkeep to function properly. Regular check-ups can prevent costly breakdowns that need costly repairs. Also, if you do not maintain your equipment properly, then you will have to face a lot of risks.</Typography>
                   <Typography className='para'>At times, filters that are dirty and obstructions inside a gas furnace will lead to shutting it off. Also, dirt and dust obstruct smooth airflow and abruptly might switch off. In this case, your household would suffer. So, to extend the life of your furnace, regular check-ups are necessary.</Typography>
-                  <Typography className='para'>The goal of <a href="/commercial-hvac/">Airlinx HVAC</a> is to offer quality services. If the AFUE of your furnace is insufficient, to heat your home, then you should engage technicians to do a Goodman gas furnace repair.</Typography>
+                  <Typography className='para'>The goal of <a href="/commercial-hvac/">Airlinx Heating, Cooling &amp; Plumbing Ltd.</a> is to offer quality services. If the AFUE of your furnace is insufficient, to heat your home, then you should engage technicians to do a Goodman gas furnace repair.</Typography>
                 </Box>
               </Grid>
             </Grid>
@@ -190,7 +190,7 @@ const Goodman = () => {
                       <ListItemText primary="All these processes will assist you in detecting furnace problems. The Goodman furnace's inability to start and subsequent failures to generate any heat is another issue." />
                     </ListItem>
                   </List>
-                  <Typography className='para'>Airlinx&apos;s Goodman <Link href="/furnace/">furnace repair service</Link> is one of the most trusted services you will ever find. We always strive for excellence in everything we do for you. Hence, we make sure that you get our best services. So, just give us a call whenever you are facing any issues with the furnace and we will be right there for your service.</Typography>
+                  <Typography className='para'>Airlinx Heating, Cooling & Plumbing Ltd.&apos;s Goodman <Link href="/furnace/">furnace repair service</Link> is one of the most trusted services you will ever find. We always strive for excellence in everything we do for you. Hence, we make sure that you get our best services. So, just give us a call whenever you are facing any issues with the furnace and we will be right there for your service.</Typography>
                 </Box>
               </Grid>
             </Grid>
@@ -201,7 +201,7 @@ const Goodman = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
 
       </main>
     </>

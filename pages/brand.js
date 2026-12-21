@@ -527,7 +527,7 @@ const Brand = () => {
                   <Grid container spacing={5}>
                     <Grid item xs={12} md={6}>
                       <Box>
-                        <SectionalHeading simpletext="At Airlinx, we service all your brands." variant="h2" />
+                        <SectionalHeading simpletext="At Airlinx Heating, Cooling & Plumbing Ltd., we service all your brands." variant="h2" />
                         <List>
                           <ListItem>
                             <ListItemIcon>
