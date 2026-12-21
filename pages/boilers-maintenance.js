@@ -195,7 +195,7 @@ const BoilerMaintenancePage = () => {
     serviceType: "Boiler Maintenance, Service & Inspection",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/boilerMaintanance/image.webp",
       telephone: "604-363-6622",
       priceRange: "$$$",
@@ -291,7 +291,7 @@ const BoilerMaintenancePage = () => {
                         variant="h2"
                       />
                       <Typography className="para" sx={{ mt: 2.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                        A boiler that gets looked at once a year rarely quits on the coldest day. <Link href="/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>Airlinx</Link> provides professional boiler maintenance for homes and small buildings in Burnaby, Vancouver, throughout the Lower Mainland and across the North Shore. Our services include cleaning, testing, safety checks and the small adjustments that help keep your boiler running efficiently. If your boiler has already stopped, start with our <Link href="/boiler-repair/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>boiler repair page</Link>.
+                        A boiler that gets looked at once a year rarely quits on the coldest day. <Link href="/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>Airlinx Heating, Cooling &amp; Plumbing Ltd.</Link> provides professional boiler maintenance for homes and small buildings in Burnaby, Vancouver, throughout the Lower Mainland and across the North Shore. Our services include cleaning, testing, safety checks and the small adjustments that help keep your boiler running efficiently. If your boiler has already stopped, start with our <Link href="/boiler-repair/" style={{ color: "var(--blue)", fontWeight: 600, textDecoration: "underline" }}>boiler repair page</Link>.
                       </Typography>
                       <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                         Our boiler maintenance service follows the manufacturer&apos;s steps for your model, and you get a short written report afterward that says what we found and what, if anything, needs doing. We&apos;ve worked on heating systems around Metro Vancouver for more than 10 years. Our technicians are licensed and background-checked.
@@ -322,8 +322,8 @@ const BoilerMaintenancePage = () => {
                     >
                       <Image
                         src={Repair}
-                        alt="Airlinx technician doing boiler maintenance in a Burnaby home"
-                        title="Airlinx technician doing boiler maintenance in a Burnaby home"
+                        alt="Airlinx Heating, Cooling & Plumbing Ltd. technician doing boiler maintenance in a Burnaby home"
+                        title="Airlinx Heating, Cooling & Plumbing Ltd. technician doing boiler maintenance in a Burnaby home"
                         sizes="(max-width: 900px) 100vw, 560px"
                         style={{
                           width: "100%",
@@ -593,7 +593,7 @@ const BoilerMaintenancePage = () => {
                   }}
                 >
                   <SectionalHeading
-                    simpletext="Why Choose Airlinx for Boiler Maintenance?"
+                    simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. for Boiler Maintenance?"
                     variant="h2"
                   />
                   <Grid container spacing={{ xs: 0, sm: 4 }} sx={{ mt: { xs: 1.5, md: 2 } }}>

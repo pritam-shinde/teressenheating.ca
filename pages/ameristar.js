@@ -28,7 +28,7 @@ const Ameristar = () => {
     { id: "faq-5", que: "Why choose Airlinx for Ameristar services in Burnaby?", ans: "Our team brings years of HVAC experience, providing expert Ameristar installation, repair, and maintenance with transparent pricing and exceptional customer care.", list: null },
   ]
 
-  const ListArray = ["We have an Ameristar heating and cooling furnace with experienced professionals.", "We provide professional services at affordable prices.", "Our technicians are licensed and insured.", "We provide quality Ameristar heating and cooling installation, maintenance, and repair services.", "So, if you are looking for cooling, heating, and air quality services from expert technicians near you, please call us.", "Airlinx's heating and air conditioning services have been proudly providing heating services."]
+  const ListArray = ["We have an Ameristar heating and cooling furnace with experienced professionals.", "We provide professional services at affordable prices.", "Our technicians are licensed and insured.", "We provide quality Ameristar heating and cooling installation, maintenance, and repair services.", "So, if you are looking for cooling, heating, and air quality services from expert technicians near you, please call us.", "Airlinx Heating, Cooling & Plumbing Ltd. services have been proudly providing heating services."]
 
   return (
     <>
@@ -54,8 +54,8 @@ const Ameristar = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -130,7 +130,7 @@ const Ameristar = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title="Airlinx's Ameristar heating and cooling products services are one of the best services in town" list={true} ListArray={ListArray} />
+                      <BrandDetails title="Airlinx Heating, Cooling & Plumbing Ltd.'s Ameristar heating and cooling products services are one of the best services in town" list={true} ListArray={ListArray} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -211,7 +211,7 @@ const Ameristar = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

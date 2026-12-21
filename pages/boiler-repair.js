@@ -355,7 +355,7 @@ const BoilerRepairPage = () => {
     serviceType: "Boiler Repair & Emergency Boiler Service",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/boiler/boiler-service-banner.jpg",
       telephone: "604-363-6622",
       priceRange: "$$",
@@ -468,7 +468,7 @@ const BoilerRepairPage = () => {
                     <Box sx={{ position: 'relative', width: '100%', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 8px 30px rgba(0,0,0,0.08)' }}>
                       <Image
                         src={BoilerRepairImg}
-                        alt="Airlinx technician doing a boiler repair in a Vancouver-area home"
+                        alt="Airlinx Heating, Cooling & Plumbing Ltd. technician doing a boiler repair in a Vancouver-area home"
                         priority
                         style={{
                           width: "100%",
@@ -1141,7 +1141,7 @@ const BoilerRepairPage = () => {
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box mb={{ xs: 3, md: 4 }}>
                   <SectionalHeading
-                    simpletext="Why Call Airlinx for Burnaby Boiler Repair Services"
+                    simpletext="Why Call Airlinx Heating, Cooling & Plumbing Ltd. for Burnaby Boiler Repair Services"
                     variant="h2"
                   />
                 </Box>
@@ -1190,7 +1190,7 @@ const BoilerRepairPage = () => {
 
         {/* SECTION 9: FEATURED HEATING SERVICES */}
         <FeaturedHeatingServices
-          title="Heating, Cooling and Hot Water from Airlinx"
+          title="Heating, Cooling and Hot Water from Airlinx Heating, Cooling & Plumbing Ltd."
           subTitle="Furnace, Boiler, Heat Pump and Fireplace Repair and Service"
           bannerText="Boiler Down? Call Now for Emergency Boiler Repair."
           btnTitle="Book Boiler Repair"

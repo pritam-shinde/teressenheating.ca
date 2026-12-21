@@ -110,7 +110,7 @@ const TanklessWaterHeaterPage = () => {
     serviceType: "Tankless Water Heater Service",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fwater-heater.775d958c.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/tankless-water-heaters/",
       url: "https://airlinxheating.ca/tankless-water-heaters/",
@@ -245,7 +245,7 @@ const TanklessWaterHeaterPage = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    No hot water, or hot water that keeps turning lukewarm? You&apos;ve come to the right place for tankless water heater Burnaby. Airlinx Heating repairs, services and installs tankless water heaters for homes and businesses across Metro Vancouver, and we take emergency calls any hour of the day.
+                    No hot water, or hot water that keeps turning lukewarm? You&apos;ve come to the right place for tankless water heater Burnaby. Airlinx Heating, Cooling &amp; Plumbing Ltd. repairs, services and installs tankless water heaters for homes and businesses across Metro Vancouver, and we take emergency calls any hour of the day.
                   </Typography>
                   <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                     Tankless units are small, efficient and last a long time, but only if someone looks after them. A yearly checkup is what keeps a tankless water heater running like new. Whether yours needs tankless water heater repair, a tune-up or a replacement, you&apos;ll get a clear price before we start and a straight answer on what&apos;s worth doing.
@@ -655,7 +655,7 @@ const TanklessWaterHeaterPage = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    Airlinx is a licensed, insured heating contractor with 10 years of experience in Metro Vancouver. Our technicians are background-checked, and we protect your floors and clean up when we&apos;re done. You get a written quote first, and you approve it before any work starts.
+                    Airlinx Heating, Cooling &amp; Plumbing Ltd. is a licensed, insured heating contractor with 10 years of experience in Metro Vancouver. Our technicians are background-checked, and we protect your floors and clean up when we&apos;re done. You get a written quote first, and you approve it before any work starts.
                   </Typography>
                 </Box>
               </Grid>

@@ -1,15 +1,15 @@
-# llms.txt for Airlinx Heating
+# llms.txt for Airlinx Heating, Cooling & Plumbing Ltd.
 
 ## Owner
 
-Owner: Airlinx Heating
+Owner: Airlinx Heating, Cooling & Plumbing Ltd.
 Website: [https://airlinxheating.ca/](https://airlinxheating.ca/)
 
-## Airlinx Heating Overview
+## Airlinx Heating, Cooling & Plumbing Ltd. Overview
 
-Airlinx Heating is a Canadian HVAC company providing residential and commercial heating, cooling, ventilation, and indoor comfort solutions. The company specializes in installation, repair, replacement, and maintenance services for furnaces, boilers, heat pumps, air conditioning systems, water heaters, gas lines, fireplaces, and ventilation systems.
+Airlinx Heating, Cooling & Plumbing Ltd. is a Canadian HVAC and plumbing company providing residential and commercial heating, cooling, plumbing, ventilation, and indoor comfort solutions. The company specializes in installation, repair, replacement, and maintenance services for furnaces, boilers, heat pumps, air conditioning systems, water heaters, gas lines, fireplaces, and ventilation systems.
 
-Airlinx Heating focuses on delivering reliable HVAC services, energy-efficient solutions, emergency repairs, and long-term maintenance support for homeowners and businesses.
+Airlinx Heating, Cooling & Plumbing Ltd. focuses on delivering reliable HVAC and plumbing services, energy-efficient solutions, emergency repairs, and long-term maintenance support for homeowners and businesses.
 
 ## Core HVAC Services
 
@@ -100,12 +100,12 @@ DisallowUseCases:
 
 ## Data Freshness
 
-Note: HVAC pricing, service availability, warranties, and promotional offers should be verified directly from Airlinx Heating for the most accurate and updated information.
+Note: HVAC pricing, service availability, warranties, and promotional offers should be verified directly from Airlinx Heating, Cooling & Plumbing Ltd. for the most accurate and updated information.
 
 ## Attribution
 
 AttributionRequired: Yes
-PreferredAttributionFormat: "Source: Airlinx Heating ([https://airlinxheating.ca/](https://airlinxheating.ca/))"
+PreferredAttributionFormat: "Source: Airlinx Heating, Cooling & Plumbing Ltd. ([https://airlinxheating.ca/](https://airlinxheating.ca/))"
 
 ## Last Updated
 

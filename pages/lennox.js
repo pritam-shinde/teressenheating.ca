@@ -58,8 +58,8 @@ const Lennox = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -134,7 +134,7 @@ const Lennox = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Airlinx&apos;s Lennox AC repair services' brandDetaillArr={brandDetailparagraph} />
+                      <BrandDetails title='Airlinx Heating, Cooling & Plumbing Ltd.&apos;s Lennox AC repair services' brandDetaillArr={brandDetailparagraph} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -162,7 +162,7 @@ const Lennox = () => {
                 <Box>
                   <SectionalHeading variant="h2" simpletext='Searching your nearby Lennox furnace expert' />
                   <Typography className='para'>Your search for <a href="/lennox-hvac/">"Lennox furnace repair near me"</a> stops on us. We are the right choice for all your repairing and maintenance issues.</Typography>
-                  <Typography className='para'>Also, we understand that furnace malfunctions might occur at any time. So, you need a furnace repair nearby for safety reasons. The repair should be flexible enough to take care of you in an emergency call situation that needs a quick reaction. Your furnace needs a tune-up at least twice a year. <a href="/commercial-hvac/">Airlinx&apos;s HVAC services</a> will help you with the <a href="/furnace/">best furnace repairs</a> and upkeep.</Typography>
+                  <Typography className='para'>Also, we understand that furnace malfunctions might occur at any time. So, you need a furnace repair nearby for safety reasons. The repair should be flexible enough to take care of you in an emergency call situation that needs a quick reaction. Your furnace needs a tune-up at least twice a year. <a href="/commercial-hvac/">Airlinx Heating, Cooling &amp; Plumbing Ltd. services</a> will help you with the <a href="/furnace/">best furnace repairs</a> and upkeep.</Typography>
                 </Box>
               </Grid>
             </Grid>
@@ -185,7 +185,7 @@ const Lennox = () => {
                         </ListItem>)
                       }
                     </List>
-                    <Typography className='para'>Airlinx&apos;s heating installation, repair, and maintenance services are the best. So, call us whenever you face any uncertainties with Lennox products.
+                    <Typography className='para'>Airlinx Heating, Cooling & Plumbing Ltd. installation, repair, and maintenance services are the best. So, call us whenever you face any uncertainties with Lennox products.
                     </Typography>
                   </Box>
                   <Box mt={3}>
@@ -193,7 +193,7 @@ const Lennox = () => {
                     <Typography className='para'>Lennox air conditioning repairs are necessary if your room has poor air ventilation. Also, your air conditioner is prone to breakdowns at times. So, it needs regular maintenance. Insufficient ventilation, unfavorable temperatures, warm air, and strange noises are all signs of an inoperable air conditioner.</Typography>
                     <Typography className='para'>Also, poor installation causes your air conditioner to malfunction. Hence, it is necessary to obtain installation guidance and repairs from an expert air conditioning repair firm.
                     </Typography>
-                    <Typography className='para'>Hiring Airlinx&apos;s <Link href="/commercial-hvac/">HVAC services</Link> for high-quality installation and maintenance for Lennox air conditioners is the best thing you can do. For a long time, we have been providing installations that would satisfy our customers. We have imparted modern technological development systems that would enhance effectiveness.
+                    <Typography className='para'>Hiring Airlinx Heating, Cooling & Plumbing Ltd.&apos;s <Link href="/commercial-hvac/">HVAC services</Link> for high-quality installation and maintenance for Lennox air conditioners is the best thing you can do. For a long time, we have been providing installations that would satisfy our customers. We have imparted modern technological development systems that would enhance effectiveness.
                     </Typography>
                   </Box>
 
@@ -208,7 +208,7 @@ const Lennox = () => {
         <FeaturedHeatingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
 
       </main>
     </>

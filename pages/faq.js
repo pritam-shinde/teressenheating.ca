@@ -32,7 +32,7 @@ const FAQ = () => {
             <Grid container>
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box py={5}>
-                  <Typography variant='h2' align="center"><span className='text--red'>Heating</span> & <span className='text--blue'>Cooling</span> FAQ</Typography>
+                  <Typography variant='h2' align="center"><span className='text--red'>Frequently</span> Asked <span className='text--blue'>Questions</span></Typography>
                   <Box>
                     <FaqAndForm faq={true} faqArr={arrayFaq} form={true} />
                   </Box>

@@ -26,8 +26,8 @@ const Service = () => {
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box py={5}>
                   <Box mb={3}>
-                    <Typography variant='h2' gutterBottom>Airlinx Heating Ltd.</Typography>
-                    <Typography variant="h3" gutterBottom>Your trusted expert for all your <span className='text--red'>heating</span> and <span className='text--blue'>cooling</span> services</Typography>
+                    <Typography variant='h2' gutterBottom>Airlinx Heating, Cooling &amp; Plumbing Ltd.</Typography>
+                    <Typography variant="h3" gutterBottom>Your trusted expert for all your <span className='text--red'>heating</span>, <span className='text--blue'>cooling</span>, and plumbing services</Typography>
                     <Typography className='para'>Serving Canada, we repair and maintain nearly all makes, brands of furnaces, and models. If your model is kicking on and off frequently, or there is water coming from the model, then you need assistance. So, we are at your assistance. We have our maintenance plans that will help you with the best possible solutions.</Typography>
                   </Box>
                   <Box>
@@ -106,8 +106,8 @@ const Service = () => {
                       <Box>
                         <Image
                           src={AcRepair}
-                          alt="Airlinx Expert Technician Cooling Service"
-                          title='Airlinx Expert Technician Cooling Service'
+                          alt="Airlinx Heating, Cooling & Plumbing Ltd. Service Technician"
+                          title='Airlinx Heating, Cooling & Plumbing Ltd. Service Technician'
                           sizes="100vw"
                           style={{
                             width: "100%",
@@ -146,7 +146,7 @@ const Service = () => {
                           <ListItemText primary="Unusual sounds coming from your HVAC system." />
                         </ListItem>
                       </List>
-                      <Typography className='para'>So, we are always here when you need us the most. Consult Airlinx heating and air conditioning services today!</Typography>
+                      <Typography className='para'>So, we are always here when you need us the most. Consult Airlinx Heating, Cooling &amp; Plumbing Ltd. today!</Typography>
                     </Grid>
                   </Grid>
                 </Box>
@@ -159,8 +159,8 @@ const Service = () => {
             <Grid container>
               <Grid item xs={12} md={10} className="mx-auto">
                 <Box py={5}>
-                  <SectionalHeading simpletext="Airlinx home heating services: We are just a call away" variant="h2" align="center" />
-                  <Typography className='para' align="center">Winter weather in your city is brutal. Hence, you need a reliable home heating system to keep you warm and comfortable throughout the winter. At Airlinx we are always there when you need us for whatever home heating problems you may have.</Typography>
+                  <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. services: We are just a call away" variant="h2" align="center" />
+                  <Typography className='para' align="center">Winter weather in your city is brutal. Hence, you need a reliable home heating system to keep you warm and comfortable throughout the winter. At Airlinx Heating, Cooling &amp; Plumbing Ltd. we are always there when you need us for whatever home heating problems you may have.</Typography>
                   <Box className='d-flex justify-content-center'>
                     <BlueFilledBtn navlink={true} btnlink={'/contact-us/'} btnTitle={'Make An Appointment'} />
                   </Box>
@@ -176,10 +176,10 @@ const Service = () => {
                 <Box py={5}>
                   <Box mb={3}>
                     <SectionalHeading simpletext="24*7 Heating services assured" variant="h2" />
-                    <Typography className='para'>Airlinx is proud to offer you the best possible services 24*7. In addition to this; we also provide a flexible weekday scheduling and Saturday is a regular working day for us to engage busy families. A Airlinx employee will always answer your call. We never use an answering service to give you false hopes. After your call, we show up at your home as soon as possible to resolve any issue you might be facing.</Typography>
+                    <Typography className='para'>Airlinx Heating, Cooling &amp; Plumbing Ltd. is proud to offer you the best possible services 24*7. In addition to this; we also provide a flexible weekday scheduling and Saturday is a regular working day for us to engage busy families. An Airlinx Heating, Cooling &amp; Plumbing Ltd. employee will always answer your call. We never use an answering service to give you false hopes. After your call, we show up at your home as soon as possible to resolve any issue you might be facing.</Typography>
                   </Box>
                   <Box mb={3}>
-                    <SectionalHeading simpletext=" Airlinx Heating Ltd: Quality, Trust, and Affordability are assured!" variant="h2" />
+                    <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd.: Quality, Trust, and Affordability are assured!" variant="h2" />
                     <SectionalHeading simpletext="We provide you with the following heating services" variant="h3" />
                     <Box className='d-flex flex-md-row flex-column'>
                       <List className='p-0 m-0'>
@@ -240,8 +240,8 @@ const Service = () => {
                       <Box>
                         <Image
                           src={Family}
-                          alt="Happy Airlinx Heating Customers"
-                          title='Happy Airlinx Heating Customers'
+                          alt="Happy Airlinx Heating, Cooling & Plumbing Ltd. Customers"
+                          title='Happy Airlinx Heating, Cooling & Plumbing Ltd. Customers'
                           sizes="100vw"
                           style={{
                             width: "100%",

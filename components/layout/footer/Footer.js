@@ -28,9 +28,9 @@ const Footer = () => {
                                             <Box mb={3} style={{ width: "40%" }}>
                                                 <Image
                                                     src={GreyLogo}
-                                                    alt="Airlinxheating Logo"
+                                                    alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
                                                     className="img-fluid"
-                                                    title="Airlinxheating Logo"
+                                                    title="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
                                                     sizes="100vw"
                                                     style={{
                                                         width: "100%",
@@ -41,11 +41,11 @@ const Footer = () => {
                                             </Box>
                                             <Box>
                                                 <Typography className="text-white" align="justify">
-                                                    Three elements that make Airlinx heating ltd different from the
+                                                    Three elements that make Airlinx Heating, Cooling &amp; Plumbing Ltd. different from the
                                                     crowd are Quality, trust, and affordability. These elements have
                                                     always been our brand identity and have made has to stand different
                                                     from the crowd. They have shaped us, monitored us, and made us the
-                                                    best heating and air conditioning service in Canada .
+                                                    best heating, cooling, and plumbing service in Canada.
                                                 </Typography>
                                             </Box>
                                         </Box>
@@ -252,7 +252,7 @@ const Footer = () => {
                                                             passHref
                                                             href="https://www.facebook.com/profile.php?id=100088431184715"
                                                             className="text-white"
-                                                            aria-label="Airlinx Facebook Page"
+                                                            aria-label="Airlinx Heating, Cooling & Plumbing Ltd. Facebook Page"
                                                         >
                                                             <FaFacebookF />
                                                         </Link>
@@ -264,7 +264,7 @@ const Footer = () => {
                                                             passHref
                                                             href="https://twitter.com/BaymanShawqi"
                                                             className="text-white"
-                                                            aria-label="Airlinx Twitter Page"
+                                                            aria-label="Airlinx Heating, Cooling & Plumbing Ltd. Twitter Page"
                                                         >
                                                             <FaTwitter />
                                                         </Link>
@@ -276,7 +276,7 @@ const Footer = () => {
                                                             passHref
                                                             href="https://www.pinterest.com.au/teressenheating/"
                                                             className="text-white"
-                                                            aria-label="Airlinx Pinterest Page"
+                                                            aria-label="Airlinx Heating, Cooling & Plumbing Ltd. Pinterest Page"
                                                         >
                                                             <FaPinterestP />
                                                         </Link>
@@ -288,7 +288,7 @@ const Footer = () => {
                                                             passHref
                                                             href="https://g.page/r/CdlSgou1yAB-EB0/review"
                                                             className="text-white"
-                                                            aria-label="Airlinx Google Reviews"
+                                                            aria-label="Airlinx Heating, Cooling & Plumbing Ltd. Google Reviews"
                                                         >
                                                             <Google />
                                                         </Link>
@@ -300,7 +300,7 @@ const Footer = () => {
                                                             passHref
                                                             href="https://www.instagram.com/airlinx.heating/"
                                                             className="text-white"
-                                                            aria-label="Airlinx Instagram Page"
+                                                            aria-label="Airlinx Heating, Cooling & Plumbing Ltd. Instagram Page"
                                                         >
                                                             <FaInstagram />
                                                         </Link>

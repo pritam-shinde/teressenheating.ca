@@ -109,7 +109,7 @@ const BoilerServicePage = () => {
     serviceType: "Boiler Services",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fboiler-service.49ebdc9e.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/boiler-services/",
       url: "https://airlinxheating.ca/boiler-services/",
@@ -296,7 +296,7 @@ const BoilerServicePage = () => {
                     variant="h2"
                   />
                   <Typography className="para" sx={{ mt: 2, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
-                    Boiler stopped, or the radiators and in-floor heat have gone cold? Airlinx provides boiler services in Burnaby and across Metro Vancouver: repair, new installation, yearly servicing and 24 hour boiler repair for the days it can&apos;t wait. We work on gas boilers in houses, townhomes and small buildings, and we&apos;ve been doing it for 10 years.
+                    Boiler stopped, or the radiators and in-floor heat have gone cold? Airlinx Heating, Cooling &amp; Plumbing Ltd. provides boiler services in Burnaby and across Metro Vancouver: repair, new installation, yearly servicing and 24 hour boiler repair for the days it can&apos;t wait. We work on gas boilers in houses, townhomes and small buildings, and we&apos;ve been doing it for 10 years.
                   </Typography>
                   <Typography className="para" sx={{ mt: 1.5, fontSize: '1.05rem !important', lineHeight: 1.8 }}>
                     Here&apos;s how we handle boiler service in Burnaby. A technician finds out what&apos;s actually wrong, tells you, quotes the job and then fixes it. If the boiler is too far gone, we say that too and talk you through a replacement. One phone number, <strong>604-363-6622</strong>, covers all of it.
@@ -637,7 +637,7 @@ const BoilerServicePage = () => {
                   }}
                 >
                   <SectionalHeading
-                    simpletext="Why Choose Airlinx for Boiler Services?"
+                    simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. for Boiler Services?"
                     variant="h2"
                   />
                   <Grid container spacing={2} sx={{ mt: 2.5 }}>

@@ -25,7 +25,7 @@ const WhiteRock = () => {
     "serviceType": "Heating Installation Services White Rock",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://heating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fwhite-rock.865e518f.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fwhite-rock.865e518f.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/white-rock/",
@@ -106,7 +106,7 @@ const WhiteRock = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s Furnace Installation, And Tune-Up Services In White Rock</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s Furnace Installation, And Tune-Up Services In White Rock</Typography>
                       <Typography className='para'>We get appreciated for our <a href="/boilers-installation/">heating installation services</a> in White-rock for the amount of work we do for all clients. No matter what, we always consider our clients as our kings. Hence, we provide quality <a href="/heating-services/">heating services</a> in White rock that makes you worry less and smile more. Also, we make sure that our <a href="/boiler-services/">installation, repair, and maintenance services</a> should suit your budget too. So, once you give us a call, we make sure that your work is done very easily. We would also like you to rate our services so that there is always a scope for improvement for us.</Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -118,7 +118,7 @@ const WhiteRock = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -130,7 +130,7 @@ const WhiteRock = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

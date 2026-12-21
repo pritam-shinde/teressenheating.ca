@@ -31,8 +31,8 @@ const Carrier = () => {
 
   const brandDetailparagraph = [
 
-    { id: 'branddetail-1', text: "You would like to know what kind of repairing services you can get from Airlinx's HVAC services if you hire us. Depending on your demands and the scenarios, we can perform major repair work if you need our assistance. Everything from faulty fans to igniters, we repair everything. We will work hard to give you a first-rate Carrier furnace repair service as part of our job. We also believe in delivering the best outcomes." },
-    { id: 'branddetail-2', text: "We fix any furnace models. We can immediately dispatch the closest heating team to your home and send our multiple groups to your locations with the help of a GPS. Airlinx's multiple business licenses can fix any brand and provide you with the best possible assistance." }
+    { id: 'branddetail-1', text: "You would like to know what kind of repairing services you can get from Airlinx Heating, Cooling & Plumbing Ltd. services if you hire us. Depending on your demands and the scenarios, we can perform major repair work if you need our assistance. Everything from faulty fans to igniters, we repair everything. We will work hard to give you a first-rate Carrier furnace repair service as part of our job. We also believe in delivering the best outcomes." },
+    { id: 'branddetail-2', text: "We fix any furnace models. We can immediately dispatch the closest heating team to your home and send our multiple groups to your locations with the help of a GPS. Airlinx Heating, Cooling & Plumbing Ltd.'s multiple business licenses can fix any brand and provide you with the best possible assistance." }
 
   ]
   return (
@@ -59,8 +59,8 @@ const Carrier = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -199,7 +199,7 @@ const Carrier = () => {
         <FeaturedHeatingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

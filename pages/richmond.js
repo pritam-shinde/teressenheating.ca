@@ -25,7 +25,7 @@ const Richmond = () => {
     "serviceType": "Richmond Air Conditioning Installation Services",
     "provider": {
       "@type": "LocalBusiness",
-      "name": "Airlinx Heating & Air Conditioning",
+      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
       "image": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Frichmond.ac03b7af.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Frichmond.ac03b7af.webp&w=1920&q=75",
       "url": "https://airlinxheating.ca/richmond/",
@@ -106,7 +106,7 @@ const Richmond = () => {
                         }} />
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx&apos;s Quality, Affordability, And Trust-Worthy Air Conditioning Installation Services In Richmond</Typography>
+                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s Quality, Affordability, And Trust-Worthy Air Conditioning Installation Services In Richmond</Typography>
                       <Typography className='para'>A brand&apos;s unique identity is its people. We have a troop of certified and experienced technicians who make sure that everything goes well. We also make sure that our heating and <a href="/air-conditioning-service/">air conditioning services</a> in Richmond are one of the best services our people can get. <a href="/furnace/">Right from tune-ups to furnace installation</a>, everything is done to guarantee an easy-breeze life for all our clients. We understand your concerns and also look into the fact that you are assured of our quality services. We believe in resolving issues and coming up with expert solutions. Hence, people believe in us and help us with their reviews. </Typography>
                       <Box mt={3}>
                         <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
@@ -118,7 +118,7 @@ const Richmond = () => {
             </Grid>
           </Container>
         </section>
-        <Different title="Why Airlinx's heating and cooling services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
+        <Different title="Why Airlinx heating, cooling, and plumbing services are the best?" titleVariant="h2" titleAlign="center" list={makeDiff} />
         <CertificationSlider />
         <Locations />
         <section>
@@ -130,7 +130,7 @@ const Richmond = () => {
             </Grid>
           </Container>
         </section>
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

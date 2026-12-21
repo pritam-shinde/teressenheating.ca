@@ -21,9 +21,9 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@graph": [{
     "@type": "LocalBusiness",
-    "name": "Airlinx Furnace Heating & AC HVAC Ltd.",
+    "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
     "url": "https://airlinxheating.ca/",
-    "description": "Airlinx Heating & Cooling provides professional heating, cooling, furnace, air conditioning, and HVAC services for residential and commercial properties across British Columbia region in Canada. The company focuses on reliable service, energy-efficient solutions, and customer satisfaction.",
+    "description": "Airlinx Heating, Cooling & Plumbing Ltd. provides professional heating, cooling, plumbing, furnace, air conditioning, and HVAC services for residential and commercial properties across British Columbia region in Canada. The company focuses on reliable service, energy-efficient solutions, and customer satisfaction.",
     "telephone": "(604)363-6622",
     "logo": "https://airlinxheating.ca/_next/static/media/airlink_logo.c49b5469.jpg",
     "@id": "https://airlinxheating.ca/contact-us/",
@@ -53,7 +53,7 @@ const localBusinessSchema = {
       "addressCountry": "Canada"
     },
     "openingHours": ["Mon 00:00-23:59", "Tus 00:00-23:59", "Wed 00:00-23:59", "Thurs 00:00-23:59", "Fri 00:00-23:59", "Sat 00:00-23:59", "Sun 00:00-23:59"],
-    "disambiguatingDescription": "Airlinx Heating & Cooling offers trusted HVAC services, including furnace repair, air conditioning installation, heating maintenance, and indoor comfort solutions for homes and businesses. The company is committed to quality workmanship, fast response times, and dependable customer service in Vancouver and Nearby areas",
+    "disambiguatingDescription": "Airlinx Heating, Cooling & Plumbing Ltd. offers trusted heating, cooling, plumbing, and HVAC services, including furnace repair, air conditioning installation, heating maintenance, and indoor comfort solutions for homes and businesses. The company is committed to quality workmanship, fast response times, and dependable customer service in Vancouver and Nearby areas",
     "mainEntityOfPage": "https://airlinxheating.ca/",
     "sameAs": [
       "https://www.instagram.com/airlinx.heating/",
@@ -73,7 +73,7 @@ const localBusinessSchema = {
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Heating and Cooling Services, Burnaby",
+      "name": "Heating, Cooling & Plumbing Services, Burnaby",
       "@id": "https://airlinxheating.ca/contact-us/",
       "additionalType": "Heating and Cooling Services",
       "url": "https://airlinxheating.ca/services/",
@@ -86,7 +86,7 @@ const localBusinessSchema = {
               "name": "Heating Services",
               "@id": "https://airlinxheating.ca/heating-services/",
               "url": "https://airlinxheating.ca/heating-services/",
-              "description": "Airlinx Heating Services provides professional heating repair, installation, and maintenance services in Vancouver and nearby region in  Canada. Our experienced team helps keep homes and businesses warm, comfortable, and energy-efficient throughout the year."
+              "description": "Airlinx Heating, Cooling & Plumbing Ltd. provides professional heating repair, installation, and maintenance services in Vancouver and nearby region in Canada. Our experienced team helps keep homes and businesses warm, comfortable, and energy-efficient throughout the year."
             },
             {
               "@type": "Service",
@@ -111,17 +111,17 @@ const localBusinessSchema = {
             },
             {
               "@type": "Service",
-              "name": "Airlinx tankless water heater maintenance service",
+              "name": "Airlinx Heating, Cooling & Plumbing Ltd. tankless water heater maintenance service",
               "@id": "https://airlinxheating.ca/tankless-water-heaters/",
               "url": "https://airlinxheating.ca/tankless-water-heaters/",
-              "description": "Professional tankless water heater solutions designed to provide reliable hot water while improving energy efficiency for homes and businesses by Airlinx"
+              "description": "Professional tankless water heater solutions designed to provide reliable hot water while improving energy efficiency for homes and businesses by Airlinx Heating, Cooling & Plumbing Ltd."
             },
             {
               "@type": "Service",
-              "name": "Airlinx's emergency services",
+              "name": "Airlinx Heating, Cooling & Plumbing Ltd. emergency services",
               "@id": "https://airlinxheating.ca/emergency/",
               "url": "https://airlinxheating.ca/emergency/",
-              "description": "Emergency HVAC Services by Airlinx provides fast and reliable emergency heating and cooling services 24/7 for homes and businesses across Vancouver and nearby areas in British Columbia."
+              "description": "Emergency HVAC Services by Airlinx Heating, Cooling & Plumbing Ltd. provides fast and reliable emergency heating, cooling, and plumbing services 24/7 for homes and businesses across Vancouver and nearby areas in British Columbia."
             },
             {
               "@type": "Service",
@@ -149,7 +149,7 @@ const localBusinessSchema = {
               "publisher": {
                 "@id": "https://maps.app.goo.gl/E7QUzbgThkiaxwTr5"
               },
-              "name": "Airlinx Furnace Heating & AC HVAC Ltd.",
+              "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
               "@id": "https://airlinxheating.ca/",
               "url": "https://airlinxheating.ca/",
               "keywords": [

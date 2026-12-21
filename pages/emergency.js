@@ -43,7 +43,7 @@ const Emergency = () => {
                   <Grid item xs={12} lg={8}>
                     <section>
                       <Container maxWidth="xxl">
-                        <Typography className='para'>In the winter season, we need our furnace to keep our home cozy. But what if your furnace breaks down? In that case, you need an instant solution that is fast and reliable too. That is why the experts at Airlinx offer superior HVAC emergency <Link href="/tankless-water-heaters/">water heater repair services</Link> to meet your everyday needs. No matter the time, we are always there for your assistance.</Typography>
+                        <Typography className='para'>In the winter season, we need our furnace to keep our home cozy. But what if your furnace breaks down? In that case, you need an instant solution that is fast and reliable too. That is why the experts at Airlinx Heating, Cooling &amp; Plumbing Ltd. offer superior HVAC and emergency <Link href="/tankless-water-heaters/">water heater repair services</Link> to meet your everyday needs. No matter the time, we are always there for your assistance.</Typography>
                       </Container>
                     </section>
                     <section className='mt-md-3 mt-2 bg--grey'>
@@ -82,14 +82,14 @@ const Emergency = () => {
                     </section>
                     <section className='mt-md-5 mt-3'>
                       <Container maxWidth="xxl">
-                        <SectionalHeading simpletext="Airlinx's 24*7 evergreen service day and night" variant="h2" align="left" />
+                        <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. 24*7 evergreen service day and night" variant="h2" align="left" />
                         <Typography className='para'>Our technicians have over years of experience and they serve you without any delays. We are there even on holidays, weekends, and after hours. We know how important it is to have the best possible heating and cooling services when the weather hits hard for you. So, we stand with you 24*7*365 days for you.</Typography>
                       </Container>
                     </section>
                     <section>
                       <Container maxWidth="xxl">
                         <SectionalHeading simpletext="Peace of mind is guaranteed" variant="h2" />
-                        <Typography className='para'><Link href="/">Airlinx&apos;s heating ltd services</Link> offer the best 24-hour emergency heating services for you. So, rest assured that you are in safe hands with our family-owned business. With so many positive reviews, you can trust us for our emergency HVAC heating requirements.</Typography>
+                        <Typography className='para'><Link href="/">Airlinx Heating, Cooling &amp; Plumbing Ltd. services</Link> offer the best 24-hour emergency heating, cooling, and plumbing services for you. So, rest assured that you are in safe hands with our family-owned business. With so many positive reviews, you can trust us for our emergency HVAC and plumbing requirements.</Typography>
                       </Container>
                     </section>
                     <section className='mt-md-3 mt-2'>
@@ -108,7 +108,7 @@ const Emergency = () => {
                               <ListItemIcon>
                                 <CheckCircleOutline className='text--blue' />
                               </ListItemIcon>
-                              <ListItemText primary={<strong>Around-the-clock service:</strong>} secondary={<>Airlinx&apos;s <a href="/heating-services/">heating services</a> will never disappoint you. We offer a variety of services to meet your requirements 24*7.</>} />
+                              <ListItemText primary={<strong>Around-the-clock service:</strong>} secondary={<>Airlinx Heating, Cooling &amp; Plumbing Ltd. <a href="/heating-services/">services</a> will never disappoint you. We offer a variety of services to meet your requirements 24*7.</>} />
                             </ListItem>
                             <ListItem>
                               <ListItemIcon>
@@ -135,7 +135,7 @@ const Emergency = () => {
         <PopularService color="red" />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
         <BrandSlider />
       </main>
     </>

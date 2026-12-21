@@ -29,7 +29,7 @@ const MaytagHVAC = () => {
     { id: "faq-5", que: "Why choose Airlinx for Maytag HVAC services in Burnaby?", ans: "Our licensed technicians deliver dependable Maytag solutions with expert workmanship, clear recommendations, and responsive service for local homeowners.", list: null },
   ]
 
-  const ListArray = ["We have trained Maytag HVAC experienced professionals.", " Our technicians are well-trained and skilled.", "We are the best Maytag heating and installation service provider.", "Airlinx's Heating and Air conditioning services has been providing heating services proudly in the world."]
+  const ListArray = ["We have trained Maytag HVAC experienced professionals.", " Our technicians are well-trained and skilled.", "We are the best Maytag heating and installation service provider.", "Airlinx Heating, Cooling & Plumbing Ltd. and Air conditioning services has been providing heating services proudly in the world."]
   return (
     <>
       <Head>
@@ -54,7 +54,7 @@ const MaytagHVAC = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -83,7 +83,7 @@ const MaytagHVAC = () => {
                             <Box p={3} className="border--grey">
                               <Image
                                 src={BBB}
-                                alt="Airlinx heating"
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd."
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -125,7 +125,7 @@ const MaytagHVAC = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Airlinx&apos;s Maytag products servicing works the best' list={true} ListArray={ListArray} />
+                      <BrandDetails title='Airlinx Heating, Cooling & Plumbing Ltd.&apos;s Maytag products servicing works the best' list={true} ListArray={ListArray} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -227,7 +227,7 @@ const MaytagHVAC = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

@@ -54,7 +54,7 @@ const AboutUs = () => {
                     <Grid item xs={12} md={6}>
                       <Box>
                         <Box>
-                          <SectionalHeading simpletext="Airlinx Is The Best Company To Work With" variant="h2" align="left" />
+                          <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd. Is The Best Company To Work With" variant="h2" align="left" />
                           <Typography className='para'>We are committed to maintaining quality through our efficient working style. We are the only handful GAF certified HVACR contractors in Burnaby who serves you to the fullest. We offer a wide range of heating and cooling services that will keep you safe from high utility bills. So, you can spend more time sitting at home and relaxing for hours. Our experts have been specially trained to keep your family comfortable year-round with our wide range of services. So, you do not have to worry about your home's heating or air conditioning services ever again.</Typography>
                         </Box>
                         <Box mt={3}>
@@ -145,7 +145,7 @@ const AboutUs = () => {
         </section>
         <BrandSlider />
         <Locations />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

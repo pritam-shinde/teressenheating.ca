@@ -60,6 +60,23 @@ export const getPaginatedBlogs = (blogs, page = 1, perPage = BLOGS_PER_PAGE) => 
     };
 };
 
+const BRAND_FULL_HTML = 'Airlinx Heating, Cooling &amp; Plumbing Ltd.';
+
+export const normalizeBlogBrandText = (html = '') => {
+    if (!html || typeof html !== 'string') return html;
+    const masks = [];
+    let masked = html.replace(/https?:\/\/[^\s"'<>]+/gi, (m) => {
+        masks.push(m);
+        return `__BLOG_MASK_${masks.length - 1}__`;
+    });
+    masked = masked.replace(/Airlinx Heating, Cooling &(?:amp;)? Plumbing Ltd\./gi, (m) => {
+        masks.push(m);
+        return `__BLOG_MASK_${masks.length - 1}__`;
+    });
+    masked = masked.replace(/\bAirlinx(?:\s+(?:Heating(?:\s+Ltd\.?)?|heating))?/g, BRAND_FULL_HTML);
+    return masked.replace(/__BLOG_MASK_(\d+)__/g, (_, i) => masks[Number(i)]);
+};
+
 export const sanitizePostSummary = (post) => {
     if (!post) return null;
     return {
@@ -70,7 +87,7 @@ export const sanitizePostSummary = (post) => {
             rendered: post.title?.rendered || ''
         },
         excerpt: {
-            rendered: post.excerpt?.rendered || ''
+            rendered: normalizeBlogBrandText(post.excerpt?.rendered || '')
         },
         _embedded: {
             'wp:featuredmedia': post._embedded?.['wp:featuredmedia']?.[0]
@@ -105,7 +122,7 @@ export const sanitizeSingleBlog = (post) => {
             rendered: post.title?.rendered || ''
         },
         content: {
-            rendered: post.content?.rendered || ''
+            rendered: normalizeBlogBrandText(post.content?.rendered || '')
         },
         yoast_head_json: {
             title: post.yoast_head_json?.title || '',

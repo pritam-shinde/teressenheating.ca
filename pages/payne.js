@@ -30,7 +30,7 @@ const Payne = () => {
     { id: "faq-5", que: "Why choose Airlinx for Payne HVAC services in Burnaby?", ans: "Our experienced Burnaby HVAC team offers expert installation, diagnostic, and repair services with transparent communication, quality workmanship, and dependable local support.", list: null },
   ]
 
-  const ListArray = ["We are the pioneers in Payne products servicing.", "We provide professional Payne installation, repair, and maintenance services.", "Airlinx Heating and air conditioning services are providing timely heating and cooling services for you.", "We have the best cooling and heating technicians for your assistance."]
+  const ListArray = ["We are the pioneers in Payne products servicing.", "We provide professional Payne installation, repair, and maintenance services.", "Airlinx Heating, Cooling & Plumbing Ltd. and air conditioning services are providing timely heating and cooling services for you.", "We have the best cooling and heating technicians for your assistance."]
   return (
     <>
       <Head>
@@ -55,8 +55,8 @@ const Payne = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -131,7 +131,7 @@ const Payne = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Airlinx’s heating and cooling services only to serve you the best' list={true} ListArray={ListArray} />
+                      <BrandDetails title='Airlinx Heating, Cooling & Plumbing Ltd. and cooling services only to serve you the best' list={true} ListArray={ListArray} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -149,17 +149,17 @@ const Payne = () => {
                     <SectionalHeading simpletext="Our Payne" variant="h3" />
                     <Box mt={2}>
                       <SectionalHeading simpletext="Our certified Payne HVAC repair service is the best" variant="h4" />
-                      <Typography className='para'>If you need Payne furnace repair for your commercial building or resident, Airlinx's <Link href="/commercial-hvac/">HVAC</Link> is your go-to person. The installation of a furnace increases the comfort level of your home and makes your family happy. At times, when your Payne furnace gets malfunctions, we are at your assistance.</Typography>
+                      <Typography className='para'>If you need Payne furnace repair for your commercial building or resident, Airlinx Heating, Cooling & Plumbing Ltd.'s <Link href="/commercial-hvac/">HVAC</Link> is your go-to person. The installation of a furnace increases the comfort level of your home and makes your family happy. At times, when your Payne furnace gets malfunctions, we are at your assistance.</Typography>
                       <Typography className='para'>Like many homeowners, you might face some issues in fixing an AC or furnace. So, if you do, then we might solve your problem. A competent <a href="/">HVAC contractor</a> like us will get your issue resolved.</Typography>
                     </Box>
                     <Box mt={2}>
                       <SectionalHeading simpletext="Near Me Payne Furnace repairing services" variant="h4" />
                       <Typography className='para'>When your heating system breaks down, you need a Payne furnace repair near me. You can get your heating system up and running again by finding the best repair services.</Typography>
-                      <Typography className='para'>In the market, Airlinx HVAC has a steadfast reputation for offering <Link href="/furnace/">top-notch furnace repair services</Link>. Our team of experts will get in touch with you and will make sure that you are served well.</Typography>
+                      <Typography className='para'>In the market, Airlinx Heating, Cooling & Plumbing Ltd. has a steadfast reputation for offering <Link href="/furnace/">top-notch furnace repair services</Link>. Our team of experts will get in touch with you and will make sure that you are served well.</Typography>
                     </Box>
                     <Box mt={2}>
                       <SectionalHeading simpletext="Putting up a Payne furnace is the mandatory thing" variant="h4" />
-                      <Typography className='para'>If you do not want to cope with an outdated and broken heating system, then Payne furnace installation is mandatory. Fortunately, Airlinx's HVAC services have been in business for a long and can ensure you that the professional installation of Payne furnaces will happen correctly at your place.</Typography>
+                      <Typography className='para'>If you do not want to cope with an outdated and broken heating system, then Payne furnace installation is mandatory. Fortunately, Airlinx Heating, Cooling &amp; Plumbing Ltd. services have been in business for a long and can ensure you that the professional installation of Payne furnaces will happen correctly at your place.</Typography>
                     </Box>
                     <Box mt={2}>
                       <SectionalHeading simpletext="Payne Furnace issues" variant="h4" />
@@ -184,7 +184,7 @@ const Payne = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
     </>
   );

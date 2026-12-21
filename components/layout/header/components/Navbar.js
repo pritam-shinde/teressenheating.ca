@@ -41,9 +41,9 @@ const Navbar = () => {
                 <Box className='d-md-flex justify-content-between d-block'>
                   <Link legacyBehavior={true} href="/">
                     <a className='navbar-brand'><Image
-                      title='Airlinxheating Logo'
+                      title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                       src={blueLogo}
-                      alt="Airlinxheating Logo"
+                      alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
                       sizes="100vw"
                       style={{
                         width: "100%",
@@ -429,8 +429,8 @@ const Navbar = () => {
             <a className="navbar-brand">
               <Image
                 src={blueLogo}
-                alt="Airlinxheating Logo"
-                title='Airlinxheating Logo'
+                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                 sizes="100vw"
                 style={{
                   width: "100%",
@@ -449,8 +449,8 @@ const Navbar = () => {
                 <a className="navbar-brand">
                   <Image
                     src={greyLogo}
-                    alt="Airlinxheating Logo"
-                    title='Airlinxheating Logo'
+                    alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                    title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                     sizes="100vw"
                     style={{
                       width: "100%",

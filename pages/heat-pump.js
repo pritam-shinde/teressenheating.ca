@@ -99,7 +99,7 @@ const HeatPumpPage = () => {
     serviceType: "Heat Pump Installation, Repair & Service",
     provider: {
       "@type": "LocalBusiness",
-      name: "Airlinx Heating & Air Conditioning",
+      name: "Airlinx Heating, Cooling & Plumbing Ltd.",
       image: "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fheat-pump.webp&w=1920&q=75",
       "@id": "https://airlinxheating.ca/heat-pump/",
       url: "https://airlinxheating.ca/heat-pump/",
@@ -218,7 +218,7 @@ const HeatPumpPage = () => {
                 <Box mt={5}>
                   <SectionalHeading simpletext="Expert Heat Pump Installation, Service & Repair from a Local Heating Contractor" variant="h2" />
                   <Typography className='para'>
-                    Need heat pump installation in Burnaby? That's what we do every day. Airlinx Heating is a licensed <Link href="/">HVAC contractor in Burnaby</Link>, and for more than 10 years we've been installing, fixing, and replacing heat pumps for homeowners and businesses all over Vancouver. If you quit on a cold night, we'll get someone out to you fast.
+                    Need heat pump installation in Burnaby? That's what we do every day. Airlinx Heating, Cooling & Plumbing Ltd. is a licensed <Link href="/">HVAC contractor in Burnaby</Link>, and for more than 10 years we've been installing, fixing, and replacing heat pumps for homeowners and businesses all over Vancouver. If you quit on a cold night, we'll get someone out to you fast.
                   </Typography>
                   <Typography className='para'>
                     Most people call us when something's already wrong. The house is cold, the outdoor unit is iced over, or the repair bills keep coming. We handle heat pump <Link href="/burnaby/">service in Burnaby</Link> of every kind, from a basic yearly check to a full heat pump replacement. Before we touch anything, you will know what it costs, and you'll hear straight from us if fixing the old one doesn't make sense.
@@ -380,7 +380,7 @@ const HeatPumpPage = () => {
                     </Grid>
                     <Grid item xs={12} md={6}>
                       <Box>
-                        <SectionalHeading simpletext="Why Choose Airlinx as Your Burnaby Heating Contractor?" variant="h2" />
+                        <SectionalHeading simpletext="Why Choose Airlinx Heating, Cooling & Plumbing Ltd. as Your Burnaby Heating Contractor?" variant="h2" />
                         <List className="mt-2">
                           {[
                             "Licensed and insured, with work that meets local codes",
@@ -444,7 +444,7 @@ const HeatPumpPage = () => {
 
         {/* SECTION: More Heating Services from Airlinx */}
         <FeaturedHeatingServices
-          title="More Heating Services from Airlinx"
+          title="More Heating Services from Airlinx Heating, Cooling & Plumbing Ltd."
           subTitle="Furnace, Boiler, Heat Pump & Fireplace Installation, Maintenance and Repair"
           bannerText="Need Heat Pump Installation or Repair in Burnaby? Talk to a Specialist Today."
           btnTitle="Book Heat Pump Service"

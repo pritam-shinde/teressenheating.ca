@@ -70,8 +70,8 @@ const Brynt = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -146,7 +146,7 @@ const Brynt = () => {
                 <Box p={3}>
                   <Grid container>
                     <Grid item xs={12} md={11}>
-                      <BrandDetails title='Certified Bryant HVAC repairing services only at Airlinx&apos;s heating ltd' brandDetaillArr={brandDetailparagraph} />
+                      <BrandDetails title='Certified Bryant HVAC repairing services only at Airlinx Heating, Cooling & Plumbing Ltd.' brandDetaillArr={brandDetailparagraph} />
                     </Grid>
                   </Grid>
                 </Box>
@@ -177,7 +177,7 @@ const Brynt = () => {
                     <ListItemIcon>
                       <CheckCircleOutline className='text--blue' />
                     </ListItemIcon>
-                    <ListItemText primary={<strong>Choosing the Bryant model</strong>} secondary="It is mandatory to select which Bryant furnace is best suited for your home and business before installing it. Then based on the capacity and associated components, it is crucial to decide the kind of Bryant furnace model. At Airlinx, we select the best equipment to guarantee improved efficiency and consistent comfort levels." />
+                    <ListItemText primary={<strong>Choosing the Bryant model</strong>} secondary="It is mandatory to select which Bryant furnace is best suited for your home and business before installing it. Then based on the capacity and associated components, it is crucial to decide the kind of Bryant furnace model. At Airlinx Heating, Cooling & Plumbing Ltd., we select the best equipment to guarantee improved efficiency and consistent comfort levels." />
                   </ListItem>
                   <ListItem>
                     <ListItemIcon>
@@ -195,7 +195,7 @@ const Brynt = () => {
         <FeaturedHeatingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
       </main>
 
     </>

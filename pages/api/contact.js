@@ -98,7 +98,7 @@ export default async function handler(req, res) {
 
         // Setup HTML email format
         const mailOptions = {
-          from: `"Airlinx Heating Leads" <${smtpUser || 'no-reply@airlinxheating.ca'}>`,
+          from: `"Airlinx Heating, Cooling & Plumbing Ltd. Leads" <${smtpUser || 'no-reply@airlinxheating.ca'}>`,
           to: notificationEmail,
           subject: `New Lead: ${interested_in} - ${name}`,
           html: `
@@ -108,7 +108,7 @@ export default async function handler(req, res) {
               </div>
               <div style="padding: 24px; color: #333; background-color: #fcfcfc;">
                 <p style="font-size: 16px; margin-top: 0;">Hello,</p>
-                <p style="font-size: 15px;">A new appointment request has been submitted through the Airlinx website form. Here are the details:</p>
+                <p style="font-size: 15px;">A new appointment request has been submitted through the Airlinx Heating, Cooling & Plumbing Ltd. website form. Here are the details:</p>
                 
                 <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
                   <tr style="background-color: #f1f5f9;">

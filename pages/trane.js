@@ -37,7 +37,7 @@ const Trane = () => {
         style={{ color: 'white', fontWeight: 'bold', borderBottom: '1px solid transparent' }}
         onMouseEnter={(e) => { e.target.style.borderBottom = '1px solid white'; e.target.style.textDecoration = 'none'; }}
         onMouseLeave={(e) => { e.target.style.borderBottom = '1px solid transparent'; e.target.style.textDecoration = 'none'; }}
-      >Airlinx's heating and air conditioning services</a> are proudly meant to serve you the best.
+      >Airlinx Heating, Cooling & Plumbing Ltd. services</a> are proudly meant to serve you the best.
     </>
   ]
   return (
@@ -64,8 +64,8 @@ const Trane = () => {
                             <Box p={3}>
                               <Image
                                 src={BlueLogo}
-                                alt="Airlinxheating Logo"
-                                title='Airlinxheating Logo'
+                                alt="Airlinx Heating, Cooling & Plumbing Ltd. Logo"
+                                title='Airlinx Heating, Cooling & Plumbing Ltd. Logo'
                                 sizes="100vw"
                                 style={{
                                   width: "100%",
@@ -153,7 +153,7 @@ const Trane = () => {
         <FeaturedCoolingServices />
         <HighlySkilled />
         <Testimonial />
-        <FaqAndForm faq={true} faqBlackTitle="Heating & Cooling" faqBlueTitle="FAQ" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
+        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
 
       </main>
     </>
