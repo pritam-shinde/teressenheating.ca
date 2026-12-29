@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-106.webp'
 import BBB from '../public/certification/cer1.webp'
@@ -38,12 +37,11 @@ const Keeprite = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Keeprite Furnace Maintenance Services in Burnaby - Airlinx</title>
-        <meta name="description" content="Upgrade your comfort with Keeprite heating and cooling solutions. Airlinx Heating provides expert HVAC installation and service you can trust." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/keeprite/" />
-      </Head>
+      <SeoHead
+        title="Keeprite Furnace Maintenance Services in Burnaby - Airlinx"
+        description="Upgrade your comfort with Keeprite heating and cooling solutions. Airlinx Heating provides expert HVAC installation and service you can trust."
+        canonical="https://airlinxheating.ca/keeprite/"
+      />
       <script type="application/ld+json">
         {
           `{

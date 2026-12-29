@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-109.webp'
@@ -31,13 +30,12 @@ const ConcordAir = () => {
   const ListArray = ["Concord air heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Concord Heating and Cooling Systems Service Expert - Airlinx</title>
-        <meta name="description" content="Airlinx Heating offers complete HVAC service for commercial & residential customers of Concord Heating. We offer emergency heating & cooling services." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/concord-air/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Concord Heating and Cooling Systems Service Expert - Airlinx"
+        description="Airlinx Heating offers complete HVAC service for commercial & residential customers of Concord Heating. We offer emergency heating & cooling services."
+        canonical="https://airlinxheating.ca/concord-air/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <section>
           <CommonBanner bg={BoilerMaintainanceBanner} title="Concord Air" color="#fff" variant="h1" />

@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { AppointmentForm, CommonBanner, SectionalHeading } from '../components/components'
+import { AppointmentForm, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/brand-page/brand.webp'
 import Brand1 from '../public/brand-page/Layer-103.webp'
 import Brand2 from '../public/brand-page/Layer-104.webp'
@@ -47,12 +46,11 @@ const Brand = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Services Provider for all Brands - Airlinx Heating</title>
-        <meta name="description" content="Airlinx Heating specializes in HVAC installation, repair, and maintenance services for major brands like Rheem, Carrier, Lennox, and Trane. Call today!" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/brand/" />
-      </Head>
+      <SeoHead
+        title="HVAC Services Provider for all Brands - Airlinx Heating"
+        description="Airlinx Heating specializes in HVAC installation, repair, and maintenance services for major brands like Rheem, Carrier, Lennox, and Trane. Call today!"
+        canonical="https://airlinxheating.ca/brand/"
+      />
 
       <main>
         <CommonBanner bg={Banner} title="Brand" color="#fff" variant="h1" />

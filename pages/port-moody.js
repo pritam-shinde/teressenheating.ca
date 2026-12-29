@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import PortMoodyLoc from '../public/port-moody/port-moody.webp'
@@ -71,13 +70,12 @@ const PortMoody = () => {
 
   return (
     <>
-      <Head>
-        <title>Commercial HVAC Maintenance Port Moody - Airlinx</title>
-        <meta name="description" content="Airlinx Heating provides professional commercial HVAC maintenance Port Moody solutions to protect your facility. Keep your business running smoothly." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/port-moody/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Commercial HVAC Maintenance Port Moody - Airlinx"
+        description="Airlinx Heating provides professional commercial HVAC maintenance Port Moody solutions to protect your facility. Keep your business running smoothly."
+        canonical="https://airlinxheating.ca/port-moody/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

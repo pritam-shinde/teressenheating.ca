@@ -5,10 +5,9 @@ import {
   Typography
 } from '@mui/material'
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/tankless-water-heater/hvac-technician-adjusting-boiler-controls.jpg'
 import tanklessInstallImg from '../public/tankless-water-heater/tankless-install-tall.jpg'
@@ -193,15 +192,11 @@ const TanklessWaterHeaterPage = () => {
 
   return (
     <>
-      <Head>
-        <title>Tankless Water Heater Service Burnaby | Repair & Install</title>
-        <meta
-          name="description"
-          content="Tankless water heater service in Burnaby: repair, installation, flushing and maintenance. Airlinx offers Licensed technicians, 24/7 emergency. Contact now."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/tankless-water-heaters/" />
-      </Head>
+      <SeoHead
+        title="Tankless Water Heater Service Burnaby | Repair & Install"
+        description="Tankless water heater service in Burnaby: repair, installation, flushing and maintenance. Airlinx offers Licensed technicians, 24/7 emergency. Contact now."
+        canonical="https://airlinxheating.ca/tankless-water-heaters/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

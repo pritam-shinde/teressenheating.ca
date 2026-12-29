@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner } from '../components/components'
+import { CommonBanner, SeoHead } from '../components/components'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-115.webp'
 import BBB from '../public/certification/cer1.webp'
@@ -42,13 +41,12 @@ const Trane = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Expert Trane Furnace Service by Skilled Technicians- Airlinx</title>
-        <meta name="description" content="The Trane Furnace experts at Airlinx Heating are factory-trained, certified and insured. We install and service Trane furnace systems. Book Now." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/trane/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Expert Trane Furnace Service by Skilled Technicians- Airlinx"
+        description="The Trane Furnace experts at Airlinx Heating are factory-trained, certified and insured. We install and service Trane furnace systems. Book Now."
+        canonical="https://airlinxheating.ca/trane/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <CommonBanner bg={BoilerMaintainanceBanner} title="Trane" color="#fff" variant="h1" />
       <main>
         <section>

@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-117.webp'
@@ -32,13 +31,12 @@ const YorkBrand = () => {
   const ListArray = ["York heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>York Heating and Air Conditioning Service Expert - Airlinx</title>
-        <meta name="description" content="Airlinx Heating and Air Conditioning Service provide experts for York heating & air conditioning installation, repair and maintenance services in Burnaby." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/york-brand/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="York Heating and Air Conditioning Service Expert - Airlinx"
+        description="Airlinx Heating and Air Conditioning Service provide experts for York heating & air conditioning installation, repair and maintenance services in Burnaby."
+        canonical="https://airlinxheating.ca/york-brand/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="York Brand" color="#fff" variant="h1" />
         <section>

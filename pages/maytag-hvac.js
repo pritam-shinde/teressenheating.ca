@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-111.webp'
@@ -32,13 +31,12 @@ const MaytagHVAC = () => {
   const ListArray = ["We have trained Maytag HVAC experienced professionals.", " Our technicians are well-trained and skilled.", "We are the best Maytag heating and installation service provider.", "Airlinx Heating, Cooling & Plumbing Ltd. and Air conditioning services has been providing heating services proudly in the world."]
   return (
     <>
-      <Head>
-        <title>Trained Maytag HVAC Experienced Professionals - Airlinx</title>
-        <meta name="description" content="If your Maytag HVAC isn’t working properly, trust Airlinx Heating for expert diagnosis and reliable repair solutions. Contact today for emergency service" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/maytag-hvac/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Trained Maytag HVAC Experienced Professionals - Airlinx"
+        description="If your Maytag HVAC isn’t working properly, trust Airlinx Heating for expert diagnosis and reliable repair solutions. Contact today for emergency service"
+        canonical="https://airlinxheating.ca/maytag-hvac/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Maytag Hvac" color="#fff" variant="h1" />
         <section>

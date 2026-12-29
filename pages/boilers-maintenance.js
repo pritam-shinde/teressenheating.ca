@@ -7,10 +7,9 @@ import {
   Grid,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Repair from '../public/boilerMaintanance/image.webp'
 import BoilerMaintainanceBanner from '../public/boilerMaintanance/maintainencebg.webp'
@@ -236,15 +235,11 @@ const BoilerMaintenancePage = () => {
 
   return (
     <>
-      <Head>
-        <title>Boiler Maintenance Burnaby | Yearly Boiler Service | Airlinx</title>
-        <meta
-          name="description"
-          content="Professional boiler maintenance in Burnaby, Vancouver, Lower Mainland and North Shore. Get yearly boiler servicing and safety checks by Airlinx Heating."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/boilers-maintenance/" />
-      </Head>
+      <SeoHead
+        title="Boiler Maintenance Burnaby | Yearly Boiler Service | Airlinx"
+        description="Professional boiler maintenance in Burnaby, Vancouver, Lower Mainland and North Shore. Get yearly boiler servicing and safety checks by Airlinx Heating."
+        canonical="https://airlinxheating.ca/boilers-maintenance/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

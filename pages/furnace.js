@@ -18,10 +18,9 @@ import {
   Grid,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/furnace/furnace-bg.webp'
 import Furnace from '../public/furnace/furnace.webp'
@@ -268,15 +267,11 @@ const FurnacePage = () => {
 
   return (
     <>
-      <Head>
-        <title>Furnace Repair Burnaby | Installation & Service | Airlinx</title>
-        <meta
-          name="description"
-          content="Furnace repair in Burnaby, 24/7. Airlinx provides furnace installation, replacement, and maintenance by licensed technicians. Get free quotes; call us now."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/furnace/" />
-      </Head>
+      <SeoHead
+        title="Furnace Repair Burnaby | Installation & Service | Airlinx"
+        description="Furnace repair in Burnaby, 24/7. Airlinx provides furnace installation, replacement, and maintenance by licensed technicians. Get free quotes; call us now."
+        canonical="https://airlinxheating.ca/furnace/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

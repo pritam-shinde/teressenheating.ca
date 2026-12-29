@@ -1,4 +1,4 @@
-import Head from 'next/head'
+import { SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import { About, Appointment, BrandSlider, Facilities, FaqAndForm, Hero, Service, Testimonial, WhyChoose } from '../sections/sections'
 
@@ -17,12 +17,11 @@ const index = () => {
 
   return (
     <>
-      <Head>
-        <title>Airlinx Heating and Cooling Services - HVAC Contractor Burnaby</title>
-        <meta name="description" content="Looking for a top HVAC contractor in Burnaby? Airlinx Heating offers expert heating, AC, and boiler services with 24/7 emergency support. Contact today!" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/" />
-      </Head>
+      <SeoHead
+        title="Airlinx Heating & Cooling - HVAC Contractor Burnaby"
+        description="Looking for a top HVAC contractor in Burnaby? Airlinx Heating offers expert heating, AC, and boiler services with 24/7 emergency support. Contact today!"
+        canonical="https://airlinxheating.ca/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

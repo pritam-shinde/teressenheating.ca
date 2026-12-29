@@ -1,10 +1,9 @@
 import React, { useEffect, useState } from 'react'
-import Head from 'next/head'
 import Link from 'next/link'
 import WPAPI from 'wpapi'
 import { useRouter } from 'next/router'
 import Banner from '../../../public/blog/blog.webp'
-import { BlogCommonSidebar, CommonBanner, BlueFilledBtn, GreyFilledBtn } from '../../../components/components'
+import { BlogCommonSidebar, CommonBanner, BlueFilledBtn, GreyFilledBtn, SeoHead } from '../../../components/components'
 import { Box, Container, Grid, Card, CardContent, CardMedia, Typography } from '@mui/material'
 import Styles from '../../../styles/Blog.module.css'
 import { filterAllowedBlogs, blog_slugs_string, sanitizePostSummary, sanitizeSidebarBlogs } from '../../../constants/blog-constant'
@@ -78,12 +77,11 @@ const SingleCategory = ({ data, sidebarBlogs = [], category = [] }) => {
 
     return (
         <>
-            <Head>
-                <title>{data ? data[0] ? data[0].name ? data[0].name : null : null : null} - airlinxheating.ca</title>
-                <meta name="description" content={data ? data[0] ? data[0].name ? `Read Airlinx Heating blog posts in the ${data[0].name} category.` : null : null : null} />
-                <meta name="robots" content="index, follow" />
-                <link rel="canonical" href={`https://airlinxheating.ca/blog/category/${data ? data[0] ? data[0].slug ? data[0].slug : null : null : null}/`} />
-            </Head>
+            <SeoHead
+                title={`${data?.[0]?.name || 'Blog Category'} - Airlinx Heating`}
+                description={data?.[0]?.name ? `Read Airlinx Heating blog posts in the ${data[0].name} category.` : 'Read Airlinx Heating blog posts by category.'}
+                canonical={data?.[0]?.slug ? `https://airlinxheating.ca/blog/category/${data[0].slug}/` : 'https://airlinxheating.ca/blog/'}
+            />
             <main>
                 <CommonBanner bg={Banner} title={data ? data[0] ? data[0].name ? data[0].name : null : null : null} />
                 <section>

@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import NewWestminsterLoc from '../public/new-westminster/new-westminster.webp'
@@ -71,13 +70,12 @@ const NewWestminar = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Services In New Westminster - Airlinx Heating</title>
-        <meta name="description" content="Make your home feel comfortable year-round. Airlinx Heating offers expert HVAC services in New Westminster, including professional repairs & installation" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/new-westminster/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC Services In New Westminster - Airlinx Heating"
+        description="Make your home feel comfortable year-round. Airlinx Heating offers expert HVAC services in New Westminster, including professional repairs & installation"
+        canonical="https://airlinxheating.ca/new-westminster/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

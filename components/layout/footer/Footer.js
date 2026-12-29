@@ -348,7 +348,7 @@ const Footer = () => {
                                 <Box>
                                     <Grid container>
                                         <Grid item xs={12} md={10} className="mx-auto">
-                                            <box
+                                            <Box
                                                 className={`${width > 320 ? "d-flex" : "flex-column"} justify-content-center`}
                                             >
                                                 <Box px={1}>
@@ -376,7 +376,7 @@ const Footer = () => {
                                                         <a className="headingSecond text-white"> Terms Of Service</a>
                                                     </Link>
                                                 </Box>
-                                            </box>
+                                            </Box>
                                         </Grid>
                                     </Grid>
                                 </Box>

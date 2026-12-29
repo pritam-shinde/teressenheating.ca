@@ -1,9 +1,8 @@
 import { CheckCircleOutline, Circle } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/financing-opt/financing-bg.webp'
 import { BrandSlider, FaqAndForm, FeaturedHeatingServices, HighlySkilled, PopularService, Testimonial } from '../sections/sections'
@@ -26,13 +25,12 @@ const FinancingOption = () => {
 
   return (
     <>
-      <Head>
-        <title>Affordable Heating & Cooling Financing Options - Airlinx</title>
-        <meta name="description" content="Upgrade your home comfort today and pay over time. Explore easy HVAC financing solutions from Airlinx Heating for new furnace, AC, or boiler installs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/financing-option/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Affordable Heating & Cooling Financing Options - Airlinx"
+        description="Upgrade your home comfort today and pay over time. Explore easy HVAC financing solutions from Airlinx Heating for new furnace, AC, or boiler installs."
+        canonical="https://airlinxheating.ca/financing-option/"
+      />
+      <JsonLd faqArr={arrayFaq} />
 
       <CommonBanner bg={Banner} title="Flexible HVAC Financing to Make Your Upgrade Affordable" color="#fff" variant="h1" />
       <main>

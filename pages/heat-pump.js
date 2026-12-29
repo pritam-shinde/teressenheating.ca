@@ -1,9 +1,8 @@
 import { Autorenew, Build, CheckCircleOutline, FlashOn, Handyman, Tune } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/heat-pump/banner.webp'
 import HeatPump from '../public/heat-pump/heat-pump.webp'
@@ -190,12 +189,11 @@ const HeatPumpPage = () => {
 
   return (
     <>
-      <Head>
-        <title>Heat Pump Installation Burnaby | Repair & Service | Airlinx</title>
-        <meta name="description" content="Heat pump installation in Burnaby plus repair, replacement & 24/7 emergency service by Airlinx Heating. Licensed heating contractor for 10 years." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/heat-pump/" />
-      </Head>
+      <SeoHead
+        title="Heat Pump Installation Burnaby | Repair & Service | Airlinx"
+        description="Heat pump installation in Burnaby plus repair, replacement & 24/7 emergency service by Airlinx Heating. Licensed heating contractor for 10 years."
+        canonical="https://airlinxheating.ca/heat-pump/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

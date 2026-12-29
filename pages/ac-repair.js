@@ -1,8 +1,7 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/acrepair/ac-repair-banner.webp'
 import ACRepair from '../public/acrepair/ac-repair.webp'
 import { FaqAndForm, FeaturedCoolingServices, HighlySkilled, Locations, PopularService, Testimonial } from '../sections/sections'
@@ -21,12 +20,11 @@ const AcRepair = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Air Conditioning Repair services | Airlinxheating </title>
-        <meta name="description" content="Our air conditioning repair services include any type of AC repair, installation, replacement or tune-ups for both residential and commercial customers." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/ac-repair/" />
-      </Head>
+      <SeoHead
+        title="Air Conditioning Repair services | Airlinxheating"
+        description="Our air conditioning repair services include any type of AC repair, installation, replacement or tune-ups for both residential and commercial customers."
+        canonical="https://airlinxheating.ca/ac-repair/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Fast, Reliable Air Conditioning Repair in Burnaby and Nearby" color="#fff" variant="h1" />
         <section>

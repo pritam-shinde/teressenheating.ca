@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner } from '../components/components'
+import { CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-120.webp'
@@ -37,13 +36,12 @@ const Amana = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Amana Furnace and Heating Experienced Technicians - Airlinx</title>
-        <meta name="description" content="Get your Amana furnace serviced by certified technicians, who will make sure your furnace system is operating at peak performance. Call Airlinx heating." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/amana/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Amana Furnace and Heating Experienced Technicians - Airlinx"
+        description="Get your Amana furnace serviced by certified technicians, who will make sure your furnace system is operating at peak performance. Call Airlinx heating."
+        canonical="https://airlinxheating.ca/amana/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <CommonBanner bg={BoilerMaintainanceBanner} title="Amana" color="#fff" variant="h1" />
       <main>
         <section>

@@ -22,10 +22,9 @@ import {
   TableRow,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/heat-pump-rebate/heat-pump-rebate-hero.webp'
 import HeatPumpImg from '../public/heat-pump-rebate/heat-pump-home-install.webp'
@@ -262,15 +261,11 @@ const HeatPumpRebatePage = () => {
 
   return (
     <>
-      <Head>
-        <title>Heat Pump Rebate Canada | National Rebate Guide | Airlinx</title>
-        <meta
-          name="description"
-          content="Learn how the National Heat Pump Rebate works, who may qualify for $2,000 to $10,000, & how Airlinx Heating can help in Vancouver and nearby areas."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/heat-pump-rebate/" />
-      </Head>
+      <SeoHead
+        title="Heat Pump Rebate Canada | National Rebate Guide | Airlinx"
+        description="Learn how the National Heat Pump Rebate works, who may qualify for $2,000 to $10,000, & how Airlinx Heating can help in Vancouver and nearby areas."
+        canonical="https://airlinxheating.ca/heat-pump-rebate/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

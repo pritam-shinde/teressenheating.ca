@@ -54,6 +54,16 @@ module.exports = {
         destination: '/air-conditioning-maintenance/',
         permanent: true,
       },
+      {
+        source: '/shop/',
+        destination: '/services/',
+        permanent: true,
+      },
+      {
+        source: '/your-local-lennox-dealer/',
+        destination: '/lennox-hvac/',
+        permanent: true,
+      },
     ];
   },
   reactStrictMode: true,

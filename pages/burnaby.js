@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import BurnabyLoc from '../public/burnaby/burnaby.webp'
@@ -71,13 +70,12 @@ const Burnaby = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Repair Burnaby - Emergency Heating & Cooling - Airlinx</title>
-        <meta name="description" content="Fast, licensed HVAC repair Burnaby solutions. Airlinx Heating services furnaces, boilers, heat pumps, and gas fireplaces. Call today for a local pro team." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/burnaby/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC Repair Burnaby - Emergency Heating & Cooling - Airlinx"
+        description="Fast, licensed HVAC repair Burnaby solutions. Airlinx Heating services furnaces, boilers, heat pumps, and gas fireplaces. Call today for a local pro team."
+        canonical="https://airlinxheating.ca/burnaby/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

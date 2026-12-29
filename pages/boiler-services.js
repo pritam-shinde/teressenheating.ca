@@ -5,10 +5,9 @@ import {
   Typography
 } from '@mui/material'
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/boiler/boiler-service-banner.jpg'
 import boilerServiceImg from '../public/boiler/boiler-service.webp'
@@ -244,15 +243,11 @@ const BoilerServicePage = () => {
 
   return (
     <>
-      <Head>
-        <title>Boiler Services in Burnaby | 24/7 Help | Airlinx Heating</title>
-        <meta
-          name="description"
-          content="Boiler services by Airlinx Heating. Contact for gas boiler repair, new boiler installation and maintenance. Get 24 hour help in Burnaby & nearby areas."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/boiler-services/" />
-      </Head>
+      <SeoHead
+        title="Boiler Services in Burnaby | 24/7 Help | Airlinx Heating"
+        description="Boiler services by Airlinx Heating. Contact for gas boiler repair, new boiler installation and maintenance. Get 24 hour help in Burnaby & nearby areas."
+        canonical="https://airlinxheating.ca/boiler-services/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

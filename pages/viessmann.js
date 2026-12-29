@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-116.webp'
@@ -31,13 +30,12 @@ const Viessmann = () => {
   const ListArray = ["Viessmann heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Viessmann Heat Pump & Furnace Experts Technicians - Airlinx</title>
-        <meta name="description" content="Airlinx Heating offers professional Viessmann HVAC and boiler services, including installation, repair, and maintenance. Enjoy efficient home comfort." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/viessmann/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Viessmann Heat Pump & Furnace Experts Technicians - Airlinx"
+        description="Airlinx Heating offers professional Viessmann HVAC and boiler services, including installation, repair, and maintenance. Enjoy efficient home comfort."
+        canonical="https://airlinxheating.ca/viessmann/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Viessmann" color="#fff" variant="h1" />
         <section>

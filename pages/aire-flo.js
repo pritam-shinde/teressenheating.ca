@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-119.webp'
@@ -33,13 +32,12 @@ const AireFlo = () => {
 
   return (
     <>
-      <Head>
-        <title>Aire-Flo Heating & Cooling Services - Airlinx Heating</title>
-        <meta name="description" content="Airlinx Heating will help you with an expert solution for Air Flo heating and Cooling Services in Burnaby at your home and discussing your comfort needs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/aire-flo/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Aire-Flo Heating & Cooling Services - Airlinx Heating"
+        description="Airlinx Heating will help you with an expert solution for Air Flo heating and Cooling Services in Burnaby at your home and discussing your comfort needs."
+        canonical="https://airlinxheating.ca/aire-flo/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Aire Flo" color="#fff" />
         <section>

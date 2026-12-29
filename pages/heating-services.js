@@ -20,10 +20,9 @@ import {
   TableRow,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/heating-service/heating-services-hero.webp'
 import HeatingHomeImg from '../public/heating-service/heating-service-home.webp'
@@ -334,15 +333,11 @@ const HeatingService = () => {
 
   return (
     <>
-      <Head>
-        <title>Heating Services Burnaby, Vancouver &amp; North Shore | Airlinx</title>
-        <meta
-          name="description"
-          content="Need heating services? Airlinx Heating repairs, installs and services furnaces, boilers, heat pumps and gas fireplaces in Metro Vancouver. 604-363-6622"
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/heating-services/" />
-      </Head>
+      <SeoHead
+        title="Heating Services Burnaby, Vancouver & North Shore | Airlinx"
+        description="Need heating services? Airlinx Heating repairs, installs and services furnaces, boilers, heat pumps and gas fireplaces in Metro Vancouver. 604-363-6622"
+        canonical="https://airlinxheating.ca/heating-services/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-128.webp'
@@ -32,13 +31,12 @@ const Ameristar = () => {
 
   return (
     <>
-      <Head>
-        <title>Expert Technicians For Ameristar Products Services - Airlinx</title>
-        <meta name="description" content="We have 24/7 Ameristar heating & Cooling servicing. With long years of work experience, Airlinx Heating serve you with our quality and affordable services" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/ameristar/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Expert Technicians For Ameristar Products Services - Airlinx"
+        description="We have 24/7 Ameristar heating & Cooling servicing. With long years of work experience, Airlinx Heating serve you with our quality and affordable services"
+        canonical="https://airlinxheating.ca/ameristar/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Ameristar" color="#fff" variant="h1" />
         <section>

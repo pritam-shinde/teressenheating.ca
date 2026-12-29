@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/emergency/emergency.webp'
 import { BrandSlider, FaqAndForm, FeaturedHeatingServices, HighlySkilled, PopularService, Testimonial } from '../sections/sections'
@@ -25,13 +24,12 @@ const Emergency = () => {
 
   return (
     <>
-      <Head>
-        <title>24/7 Emergency Heating & Cooling Service - Airlinx</title>
-        <meta name="description" content="HVAC failure? Don't panic. Airlinx Heating provides 24/7 emergency heating and cooling service in Burnaby for fast furnace, boiler, and AC repairs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/emergency/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="24/7 Emergency Heating & Cooling Service - Airlinx"
+        description="HVAC failure? Don't panic. Airlinx Heating provides 24/7 emergency heating and cooling service in Burnaby for fast furnace, boiler, and AC repairs."
+        canonical="https://airlinxheating.ca/emergency/"
+      />
+      <JsonLd faqArr={arrayFaq} />
 
       <main>
         <CommonBanner bg={Banner} title="Emergency HVAC Services When Heating or Cooling Fails" color="#fff" variant="h1" />

@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-110.webp'
@@ -32,13 +31,12 @@ const Luxair = () => {
   const ListArray = ["We have trained Luxaire HVAC experienced professionals.", "Our technicians are well-trained and skilled.", "We are the best Luxaire heating and installation service provider.", "Airlinx Heating, Cooling & Plumbing Ltd. and Air conditioning services has been providing heating services proudly in the world."]
   return (
     <>
-      <Head>
-        <title>Luxaire HVAC Service Experts for Your Home - Airlinx</title>
-        <meta name="description" content="Choose Luxaire HVAC solutions from Airlinx Heating for reliable year-round comfort. Professional services for furnaces, AC units, and heat pumps." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/luxaire/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Luxaire HVAC Service Experts for Your Home - Airlinx"
+        description="Choose Luxaire HVAC solutions from Airlinx Heating for reliable year-round comfort. Professional services for furnaces, AC units, and heat pumps."
+        canonical="https://airlinxheating.ca/luxaire/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <CommonBanner bg={BoilerMaintainanceBanner} title="Luxaire" color="#fff" variant="h1" />
       <main>
         <section>

@@ -1,5 +1,5 @@
-import Head from 'next/head'
 import React from 'react'
+import { SeoHead } from '../../components/components'
 import BlogArchiveView from '../../components/blog/BlogArchiveView'
 import {
   BLOGS_PER_PAGE,
@@ -70,15 +70,11 @@ export const getStaticProps = async () => {
 const Blog = ({ data, sidebarBlogs, category, currentPage, totalPages, totalPosts }) => {
   return (
     <>
-      <Head>
-        <title>HVAC, Heating &amp; Cooling Advice Blogs - Airlinx Heating</title>
-        <meta
-          name='description'
-          content='Stay comfortable all year! Explore the Airlinx Heating blog for expert advice on furnace maintenance, AC energy savings, and troubleshooting tips.'
-        />
-        <meta name='robots' content='index, follow' />
-        <link rel='canonical' href='https://airlinxheating.ca/blog/' />
-      </Head>
+      <SeoHead
+        title='HVAC, Heating & Cooling Advice Blogs - Airlinx Heating'
+        description='Stay comfortable all year! Explore the Airlinx Heating blog for expert advice on furnace maintenance, AC energy savings, and troubleshooting tips.'
+        canonical='https://airlinxheating.ca/blog/'
+      />
       <main>
         <BlogArchiveView
           data={data}

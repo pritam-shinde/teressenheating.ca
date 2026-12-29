@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import RichmondLoc from '../public/richmond/richmond.webp'
@@ -71,13 +70,12 @@ const Richmond = () => {
 
   return (
     <>
-      <Head>
-        <title>Fast Solutions for Heating And Cooling Richmond - Airlinx</title>
-        <meta name="description" content="Get your home climate system fixed fast. Airlinx Heating provides rapid heating and cooling Richmond solutions for broken furnaces, boilers, and ACs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/richmond/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Fast Solutions for Heating And Cooling Richmond - Airlinx"
+        description="Get your home climate system fixed fast. Airlinx Heating provides rapid heating and cooling Richmond solutions for broken furnaces, boilers, and ACs."
+        canonical="https://airlinxheating.ca/richmond/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

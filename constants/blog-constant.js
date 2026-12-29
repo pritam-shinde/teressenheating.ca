@@ -76,7 +76,14 @@ export const normalizeBlogBrandText = (html = '') => {
         return `__BLOG_MASK_${masks.length - 1}__`;
     });
     masked = masked.replace(/\bAirlinx(?:\s+(?:Heating(?:\s+Ltd\.?)?|heating))?/g, BRAND_FULL_HTML);
-    return masked.replace(/__BLOG_MASK_(\d+)__/g, (_, i) => masks[Number(i)]);
+    let restored = masked.replace(/__BLOG_MASK_(\d+)__/g, (_, i) => masks[Number(i)]);
+    return restored
+        .replace(/href=(["'])http:\/\/604-363-6622\1/gi, 'href=$1tel:604-363-6622$1')
+        .replace(/(https:\/\/airlinxheating\.ca)?\/boilers-service\//gi, (_, host) => `${host || ''}/boiler-services/`)
+        .replace(/(https:\/\/airlinxheating\.ca)?\/boilers-repair\//gi, (_, host) => `${host || ''}/boiler-repair/`)
+        .replace(/(https:\/\/airlinxheating\.ca)?\/ac-maintainance\//gi, (_, host) => `${host || ''}/air-conditioning-maintenance/`)
+        .replace(/(https:\/\/airlinxheating\.ca)?\/furnace-inspection\//gi, (_, host) => `${host || ''}/furnace/`)
+        .replace(/(https:\/\/airlinxheating\.ca)?\/boilers\//gi, (_, host) => `${host || ''}/boiler-services/`);
 };
 
 export const sanitizePostSummary = (post) => {

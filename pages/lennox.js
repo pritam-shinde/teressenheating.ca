@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-108.webp'
@@ -35,13 +34,12 @@ const Lennox = () => {
 
   return (
     <>
-      <Head>
-        <title>Lennox Air Conditioning Repairs Service Provider - Airlinx</title>
-        <meta name="description" content="Discover Lennox heating and cooling solutions from Airlinx Heating. We provide expert Lennox services to keep your home comfortable year-round." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/lennox/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Lennox Air Conditioning Repairs Service Provider - Airlinx"
+        description="Discover Lennox heating and cooling solutions from Airlinx Heating. We provide expert Lennox services to keep your home comfortable year-round."
+        canonical="https://airlinxheating.ca/lennox/"
+      />
+      <JsonLd faqArr={arrayFaq} />
 
       <CommonBanner bg={BoilerMaintainanceBanner} title="Lennox" color="#fff" variant="h1" />
       <main>

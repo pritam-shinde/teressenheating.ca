@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import Banner from '../public/promomotion/promotion.webp'
 import { BrandSlider, FaqAndForm, FeaturedHeatingServices, HighlySkilled, PopularService, Testimonial } from '../sections/sections'
 
@@ -28,12 +27,11 @@ const RebatesAndPromotion = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Deals, Rebates and Special Promotions - Airlinx</title>
-        <meta name="description" content="Looking to upgrade your furnace or heat pump? Find out how to qualify for thousands in utility rebates and current special promotions from Airlinx Heating." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/rebates-and-promotions/" />
-      </Head>
+      <SeoHead
+        title="HVAC Deals, Rebates and Special Promotions - Airlinx"
+        description="Looking to upgrade your furnace or heat pump? Find out how to qualify for thousands in utility rebates and current special promotions from Airlinx Heating."
+        canonical="https://airlinxheating.ca/rebates-and-promotions/"
+      />
 
       <main>
         <CommonBanner bg={Banner} title="HVAC Rebates & Promotions to Save on Your Home Comfort Upgrade" color="#fff" variant="h1" />

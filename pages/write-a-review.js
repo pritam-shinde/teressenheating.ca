@@ -1,7 +1,6 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { AppointmentForm, CommonBanner } from '../components/components'
+import { AppointmentForm, CommonBanner, SeoHead } from '../components/components'
 import Family from '../public/home/testimonial.webp'
 import Banner from '../public/write-review/review.webp'
 import { BrandSlider, Locations, Testimonial } from '../sections/sections'
@@ -9,12 +8,11 @@ import { BrandSlider, Locations, Testimonial } from '../sections/sections'
 const WriteAReview = () => {
   return (
     <>
-      <Head>
-        <title>Leave Us a Review - Share Your Experience With Airlinx</title>
-        <meta name="description" content="Your feedback helps us grow! Share your experience with Airlinx Heating and let us know how our heating, cooling, or repair services team helped you." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/write-a-review/" />
-      </Head>
+      <SeoHead
+        title="Leave Us a Review - Share Your Experience With Airlinx"
+        description="Your feedback helps us grow! Share your experience with Airlinx Heating and let us know how our heating, cooling, or repair services team helped you."
+        canonical="https://airlinxheating.ca/write-a-review/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Write A Review" color="#fff" />
         <section>

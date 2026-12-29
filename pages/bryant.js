@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-103.webp'
@@ -47,13 +46,12 @@ const Brynt = () => {
 
   return (
     <>
-      <Head>
-        <title>Professional Bryant Furnace Services - Airlinx Heating</title>
-        <meta name="description" content="Bryant Furnace Services at Airlinx Heating by Professional Technicians provides you with quality heating services. Contact today to Book an Appointment." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/bryant/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Professional Bryant Furnace Services - Airlinx Heating"
+        description="Bryant Furnace Services at Airlinx Heating by Professional Technicians provides you with quality heating services. Contact today to Book an Appointment."
+        canonical="https://airlinxheating.ca/bryant/"
+      />
+      <JsonLd faqArr={arrayFaq} />
 
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Bryant" color="#fff" variant="h1" />

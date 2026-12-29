@@ -1,18 +1,16 @@
 import { Box, Container, Grid } from '@mui/material'
-import Head from 'next/head'
-import { CommonBanner } from '../components/components'
+import { CommonBanner, SeoHead } from '../components/components'
 import Banner from '../public/contact/contact.webp'
 import { Facilities, FaqAndForm } from '../sections/sections'
 
 const ContactUs = () => {
   return (
     <>
-      <Head>
-        <title>Contact for Emergency Heating And Cooling Service​ - Airlinx</title>
-        <meta name="description" content="Ready to upgrade your system or need a quick fix? Contact Airlinx Heating for top-tier AC installation, furnace repair, and maintenance services. Book Now." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/contact-us/" />
-      </Head>
+      <SeoHead
+        title="Contact for Emergency Heating And Cooling Service​ - Airlinx"
+        description="Ready to upgrade your system or need a quick fix? Contact Airlinx Heating for top-tier AC installation, furnace repair, and maintenance services. Book Now."
+        canonical="https://airlinxheating.ca/contact-us/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Contact" color="#fff" variant="h1" />
         <Facilities />

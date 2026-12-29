@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import NorthVancouverLoc from '../public/north-vancouver/North-Vancouver.webp'
@@ -71,13 +70,12 @@ const NorthVancouver = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC North Vancouver - Heating & Furnace - Airlinx</title>
-        <meta name="description" content="Looking for trusted HVAC North Vancouver services? Airlinx Heating delivers professional furnace repairs, boiler maintenance, and heat pump installs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/north-vancouver/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC North Vancouver - Heating & Furnace - Airlinx"
+        description="Looking for trusted HVAC North Vancouver services? Airlinx Heating delivers professional furnace repairs, boiler maintenance, and heat pump installs."
+        canonical="https://airlinxheating.ca/north-vancouver/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -1,8 +1,7 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Button, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import { useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/career/career-bg.webp'
 
 const Careers = () => {
@@ -10,12 +9,11 @@ const Careers = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Jobs and Career Opportunities - Airlinx Heating</title>
-        <meta name="description" content="Build your future with Airlinx Heating. We offer competitive pay, a supportive work environment, & great career paths for licensed HVAC experts in Canada." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/careers/" />
-      </Head>
+      <SeoHead
+        title="HVAC Jobs and Career Opportunities - Airlinx Heating"
+        description="Build your future with Airlinx Heating. We offer competitive pay, a supportive work environment, & great career paths for licensed HVAC experts in Canada."
+        canonical="https://airlinxheating.ca/careers/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Career" color="#fff" />
         <section>

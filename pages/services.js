@@ -1,8 +1,7 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { AppointmentForm, BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { AppointmentForm, BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import AcRepair from '../public/home/s3.webp'
 import Family from '../public/home/testimonial.webp'
 import AirConditioner from '../public/service/air-conditioner.jpg'
@@ -12,12 +11,11 @@ import { Appointment } from '../sections/sections'
 const Service = () => {
   return (
     <>
-      <Head>
-        <title>HVAC, Furnace, Heating and Cooling Services Canada - Airlinx</title>
-        <meta name="description" content="Need professional HVAC care? Airlinx Heating offers top installation, repair, and maintenance service for furnaces, boilers, heat pumps, and ACs in Canada." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/services/" />
-      </Head>
+      <SeoHead
+        title="HVAC, Furnace, Heating and Cooling Services Canada - Airlinx"
+        description="Need professional HVAC care? Airlinx Heating offers top installation, repair, and maintenance service for furnaces, boilers, heat pumps, and ACs in Canada."
+        canonical="https://airlinxheating.ca/services/"
+      />
       <main>
         <CommonBanner bg={Banner} title="HVAC Services" color="#fff" />
         <section>

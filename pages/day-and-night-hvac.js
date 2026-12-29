@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-127.webp'
@@ -32,13 +31,12 @@ const DayNightHVAC = () => {
   const ListArray = ["Day and night HVAC heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Day & Night HVAC Service Expert Technicians - Airlinx</title>
-        <meta name="description" content="Airlinx Heating is the most trusted company for your Day and Night HVAC service needs. Our professionals are licensed, trained, and experienced." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/day-and-night-hvac/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Day & Night HVAC Service Expert Technicians - Airlinx"
+        description="Airlinx Heating is the most trusted company for your Day and Night HVAC service needs. Our professionals are licensed, trained, and experienced."
+        canonical="https://airlinxheating.ca/day-and-night-hvac/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Day and Night HVAC" color="#fff" variant="h1" />
         <section>

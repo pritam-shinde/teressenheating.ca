@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-125.webp'
@@ -31,13 +30,12 @@ const Comfortmaker = () => {
   const ListArray = ["We have trained Comfortmaker HVAC experienced professionals.", "Our technicians are well-trained and skilled.", "We are the best Comfortmaker heating and installation service provider.", "Airlinx Heating, Cooling & Plumbing Ltd. and Air conditioning services has been providing heating services proudly in the world."]
   return (
     <>
-      <Head>
-        <title>Comfortmaker Heating Pump Installation Services - Airlinx</title>
-        <meta name="description" content="The Airlinx Heating Company installs Comfortmaker heating pumps and provides their customers with the most up-to-date installation in Burnaby." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/comfortmaker/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Comfortmaker Heating Pump Installation Services - Airlinx"
+        description="The Airlinx Heating Company installs Comfortmaker heating pumps and provides their customers with the most up-to-date installation in Burnaby."
+        canonical="https://airlinxheating.ca/comfortmaker/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Comfortmaker" color="#fff" variant="h1" />
         <section>

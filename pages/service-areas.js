@@ -1,6 +1,5 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/areas/area2.webp'
 import { CertificationSlider, Different, FaqAndForm, Locations } from '../sections/sections'
 
@@ -22,12 +21,11 @@ const ServiceArea = () => {
 
   return (
     <>
-      <Head>
-        <title>Areas We Serve in Canada - Local HVAC Services - Airlinx</title>
-        <meta name="description" content="Wondering if we service your neighborhood? Check out the full list of cities and regions covered by the expert team at Airlinx Heating." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/service-areas/" />
-      </Head>
+      <SeoHead
+        title="Areas We Serve in Canada - Local HVAC Services - Airlinx"
+        description="Wondering if we service your neighborhood? Check out the full list of cities and regions covered by the expert team at Airlinx Heating."
+        canonical="https://airlinxheating.ca/service-areas/"
+      />
       <main className="page-area">
         <CommonBanner bg={Banner} title="HVAC Services in Burnaby and Nearby Areas" variant="h1" color="#fff" />
         <section>

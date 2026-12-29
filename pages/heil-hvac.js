@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-105.webp'
 import BBB from '../public/certification/cer1.webp'
@@ -31,13 +30,12 @@ const HeilHVAC = () => {
   const ListArray = ["Heil heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Heil Heating and Cooling Expert Service Provider - Airlinx</title>
-        <meta name="description" content="Airlinx Heating has been the trusted choice for heating, cooling, and air solutions for a long. Expertise in Heil Heating and Cooling systems Services." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/heil-hvac/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Heil Heating and Cooling Expert Service Provider - Airlinx"
+        description="Airlinx Heating has been the trusted choice for heating, cooling, and air solutions for a long. Expertise in Heil Heating and Cooling systems Services."
+        canonical="https://airlinxheating.ca/heil-hvac/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Heil HVAC" color="#fff" variant="h1" />
         <section>

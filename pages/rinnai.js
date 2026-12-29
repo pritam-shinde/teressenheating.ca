@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-114.webp'
@@ -32,13 +31,12 @@ const Rinnai = () => {
   const ListArray = ["Rinnai heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Rinnai Heating & Furnace Services in Burnaby - Airlinx</title>
-        <meta name="description" content="Airlinx Heating is a leading provider of Rinnai heating and furnace system services. We offer high-quality, affordable products and services in Canada." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/rinnai/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Rinnai Heating & Furnace Services in Burnaby - Airlinx"
+        description="Airlinx Heating is a leading provider of Rinnai heating and furnace system services. We offer high-quality, affordable products and services in Canada."
+        canonical="https://airlinxheating.ca/rinnai/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Rinnai" color="#fff" variant="h1" />
         <section>

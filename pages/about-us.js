@@ -1,8 +1,7 @@
 import { CheckCircle } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/about/tb-compressed.webp'
 import Work from '../public/about/work.webp'
 import { BrandSlider, FaqAndForm, Locations } from '../sections/sections'
@@ -23,12 +22,11 @@ const AboutUs = () => {
 
   return (
     <>
-      <Head>
-        <title>About Us - Premier HVAC Company Burnaby, BC - Airlinx</title>
-        <meta name="description" content="Discover the story behind Airlinx Heating. As a leading HVAC company in Burnaby, we are dedicated to providing honest, high-quality climate comfort." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/about-us/" />
-      </Head>
+      <SeoHead
+        title="About Us - Premier HVAC Company Burnaby, BC - Airlinx"
+        description="Discover the story behind Airlinx Heating. As a leading HVAC company in Burnaby, we are dedicated to providing honest, high-quality climate comfort."
+        canonical="https://airlinxheating.ca/about-us/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Who We Are" color="#fff" />
         <section>

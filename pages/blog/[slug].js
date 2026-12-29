@@ -1,7 +1,6 @@
 import React from 'react'
-import Head from 'next/head';
 import Banner from '../../public/blog/blog.webp'
-import { BlogCommonSidebar, CommonBanner } from '../../components/components'
+import { BlogCommonSidebar, CommonBanner, SeoHead } from '../../components/components'
 import { Box, Container, Grid } from '@mui/material';
 import { blog_slugs, blog_slugs_string, sanitizeSidebarBlogs, sanitizeSingleBlog } from '../../constants/blog-constant';
 import fallbackBlogs from '../../constants/fallback-blogs.json';
@@ -89,12 +88,14 @@ const SingleBlog = ({ data, sidebarBlogs = [], category = [] }) => {
         <>
             {
                 blog ? <>
-                    <Head>
-                        <title>{blog.yoast_head_json ? blog.yoast_head_json.title ? blog.yoast_head_json.title : null : null}</title>
-                        <meta name="description" content={blog.yoast_head_json ? blog.yoast_head_json.description ? blog.yoast_head_json.description : null : null} />
-                        <meta name="robots" content="index, follow" />
-                        <link rel="canonical" href={`https://airlinxheating.ca/blog/${blog.slug}/`} />
-                    </Head>
+                    <SeoHead
+                        title={blog?.yoast_head_json?.title || blog?.title?.rendered || 'Airlinx Heating Blog'}
+                        description={blog?.yoast_head_json?.description || ''}
+                        canonical={`https://airlinxheating.ca/blog/${blog.slug}/`}
+                        ogType="article"
+                        ogImage={blog?._embedded?.['wp:featuredmedia']?.[0]?.source_url}
+                        ogImageAlt={blog?._embedded?.['wp:featuredmedia']?.[0]?.alt_text || blog?.title?.rendered}
+                    />
                     <main>
                         <CommonBanner bg={Banner} blogBanner={true} title={blog ? blog.title ? blog.title.rendered ? blog.title.rendered : null : null : null} />
                         <section>

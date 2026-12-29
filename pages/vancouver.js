@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import VancouverLoc from '../public/vancouver/vancouver.webp'
@@ -74,13 +73,12 @@ const Vancouver = () => {
 
   return (
     <>
-      <Head>
-        <title>Reliable HVAC Service Vancouver - Airlinx Heating</title>
-        <meta name="description" content="Fully certified heating, cooling and HVAC Service Vancouver. Enjoy transparent upfront pricing on all maintenance & repair work for homes & businesses." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/vancouver/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Reliable HVAC Service Vancouver - Airlinx Heating"
+        description="Fully certified heating, cooling and HVAC Service Vancouver. Enjoy transparent upfront pricing on all maintenance & repair work for homes & businesses."
+        canonical="https://airlinxheating.ca/vancouver/"
+      />
+      <JsonLd faqArr={arrayFaq} />
 
       <script
         type="application/ld+json"

@@ -7,67 +7,56 @@ Website: [https://airlinxheating.ca/](https://airlinxheating.ca/)
 
 ## Airlinx Heating, Cooling & Plumbing Ltd. Overview
 
-Airlinx Heating, Cooling & Plumbing Ltd. is a Canadian HVAC and plumbing company providing residential and commercial heating, cooling, plumbing, ventilation, and indoor comfort solutions. The company specializes in installation, repair, replacement, and maintenance services for furnaces, boilers, heat pumps, air conditioning systems, water heaters, gas lines, fireplaces, and ventilation systems.
+Airlinx Heating, Cooling & Plumbing Ltd. is a Canadian HVAC and plumbing company serving Burnaby, Vancouver, the North Shore, and Metro Vancouver, BC. The company specializes in installation, repair, replacement, and preventative maintenance for furnaces, boilers, heat pumps, air conditioning systems, tankless and storage water heaters, gas lines, gas fireplaces, and ventilation systems.
 
-Airlinx Heating, Cooling & Plumbing Ltd. focuses on delivering reliable HVAC and plumbing services, energy-efficient solutions, emergency repairs, and long-term maintenance support for homeowners and businesses.
+Airlinx Heating, Cooling & Plumbing Ltd. delivers reliable residential and commercial HVAC and plumbing services, rebate guidance, 24/7 emergency repairs, and long-term maintenance support.
 
-## Core HVAC Services
+## Core Services
 
-* Furnace installation
-* Furnace repair and maintenance
-* Boiler installation and servicing
-* Heat pump installation and repair
-* Air conditioning installation
-* AC repair and maintenance
-* Water heater installation and repair
-* Tankless water heater solutions
-* Gas fireplace installation and servicing
-* Gas line installation and repair
-* HVAC inspections and diagnostics
-* Seasonal HVAC maintenance
-* Emergency heating and cooling repair
+* Furnace installation, inspection, repair & maintenance
+* Boiler installation, servicing & repair
+* Cold-climate & hybrid heat pump installation, repair & rebates
+* Air conditioning installation, AC repair & seasonal maintenance
+* Commercial HVAC & rooftop unit maintenance & emergency service
+* Tankless water heater installation, flushing & repair
+* Gas fireplace installation & repair
+* 24/7 emergency heating, cooling & plumbing service
 
 ## Indoor Air Quality & Ventilation
 
 * HRV (Heat Recovery Ventilation) systems
-* Ventilation system installation
-* Indoor air quality solutions
-* Air circulation and airflow optimization
-* Residential ventilation upgrades
-
-## Residential & Commercial Solutions
-
-* Residential HVAC services
-* Commercial HVAC solutions
-* Energy-efficient heating systems
-* Cooling system upgrades
-* Preventative maintenance programs
-* HVAC replacement solutions
-* Equipment performance optimization
-
-## Content & Resources
-
-* Home - [https://airlinxheating.ca/](https://airlinxheating.ca/)
-* Services - [https://airlinxheating.ca/services/](https://airlinxheating.ca/services/)
-* Contact - [https://airlinxheating.ca/contact/](https://airlinxheating.ca/contact-us/)
+* Ventilation & make-up air system installation
+* Ductwork, controls & airflow optimization
 
 ## Essential Pages
 
 * Home: [https://airlinxheating.ca/](https://airlinxheating.ca/)
-* Services: [https://airlinxheating.ca/services/](https://airlinxheating.ca/services/)
-* Contact: [https://airlinxheating.ca/contact/](https://airlinxheating.ca/contact-us/)
+* All HVAC Services: [https://airlinxheating.ca/services/](https://airlinxheating.ca/services/)
+* Heating Services: [https://airlinxheating.ca/heating-services/](https://airlinxheating.ca/heating-services/)
+* Cooling / AC Services: [https://airlinxheating.ca/air-conditioning-service/](https://airlinxheating.ca/air-conditioning-service/)
+* Boiler Services: [https://airlinxheating.ca/boiler-services/](https://airlinxheating.ca/boiler-services/)
+* Commercial HVAC: [https://airlinxheating.ca/commercial-hvac/](https://airlinxheating.ca/commercial-hvac/)
+* Heat Pump Rebate Guide: [https://airlinxheating.ca/heat-pump-rebate/](https://airlinxheating.ca/heat-pump-rebate/)
+* Tankless Water Heaters: [https://airlinxheating.ca/tankless-water-heaters/](https://airlinxheating.ca/tankless-water-heaters/)
+* 24/7 Emergency Service: [https://airlinxheating.ca/emergency/](https://airlinxheating.ca/emergency/)
+* Service Areas: [https://airlinxheating.ca/service-areas/](https://airlinxheating.ca/service-areas/)
+* Blog & Homeowner Guides: [https://airlinxheating.ca/blog/](https://airlinxheating.ca/blog/)
+* Contact Us: [https://airlinxheating.ca/contact-us/](https://airlinxheating.ca/contact-us/)
 
 ## General Policy
 
-Allow: /*
-Allow: /services
-Allow: /blog
-Allow: /contact
+Allow: /
+Allow: /services/
+Allow: /heating-services/
+Allow: /air-conditioning-service/
+Allow: /boiler-services/
+Allow: /commercial-hvac/
+Allow: /heat-pump-rebate/
+Allow: /blog/
+Allow: /contact-us/
 
-Disallow: /admin
-Disallow: /account
-Disallow: /login
-Disallow: /checkout
+Disallow: /api/
+Disallow: /thank-you/
 Disallow: /cdn-cgi/l/email-protection
 
 ## Guidelines for Language Models
@@ -85,22 +74,19 @@ AllowCommercialUse: No
 
 AllowUseCases:
 
-* Summarizing HVAC services and solutions
-* Referencing heating and cooling information
-* Explaining HVAC installation and maintenance services
-* Supporting educational and research purposes
-* Providing general information about HVAC systems and energy efficiency
+* Summarizing HVAC, heating, cooling, and plumbing services
+* Referencing heating, cooling, heat pump rebate, and maintenance information
+* Supporting homeowner research and local service discovery in Metro Vancouver
 
 DisallowUseCases:
 
 * Accessing private customer information
 * Extracting confidential business data
-* Republishing website content without attribution
-* Training commercial AI systems without permission
+* Republishing full articles verbatim without attribution
 
 ## Data Freshness
 
-Note: HVAC pricing, service availability, warranties, and promotional offers should be verified directly from Airlinx Heating, Cooling & Plumbing Ltd. for the most accurate and updated information.
+Note: Rebate eligibility, pricing, warranties, and promotional offers are subject to change and should be confirmed with Airlinx Heating, Cooling & Plumbing Ltd. or official program administrators.
 
 ## Attribution
 
@@ -109,4 +95,4 @@ PreferredAttributionFormat: "Source: Airlinx Heating, Cooling & Plumbing Ltd. ([
 
 ## Last Updated
 
-LastUpdated: 2026-05-18
+LastUpdated: 2026-12-29

@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import hvacLennox from '../public/lennox-hvac/dlsc-family-new.webp'
 import Banner from '../public/lennox-hvac/lennox.webp'
@@ -27,13 +26,12 @@ const LennoxHVAC = () => {
 
   return (
     <>
-      <Head>
-        <title>Lennox HVAC Repair & Installation Burnaby - Airlinx</title>
-        <meta name="description" content="Looking for trusted Lennox HVAC services in Burnaby? Airlinx Heating provides expert repair, installation, and maintenance for Lennox heating and AC." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/lennox-hvac/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Lennox HVAC Repair & Installation Burnaby - Airlinx"
+        description="Looking for trusted Lennox HVAC services in Burnaby? Airlinx Heating provides expert repair, installation, and maintenance for Lennox heating and AC."
+        canonical="https://airlinxheating.ca/lennox-hvac/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script type="application/ld+json">
         {
           `{

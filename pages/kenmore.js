@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-107.webp'
@@ -31,13 +30,12 @@ const Kenmore = () => {
   const ListArray = ["Kenmore air heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Kenmore HVAC Services - Professional Technicians - Airlinx</title>
-        <meta name="description" content="Airlinx Heating provides you with the Kenmore HVAC heating and cooling equipment service with sophisticated, quality-driven, and comfortable. Call Now." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/kenmore/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Kenmore HVAC Services - Professional Technicians - Airlinx"
+        description="Airlinx Heating provides you with the Kenmore HVAC heating and cooling equipment service with sophisticated, quality-driven, and comfortable. Call Now."
+        canonical="https://airlinxheating.ca/kenmore/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <section>
           <CommonBanner bg={BoilerMaintainanceBanner} title="Kenmore" color="#fff" variant="h1" />

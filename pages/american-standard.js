@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner } from '../components/components'
+import { CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-121.webp'
@@ -31,13 +30,12 @@ const AmericanStandard = () => {
   const ListArray = ["We have American standard furnace experienced professionals.", "We provide professional services at affordable pricing.", "We have insured and licensed products.", "American standard heating, maintenance, and repair services.", "Airlinx Heating, Cooling & Plumbing Ltd. services for all our clients who trust us."]
   return (
     <>
-      <Head>
-        <title>Professional American standard Heating Services - Airlinx</title>
-        <meta name="description" content="HVAC Services for Professional American Standard Heating Services by Airlinx Heating. We are a company with experience providing heating services." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/american-standard/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Professional American standard Heating Services - Airlinx"
+        description="HVAC Services for Professional American Standard Heating Services by Airlinx Heating. We are a company with experience providing heating services."
+        canonical="https://airlinxheating.ca/american-standard/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="American Standard" color="#fff" variant="h1" />
         <section>

@@ -30,7 +30,7 @@ const Facilities = () => {
                                                         height: "auto"
                                                     }} />
                                             </Box>
-                                            <Typography variant='p' className='text--grey fs-5 fw-semibold' gutterBottom>Certified Dealer</Typography>
+                                            <Typography variant='h3' component='p' className='text--grey fs-5 fw-semibold' sx={{ fontSize: '1.25rem !important', fontWeight: '600 !important', lineHeight: '1.2 !important', marginBottom: '0.35em !important' }} gutterBottom>Certified Dealer</Typography>
                                             <Typography className='para' align='center'>Trust, affordability, and quality are the pillars on which we work. Our certified dealers work 24*7 especially to serve you better.</Typography>
                                         </Box>
                                     </Grid>
@@ -49,7 +49,7 @@ const Facilities = () => {
                                                         height: "auto"
                                                     }} />
                                             </Box>
-                                            <Typography variant='p' className='text--grey fs-5 fw-semibold' gutterBottom>Request A Service Call</Typography>
+                                            <Typography variant='h3' component='p' className='text--grey fs-5 fw-semibold' sx={{ fontSize: '1.25rem !important', fontWeight: '600 !important', lineHeight: '1.2 !important', marginBottom: '0.35em !important' }} gutterBottom>Request A Service Call</Typography>
                                             <Typography className='para' align='center'>If you are facing any heating-related issues, then request a service call. We are here for your assistance and will give you the best of everything.</Typography>
                                         </Box>
                                     </Grid>
@@ -68,7 +68,7 @@ const Facilities = () => {
                                                         height: "auto"
                                                     }} />
                                             </Box>
-                                            <Typography variant='p' className='text--grey fs-5 fw-semibold' gutterBottom>Need Financing?</Typography>
+                                            <Typography variant='h3' component='p' className='text--grey fs-5 fw-semibold' sx={{ fontSize: '1.25rem !important', fontWeight: '600 !important', lineHeight: '1.2 !important', marginBottom: '0.35em !important' }} gutterBottom>Need Financing?</Typography>
                                             <Typography className='para' align='center'>If you need financing aid, we are there for your service. So, don&apos;t worry and leave all your worries to us. We will make your day better!</Typography>
                                         </Box>
                                     </Grid>

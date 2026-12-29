@@ -12,10 +12,9 @@ import {
   Grid,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/commercialHVAC/commercial-hvac-hero.webp'
 import CommercialRTUImg from '../public/commercialHVAC/commercial-rooftop-service.webp'
@@ -361,15 +360,11 @@ const CommercialHVAC = () => {
 
   return (
     <>
-      <Head>
-        <title>Commercial HVAC Services Vancouver &amp; Burnaby | Airlinx</title>
-        <meta
-          name="description"
-          content="Commercial HVAC services in Vancouver, Burnaby and the North Shore by Airlinx Heating—maintenance, repairs and emergency service. Contact us now."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/commercial-hvac/" />
-      </Head>
+      <SeoHead
+        title="Commercial HVAC Services Vancouver & Burnaby | Airlinx"
+        description="Commercial HVAC services in Vancouver, Burnaby and the North Shore by Airlinx Heating—maintenance, repairs and emergency service. Contact us now."
+        canonical="https://airlinxheating.ca/commercial-hvac/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

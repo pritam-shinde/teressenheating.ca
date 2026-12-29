@@ -1,8 +1,7 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/acInstallation/ac-installation-banner.webp'
 import ACInstallation from '../public/acInstallation/ac-installation.webp'
 import { FaqAndForm, FeaturedCoolingServices, HighlySkilled, Locations, PopularService, Testimonial } from '../sections/sections'
@@ -21,12 +20,11 @@ const AcInstallation = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Air Conditioning installation services | Airlinxheating </title>
-        <meta name="description" content="The best air conditioning installation services for residential and commercial ac systems are here. We have the best prices and come with a guarantee." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/ac-installation/" />
-      </Head>
+      <SeoHead
+        title="Air Conditioning installation services | Airlinxheating"
+        description="The best air conditioning installation services for residential and commercial ac systems are here. We have the best prices and come with a guarantee."
+        canonical="https://airlinxheating.ca/ac-installation/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Air Conditioning Installation in Burnaby" color="#fff" variant="h1" />
         <section>

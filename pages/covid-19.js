@@ -1,17 +1,25 @@
-import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
-import { AppointmentForm, CommonBanner } from '../components/components'
+import { CheckCircleOutline } from '@mui/icons-material'
+import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
+import Link from 'next/link'
+import { AppointmentForm, BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/covid/covid-safety-hero.webp'
 
 const Covid19 = () => {
+  const safetyProtocols = [
+    'Technicians sanitize tools, touchpoints, and work surfaces before and after every service visit.',
+    'Protective masks, gloves, and boot covers are worn on request inside homes and strata buildings.',
+    'Contactless digital estimates, invoices, and payment options are available for every appointment.',
+    'Daily wellness screening ensures only healthy, fit-for-duty technicians are dispatched to your property.',
+    'Zero-contact emergency furnace, boiler, and AC diagnostics are prioritized 24/7 across Metro Vancouver.'
+  ]
+
   return (
     <>
-      <Head>
-        <title>Covid - Airlinxheating.ca</title>
-        <meta name="description" content="" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/covid19/" />
-      </Head>
+      <SeoHead
+        title="COVID-19 Health & Safety Update | Airlinx Heating"
+        description="Learn how Airlinx Heating, Cooling & Plumbing Ltd. keeps homes safe with sanitization, PPE, and contactless HVAC service protocols across Metro Vancouver."
+        canonical="https://airlinxheating.ca/covid-19/"
+      />
       <main>
         <CommonBanner
           bg={Banner}
@@ -41,10 +49,46 @@ const Covid19 = () => {
                 <Box py={5}>
                   <Grid container spacing={5}>
                     <Grid item xs={12} md={6}>
-                      <Typography></Typography>
+                      <Box>
+                        <SectionalHeading
+                          blacktext="Safe & Clean"
+                          blueText="HVAC Service Protocols"
+                          variant="h2"
+                          align="left"
+                        />
+                        <Typography className="para mt-3">
+                          At Airlinx Heating, Cooling &amp; Plumbing Ltd., the health and safety of your household and our team always come first. Whether you need routine maintenance or an urgent repair in Burnaby, Vancouver, or nearby areas, our licensed technicians follow strict hygiene and low-contact job-site procedures on every visit.
+                        </Typography>
+                        <List className="mt-2">
+                          {safetyProtocols.map((item) => (
+                            <ListItem key={item} className="px-0">
+                              <ListItemIcon>
+                                <CheckCircleOutline className="text--blue" />
+                              </ListItemIcon>
+                              <ListItemText primary={item} />
+                            </ListItem>
+                          ))}
+                        </List>
+                        <Typography className="para mt-2">
+                          If your household has specific health requests or prefers contactless access to a mechanical room, let us know when you book or explore our <Link href="/services/" className="text--blue fw-semibold">HVAC services</Link>.
+                        </Typography>
+                        <Box mt={3}>
+                          <BlueFilledBtn anchor={true} btnlink="tel:604-363-6622" btnTitle="Call 604-363-6622" />
+                        </Box>
+                      </Box>
                     </Grid>
                     <Grid item xs={12} md={6}>
-                      <AppointmentForm />
+                      <Box>
+                        <SectionalHeading
+                          blacktext="Request"
+                          blueText="Contactless Service"
+                          variant="h2"
+                          align="left"
+                        />
+                        <Box mt={2}>
+                          <AppointmentForm />
+                        </Box>
+                      </Box>
                     </Grid>
                   </Grid>
                 </Box>

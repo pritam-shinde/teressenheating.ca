@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import WestVancouverLoc from '../public/west-vancouver/west-vancouver.webp'
@@ -71,13 +70,12 @@ const WestVancouver = () => {
 
   return (
     <>
-      <Head>
-        <title>Best Heating And Cooling Services West Vancouver - Airlinx</title>
-        <meta name="description" content="Need premium comfort solutions? Airlinx offers complete heating and cooling services West Vancouver homes trust for reliable repairs and installations." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/west-vancouver/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Best Heating And Cooling Services West Vancouver - Airlinx"
+        description="Need premium comfort solutions? Airlinx offers complete heating and cooling services West Vancouver homes trust for reliable repairs and installations."
+        canonical="https://airlinxheating.ca/west-vancouver/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

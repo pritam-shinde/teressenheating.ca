@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-129.webp'
 import BBB from '../public/certification/cer1.webp'
@@ -31,13 +30,12 @@ const Frigidaire = () => {
   const ListArray = ["Frigidaire air heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Frigidaire Heat Pump Maintenance in Canada - Airlinx</title>
-        <meta name="description" content="Frigidaire's Heat Pump Maintenance Plan in Airlinx heating ensures that you and your family are protected from the consequences of an HVAC breakdown." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/frigidaire/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Frigidaire Heat Pump Maintenance in Canada - Airlinx"
+        description="Frigidaire's Heat Pump Maintenance Plan in Airlinx heating ensures that you and your family are protected from the consequences of an HVAC breakdown."
+        canonical="https://airlinxheating.ca/frigidaire/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <section>
           <CommonBanner bg={BoilerMaintainanceBanner} title="Frigidaire" color="#fff" variant="h1" />

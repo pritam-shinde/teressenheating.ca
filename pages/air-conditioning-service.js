@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading, ServiceCommonSidebar } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead, ServiceCommonSidebar } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Air from '../public/cooling/ac.webp'
 import airConditioner from '../public/cooling/cooling-service.webp'
@@ -75,12 +74,11 @@ const AirConditioningService = () => {
 
   return (
     <>
-      <Head>
-        <title>Air Conditioning Service & Maintenance in Burnaby - Airlinx</title>
-        <meta name="description" content="Keep your home cool all summer long. Airlinx Heating offers professional air conditioning service, with 24/7 availability in Burnaby and nearby areas." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/air-conditioning-service/" />
-      </Head>
+      <SeoHead
+        title="Air Conditioning Service & Maintenance in Burnaby - Airlinx"
+        description="Keep your home cool all summer long. Airlinx Heating offers professional air conditioning service, with 24/7 availability in Burnaby and nearby areas."
+        canonical="https://airlinxheating.ca/air-conditioning-service/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

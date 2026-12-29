@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import CoquitlamLoc from '../public/coquitlam/Coquitlam.webp'
@@ -71,13 +70,12 @@ const Coquitlam = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Coquitlam - Heating & Furnace Repair - Airlinx</title>
-        <meta name="description" content="Looking for trusted HVAC Coquitlam services? Airlinx Heating delivers professional furnace repairs, boiler maintenance, and heat pump installations." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/coquitlam/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC Coquitlam - Heating & Furnace Repair - Airlinx"
+        description="Looking for trusted HVAC Coquitlam services? Airlinx Heating delivers professional furnace repairs, boiler maintenance, and heat pump installations."
+        canonical="https://airlinxheating.ca/coquitlam/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

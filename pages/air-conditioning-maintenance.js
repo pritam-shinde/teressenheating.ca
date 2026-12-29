@@ -1,8 +1,7 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/acmaintainance/ac-maintanance-banner.webp'
 import ACMaintanance from '../public/acmaintainance/ac-maintance.webp'
 import { FaqAndForm, FeaturedCoolingServices, HighlySkilled, Locations, PopularService, Testimonial } from '../sections/sections'
@@ -21,12 +20,11 @@ const AirConditioningMaintenance = () => {
     ]
     return (
         <>
-            <Head>
-                <title>Air Conditioning Maintenance Services | Airlinxheating </title>
-                <meta name="description" content="Airlinx has provided air conditioning maintenance services to residential and commercial customers throughout Canada and its area for a long. Contact us." />
-                <meta name="robots" content="index, follow" />
-                <link rel="canonical" href="https://airlinxheating.ca/air-conditioning-maintenance/" />
-            </Head>
+            <SeoHead
+              title="Air Conditioning Maintenance Services | Airlinxheating"
+              description="Airlinx has provided air conditioning maintenance services to residential and commercial customers throughout Canada and its area for a long. Contact us."
+              canonical="https://airlinxheating.ca/air-conditioning-maintenance/"
+            />
             <main>
                 <CommonBanner bg={Banner} title="Air Conditioning Maintenance & Tune-Ups" color="#fff" variant="h1" />
                 <section>

@@ -1,7 +1,6 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import MapleRidgeLoc from '../public/maple-ridge/maple-ridge.webp'
@@ -70,13 +69,12 @@ const MapleRidge = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC service and Furnace Repair Maple Ridge - Airlinx</title>
-        <meta name="description" content="Airlinx Heating provides HVAC, heating, cooling and expert furnace repair Maple Ridge solutions to get your home warm, safe, and comfortable tonight." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/maple-ridge/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC service and Furnace Repair Maple Ridge - Airlinx"
+        description="Airlinx Heating provides HVAC, heating, cooling and expert furnace repair Maple Ridge solutions to get your home warm, safe, and comfortable tonight."
+        canonical="https://airlinxheating.ca/maple-ridge/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

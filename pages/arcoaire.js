@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-122.webp'
 import BBB from '../public/certification/cer1.webp'
@@ -32,13 +31,12 @@ const Arcoaire = () => {
   const ListArray = [" We have the best Arcoaire HVAC technicians that help you with the best.", " We provide professional services at an affordable rates.", "Find the best Arcoaire HVAC heating installation services near you."]
   return (
     <>
-      <Head>
-        <title>HVAC Services for Arcoaire Heating Systems Burnaby - Airlinx</title>
-        <meta name="description" content="AC and heating installation, service, repair for Arcoaire furnaces by Airlinx heating. We help you get the most from your investment. Contact us Now." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/arcoaire/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC Services for Arcoaire Heating Systems Burnaby - Airlinx"
+        description="AC and heating installation, service, repair for Arcoaire furnaces by Airlinx heating. We help you get the most from your investment. Contact us Now."
+        canonical="https://airlinxheating.ca/arcoaire/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Arcoaire" color="#fff" variant="h1" />
         <section>

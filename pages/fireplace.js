@@ -14,10 +14,9 @@ import {
   Grid,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/fireplace/fireplace-heat.webp'
 import Fireplace from '../public/fireplace/fireplace.webp'
@@ -265,15 +264,11 @@ const FireplacePage = () => {
 
   return (
     <>
-      <Head>
-        <title>Gas Fireplace Service Burnaby &amp; Nearby | Airlinx</title>
-        <meta
-          name="description"
-          content="Gas fireplace service, repair, and installation in Burnaby and Vancouver by Airlinx Heating. Freestanding units, gas inserts, log sets and outdoor fireplaces."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/fireplace/" />
-      </Head>
+      <SeoHead
+        title="Gas Fireplace Service Burnaby & Nearby | Airlinx"
+        description="Gas fireplace service, repair, and installation in Burnaby and Vancouver by Airlinx Heating. Freestanding units, gas inserts, log sets and outdoor fireplaces."
+        canonical="https://airlinxheating.ca/fireplace/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

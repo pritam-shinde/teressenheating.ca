@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import PittMeadowsLoc from '../public/pitt-meadows/pitt-meadows.webp'
@@ -71,13 +70,12 @@ const PittMeadows = () => {
 
   return (
     <>
-      <Head>
-        <title>HVAC Service Pitt Meadows - Heating & Repair - Airlinx</title>
-        <meta name="description" content="Keep your home comfortable year-round. Trust Airlinx Heating for premium HVAC service Pitt Meadows, including fast emergency repairs and installs." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/pitt-meadows/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="HVAC Service Pitt Meadows - Heating & Repair - Airlinx"
+        description="Keep your home comfortable year-round. Trust Airlinx Heating for premium HVAC service Pitt Meadows, including fast emergency repairs and installs."
+        canonical="https://airlinxheating.ca/pitt-meadows/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

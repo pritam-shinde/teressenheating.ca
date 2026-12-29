@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-118.webp'
@@ -32,13 +31,12 @@ const Coleman = () => {
   const ListArray = ["Coleman heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Coleman heating Experienced Technicians - Airlinx</title>
-        <meta name="description" content="Whether you need a furnace, air conditioner, or any other heating or cooling equipment, Airlinx Heating will diagnose & repair your Coleman system quickly" />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/coleman/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Coleman heating Experienced Technicians - Airlinx"
+        description="Whether you need a furnace, air conditioner, or any other heating or cooling equipment, Airlinx Heating will diagnose & repair your Coleman system quickly"
+        canonical="https://airlinxheating.ca/coleman/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Coleman" color="#fff" variant="h1" />
         <section>

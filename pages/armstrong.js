@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-123.webp'
@@ -31,13 +30,12 @@ const Armstrong = () => {
   const ListArray = ["Armstrong HVAC heating/ AC experienced technicians make sure that you are served well.", "We have professional services at affordable pricing.", "All our experts are licensed experts.", "We provide the best heating, and air quality services for you."]
   return (
     <>
-      <Head>
-        <title>Armstrong Furnace and Air Conditioner Services - Airlinx</title>
-        <meta name="description" content="Airlinx heating offers HVAC repairs, furnace installation and furnace maintenance. We service Armstrong Furnace and Air Conditioner with comfort." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/armstrong/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Armstrong Furnace and Air Conditioner Services - Airlinx"
+        description="Airlinx heating offers HVAC repairs, furnace installation and furnace maintenance. We service Armstrong Furnace and Air Conditioner with comfort."
+        canonical="https://airlinxheating.ca/armstrong/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <section>
           <CommonBanner bg={BoilerMaintainanceBanner} title="Armstrong" color="#fff" variant="h1" />

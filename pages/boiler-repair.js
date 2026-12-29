@@ -15,10 +15,9 @@ import {
   TableRow,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/boiler/boiler-service-banner.jpg'
 import BoilerRepairImg from '../public/boiler/worker-repairing-water-heater.webp'
@@ -396,15 +395,11 @@ const BoilerRepairPage = () => {
 
   return (
     <>
-      <Head>
-        <title>Boiler Repair Vancouver & Burnaby | 24/7 Emergency Service</title>
-        <meta
-          name="description"
-          content="Boiler repair in Vancouver, Burnaby and the North Shore by Airlinx Heating. Emergency boiler repair, licensed gas fitters. Contact us now on 604-363-6622."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/boiler-repair/" />
-      </Head>
+      <SeoHead
+        title="Boiler Repair Vancouver & Burnaby | 24/7 Emergency Service"
+        description="Boiler repair in Vancouver, Burnaby and the North Shore by Airlinx Heating. Emergency boiler repair, licensed gas fitters. Contact us now on 604-363-6622."
+        canonical="https://airlinxheating.ca/boiler-repair/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

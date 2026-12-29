@@ -11,10 +11,9 @@ import {
   TableRow,
   Typography
 } from '@mui/material'
-import Head from 'next/head'
 import Image from 'next/image'
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner, SectionalHeading } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerInstallationBanner from '../public/boilerInstallation/boiler-install-hero.webp'
 import Installation from '../public/boiler/worker-repairing-water-heater.webp'
@@ -287,15 +286,11 @@ const BoilerInstallationPage = () => {
 
   return (
     <>
-      <Head>
-        <title>Boiler Installation Burnaby, Vancouver & North Shore</title>
-        <meta
-          name="description"
-          content="Boiler installation by Airlinx Heating in Burnaby, Vancouver and the North Shore. Licensed gas fitters, free written quotes. Call 604-363-6622."
-        />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/boilers-installation/" />
-      </Head>
+      <SeoHead
+        title="Boiler Installation Burnaby, Vancouver & North Shore"
+        description="Boiler installation by Airlinx Heating in Burnaby, Vancouver and the North Shore. Licensed gas fitters, free written quotes. Call 604-363-6622."
+        canonical="https://airlinxheating.ca/boilers-installation/"
+      />
 
       <JsonLd faqArr={arrayFaq} />
 

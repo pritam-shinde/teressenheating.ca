@@ -1,18 +1,16 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Link from 'next/link'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import Banner from '../public/privacy-policy/pp.webp'
 
 const PrivacyPolicy = () => {
     return (
         <>
-            <Head>
-                <title>Privacy Policy - Airlinx Heating</title>
-                <meta name="description" content="Read the Airlinx Heating Privacy Policy to understand how we collect, use, and protect your personal information and website usage data." />
-                <meta name="robots" content="index, follow" />
-                <link rel="canonical" href="https://airlinxheating.ca/privacy-policy/" />
-            </Head>
+            <SeoHead
+              title="Privacy Policy - Airlinx Heating"
+              description="Read the Airlinx Heating Privacy Policy to understand how we collect, use, and protect your personal information and website usage data."
+              canonical="https://airlinxheating.ca/privacy-policy/"
+            />
             <main>
                 <CommonBanner bg={Banner} title="Privacy Policy" color="#fff" />
                 <section>

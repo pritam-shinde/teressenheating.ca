@@ -1,10 +1,9 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-130.webp'
@@ -37,13 +36,12 @@ const Goodman = () => {
   ]
   return (
     <>
-      <Head>
-        <title>Goodman Furnace & Ac Repair Services - Airlinx</title>
-        <meta name="description" content="Airlinx's Goodman furnace repair service is one of the trusted services you will ever find. We always strive for excellence in everything we do for you." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/goodman/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Goodman Furnace & Ac Repair Services - Airlinx"
+        description="Airlinx's Goodman furnace repair service is one of the trusted services you will ever find. We always strive for excellence in everything we do for you."
+        canonical="https://airlinxheating.ca/goodman/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <CommonBanner bg={BoilerMaintainanceBanner} title="Goodman" color="#fff" variant="h1" />
       <main>
         <section>

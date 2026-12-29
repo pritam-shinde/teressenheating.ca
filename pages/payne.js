@@ -1,9 +1,8 @@
 import { CheckCircleOutline } from '@mui/icons-material'
 import { Box, Container, Grid, List, ListItem, ListItemIcon, ListItemText, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import { useEffect, useState } from 'react'
-import { CommonBanner, SectionalHeading } from '../components/components'
+import { CommonBanner, SectionalHeading, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import BoilerMaintainanceBanner from '../public/brand-page/brand.webp'
 import BrandLogo from '../public/brand-page/Layer-113.webp'
@@ -33,13 +32,12 @@ const Payne = () => {
   const ListArray = ["We are the pioneers in Payne products servicing.", "We provide professional Payne installation, repair, and maintenance services.", "Airlinx Heating, Cooling & Plumbing Ltd. and air conditioning services are providing timely heating and cooling services for you.", "We have the best cooling and heating technicians for your assistance."]
   return (
     <>
-      <Head>
-        <title>Payne Heating and Cooling Repair Services - Airlinx</title>
-        <meta name="description" content="Airlinx Heating and Cooling Repairs can help with Payne's heating or cooling emergency. We're always on call to help you when you need us most." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/payne/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Payne Heating and Cooling Repair Services - Airlinx"
+        description="Airlinx Heating and Cooling Repairs can help with Payne's heating or cooling emergency. We're always on call to help you when you need us most."
+        canonical="https://airlinxheating.ca/payne/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <main>
         <CommonBanner bg={BoilerMaintainanceBanner} title="Payne" color="#fff" variant="h1" />
         <section>

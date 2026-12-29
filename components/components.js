@@ -18,3 +18,6 @@ export {default as ServiceCommonSidebar} from './Sidebar/ServiceCommonSidebar'
 
 //form
 export {default as AppointmentForm} from './form/AppointmentForm'
+
+//seo
+export {default as SeoHead} from './SeoHead'

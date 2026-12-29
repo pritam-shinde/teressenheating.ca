@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import TsawwassenLoc from '../public/tsawwassen/tsawwassen.webp'
@@ -71,13 +70,12 @@ const Tsawwasses = () => {
 
   return (
     <>
-      <Head>
-        <title>Top-Rated HVAC and Furnace Service Tsawwassen - Airlinx</title>
-        <meta name="description" content="Book your comprehensive furnace service Tsawwassen with certified technicians, clear pricing, and dependable results. Contact Airlinx Heating today." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/tsawwassen/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Top-Rated HVAC and Furnace Service Tsawwassen - Airlinx"
+        description="Book your comprehensive furnace service Tsawwassen with certified technicians, clear pricing, and dependable results. Contact Airlinx Heating today."
+        canonical="https://airlinxheating.ca/tsawwassen/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

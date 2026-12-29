@@ -1,8 +1,7 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
 import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
+import { BlueFilledBtn, CommonBanner, SeoHead } from '../components/components'
 import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import WhiteRockLoc from '../public/white-rock/white-rock.webp'
@@ -71,13 +70,12 @@ const WhiteRock = () => {
 
   return (
     <>
-      <Head>
-        <title>Boiler and Furnace Repair White Rock - Airlinx Heating</title>
-        <meta name="description" content="Don't get left in the cold. Airlinx Heating provides fast boiler and furnace repair White Rock homeowners trust to bring back warm, safe comfort tonight." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/white-rock/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
+      <SeoHead
+        title="Boiler and Furnace Repair White Rock - Airlinx Heating"
+        description="Don't get left in the cold. Airlinx Heating provides fast boiler and furnace repair White Rock homeowners trust to bring back warm, safe comfort tonight."
+        canonical="https://airlinxheating.ca/white-rock/"
+      />
+      <JsonLd faqArr={arrayFaq} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

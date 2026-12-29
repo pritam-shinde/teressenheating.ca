@@ -1,6 +1,5 @@
 import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
-import { CommonBanner } from '../components/components'
+import { CommonBanner, SeoHead } from '../components/components'
 import Banner from '../public/faq/faq.webp'
 import { FaqAndForm } from '../sections/sections'
 
@@ -19,12 +18,11 @@ const FAQ = () => {
 
   return (
     <>
-      <Head>
-        <title>Common Questions About Heating & Cooling Service - Airlinx</title>
-        <meta name="description" content="Find quick answers to common home comfort questions. Airlinx Heating answers your FAQs about heating, furnace, AC lifespans, boilers & other services." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/faq/" />
-      </Head>
+      <SeoHead
+        title="Common Questions About Heating & Cooling Service - Airlinx"
+        description="Find quick answers to common home comfort questions. Airlinx Heating answers your FAQs about heating, furnace, AC lifespans, boilers & other services."
+        canonical="https://airlinxheating.ca/faq/"
+      />
       <main>
         <CommonBanner bg={Banner} title="Frequently Asked Questions" color="#fff" />
         <section>

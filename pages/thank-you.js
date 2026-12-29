@@ -1,18 +1,18 @@
 import React from 'react'
 import { Box, Button, Container, Typography } from '@mui/material'
 import CheckCircleOutlineIcon from '@mui/icons-material/CheckCircleOutline'
-import Head from 'next/head'
 import Link from 'next/link'
+import { SeoHead } from '../components/components'
 
 const ThankYou = () => {
   return (
     <>
-      <Head>
-        <title>Thank You - Airlinx Furnace Heating & AC HVAC Ltd.</title>
-        <meta name="description" content="Thank you for contacting Airlinx. We have received your request and will get back to you shortly." />
-        <meta name="robots" content="noindex, nofollow" />
-        <link rel="canonical" href="https://airlinxheating.ca/thank-you/" />
-      </Head>
+      <SeoHead
+        title="Thank You - Airlinx Heating, Cooling & Plumbing Ltd."
+        description="Thank you for contacting Airlinx Heating, Cooling & Plumbing Ltd. We have received your request and will get back to you shortly."
+        robots="noindex, nofollow"
+        canonical="https://airlinxheating.ca/thank-you/"
+      />
       <main>
         <Box
           display="flex"
