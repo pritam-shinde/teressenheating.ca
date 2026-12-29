@@ -540,4 +540,10 @@
         <changefreq>daily</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://airlinxheating.ca/blog/why-regular-boiler-servicing-is-important/</loc>
+        <lastmod>2026-12-29T05:25:30.000Z</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.7</priority>
+    </url>
 </urlset>

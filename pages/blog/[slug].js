@@ -116,7 +116,7 @@ const SingleBlog = ({ data, sidebarBlogs = [], category = [] }) => {
                                                     <Box>
                                                         {
                                                             blog.content ? blog.content.rendered ? <>
-                                                                <Box dangerouslySetInnerHTML={{ __html: blog.content.rendered }} />
+                                                                <Box className="blog-article-content" dangerouslySetInnerHTML={{ __html: blog.content.rendered }} />
                                                             </> : null : null
                                                         }
                                                     </Box>

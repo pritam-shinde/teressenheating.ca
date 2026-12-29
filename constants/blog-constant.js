@@ -17,7 +17,8 @@ export const blog_slugs = {
     "how-to-lower-heating-bill": true,
     "furnace-maintenance-checklist": true,
     "tankless-water-heater-maintenance-tips": true,
-    "how-to-organize-your-furnace-room": true
+    "how-to-organize-your-furnace-room": true,
+    "why-regular-boiler-servicing-is-important": true
 };
 
 export const blog_slugs_string = Object.keys(blog_slugs).join(",");
