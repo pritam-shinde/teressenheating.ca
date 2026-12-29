@@ -1,136 +1,340 @@
-import { Box, Container, Grid, Typography } from '@mui/material'
-import Head from 'next/head'
-import Image from "next/image"
 import Link from 'next/link'
-import { BlueFilledBtn, CommonBanner } from '../components/components'
-import JsonLd from '../components/JsonLd'
 import Banner from '../public/areas/area2.webp'
 import VancouverLoc from '../public/vancouver/vancouver.webp'
-import { CertificationSlider, Different, FaqAndForm, Locations } from '../sections/sections'
+import { AreaServiceLayout } from '../sections/sections'
 
-const Vancouver = () => {
+const inlineLinkStyle = {
+  color: 'var(--blue)',
+  fontWeight: 600,
+  textDecoration: 'underline'
+}
 
-  const makeDiff = ["Licensed technicians.", "We give competitor price match guarantee", "We service all major brands and areas.", "We give you 24*7*365 days of assistance", "We have over 2 decades of work experience.", "We assure comfort."]
-
-  const arrayFaq = [
-    { id: "faq-1", que: "What HVAC services do you provide in Vancouver?", ans: "We offer complete Vancouver HVAC services, including heating, cooling, heat pumps, water heaters, system installations, repairs, and preventative maintenance for residential and commercial properties.", list: null },
-    { id: "faq-2", que: "Do you provide emergency heating and air conditioning services in Vancouver?", ans: "Yes, our team offers prompt heating service Vancouver and air conditioning service Vancouver to restore comfort quickly when your HVAC system breaks down.", list: null },
-    { id: "faq-3", que: "Do you service heat pumps in Vancouver?", ans: "Absolutely. We provide heat pump service Vancouver, including seasonal maintenance, diagnostics, and heat pump repair services Vancouver to keep your system operating efficiently year-round.", list: null },
-    { id: "faq-4", que: "Can you repair and maintain water heaters in Vancouver?", ans: "Yes, we provide Vancouver water heater repair service, water heater service Vancouver, and tankless water heater service Vancouver for reliable hot water in homes and businesses.", list: null },
-    { id: "faq-5", que: "Do you offer HVAC installation for homes and businesses in Vancouver?", ans: "Yes, we provide HVAC installation and services Vancouver, including heating, cooling, and commercial HVAC maintenance services Vancouver. We also serve nearby communities with heating and cooling services North Vancouver.", list: null },
-  ]
-
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Heating Services Vancouver",
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "Airlinx Heating, Cooling & Plumbing Ltd.",
-      "image": "https://heating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fvancouver.80604495.webp&w=1920&q=75",
-      "@id": "https://airlinxheating.ca/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Fvancouver.80604495.webp&w=1920&q=75",
-      "url": "https://airlinxheating.ca/vancouver/",
-      "telephone": "+1-604-363-6622",
-      "priceRange": "$$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "201-3701 Hastings St",
-        "addressLocality": "Burnaby",
-        "addressRegion": "BC",
-        "postalCode": "V5C 2H6",
-        "addressCountry": "CA"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "Vancouver"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 49.265842,
-        "longitude": -123.0035841
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday"
-        ],
-        "opens": "08:00",
-        "closes": "18:00"
-      },
-      "sameAs": [
-        "https://www.facebook.com/profile.php?id=100088431184715",
-        "https://twitter.com/BaymanShawqi",
-        "https://www.pinterest.com.au/airlinxheating/"
+const vancouverData = {
+  cityName: 'Vancouver',
+  serviceType: 'Plumbing, Heating & Cooling Services Vancouver',
+  meta: {
+    title: 'Plumbing Services Vancouver | Heating & Cooling | Airlinx',
+    description:
+      'Plumbing services Vancouver homeowners can reach 24/7, plus heating, heat pump & water heater service from Airlinx Heating, Cooling & Plumbing Ltd.',
+    canonical: 'https://airlinxheating.ca/vancouver/',
+    ogImage: 'https://airlinxheating.ca/vancouver/vancouver.webp'
+  },
+  banner: {
+    bg: Banner,
+    title: 'Plumbing Services Vancouver, With Heating and Cooling Under One Roof'
+  },
+  intro: {
+    image: VancouverLoc,
+    imageAlt: 'Plumbing, heating and cooling services in Vancouver, BC',
+    imageTitle: 'Vancouver Plumbing & HVAC Services',
+    heading: 'Your Local Plumbing and Heating Company in Vancouver',
+    paragraphs: [
+      'A leaking tank in Kitsilano. A cold furnace in Renfrew. A top-floor Yaletown condo that won’t cool down in July. Airlinx Heating, Cooling & Plumbing Ltd. handles all three, so you make one call instead of three.',
+      'Our plumbing services for Vancouver property owners are backed by licensed technicians, upfront pricing, and 24/7 emergency response.'
+    ],
+    primaryCta: {
+      label: 'Call 604-363-6622',
+      href: 'tel:604-363-6622',
+      isTel: true
+    },
+    secondaryCta: {
+      label: 'Request a Free Quote',
+      href: '/contact-us/'
+    }
+  },
+  serviceSections: [
+    {
+      id: 'plumbing-services',
+      variant: 'cards',
+      heading: 'Plumbing Services in Vancouver',
+      intro:
+        'From sudden leaks to cold showers, plumbing problems can disrupt your whole day. Airlinx helps Vancouver homes and businesses get water and hot water systems working again.',
+      background: '#f8fafc',
+      accentColor: 'var(--blue)',
+      cards: [
+        {
+          icon: 'plumbing',
+          title: '24 Hour Plumbing Service Vancouver',
+          description:
+            'Burst pipes and failed water heaters don’t wait for business hours. Our 24-hour plumbing service line in Vancouver is open every day, including holidays. If water is escaping, shut off your main valve while you wait.'
+        },
+        {
+          icon: 'water',
+          title: 'Water Heater Service',
+          description:
+            'No hot water, rusty water, or a rumbling tank are signs to book a water heater service. We check the key parts, then tell you whether repair or replacement makes more sense.'
+        },
+        {
+          icon: 'tune',
+          title: 'Service For Tankless Water Heater Units',
+          description: (
+            <>
+              We clean inlet filters, flush units where needed, check venting and diagnose error codes.{' '}
+              <Link href="/tankless-water-heaters/" style={inlineLinkStyle}>
+                Explore tankless water heaters
+              </Link>
+              .
+            </>
+          )
+        }
+      ]
+    },
+    {
+      id: 'heating-services',
+      variant: 'split-list',
+      heading: 'Heating Services in Vancouver',
+      intro: (
+        <>
+          Vancouver’s damp winters make a failed system feel colder fast. Our{' '}
+          <Link href="/heating-services/" style={inlineLinkStyle}>
+            heating services in Vancouver
+          </Link>{' '}
+          cover repairs, upkeep, and new equipment.
+        </>
+      ),
+      background: '#ffffff',
+      accentColor: 'var(--navy)',
+      cards: [
+        {
+          icon: 'build',
+          title: 'Heating Repair Vancouver BC',
+          description:
+            'Short cycling, uneven rooms or odd noises point to a fault. For heating repair Vancouver BC homes can count on, we diagnose first and confirm the price before work starts.'
+        },
+        {
+          icon: 'emergency',
+          title: 'Emergency Heating Service',
+          description:
+            'If your heat quits overnight, our Emergency Heating Service is available 24/7. Before calling, check the thermostat batteries, furnace switch, breaker, and filter.'
+        },
+        {
+          icon: 'tune',
+          title: 'Heating Maintenance Vancouver',
+          description:
+            'Book heating maintenance visits in Vancouver in late summer or early fall. An annual tune-up helps catch worn parts early and may be required by your warranty.'
+        },
+        {
+          icon: 'heating',
+          title: 'Furnace Services',
+          description: (
+            <>
+              Our{' '}
+              <Link href="/furnace/" style={inlineLinkStyle}>
+                furnace services
+              </Link>{' '}
+              cover installation, repair and tune-ups, from sizing a new unit to fixing ignition, blower and airflow problems.
+            </>
+          )
+        },
+        {
+          icon: 'fireplace',
+          title: 'Fireplace Services',
+          description: (
+            <>
+              We help with ignition problems, uneven flames, dirty glass, and routine{' '}
+              <Link href="/fireplace/" style={inlineLinkStyle}>
+                fireplace servicing
+              </Link>
+              . If you smell gas, leave the building, then call 911 or FortisBC’s emergency line.
+            </>
+          )
+        }
+      ]
+    },
+    {
+      id: 'air-conditioning-services',
+      variant: 'bento-cooling',
+      heading: 'Air Conditioning Services',
+      intro: (
+        <>
+          Since the 2021 heat dome, many households treat cooling as a safety need. Our{' '}
+          <Link href="/air-conditioning-service/" style={inlineLinkStyle}>
+            air conditioning services
+          </Link>{' '}
+          in Vancouver cover central and ductless systems, including AC repair, installation and maintenance.
+        </>
+      ),
+      background: '#f8fafc',
+      accentColor: 'var(--blue)',
+      cards: [
+        {
+          icon: 'cooling',
+          title: 'AC Installation',
+          href: '/ac-installation/',
+          description:
+            'The right air conditioner should match your space, not just your budget. We assess room sizes, ductwork and electrical capacity before recommending a central or ductless system.'
+        },
+        {
+          icon: 'handyman',
+          title: 'AC Repair',
+          href: '/ac-repair/',
+          description: (
+            <>
+              Warm air, weak airflow, water leaks or unusual noises mean your system needs attention. We find the cause and confirm the price before starting the repair.{' '}
+              <Link href="/contact-us/" style={inlineLinkStyle}>
+                Book AC repair
+              </Link>
+              .
+            </>
+          )
+        },
+        {
+          icon: 'tune',
+          title: 'AC Maintenance',
+          href: '/air-conditioning-maintenance/',
+          description:
+            'A spring tune-up gets your system ready before the first hot spell. We check filters, coils, refrigerant performance, drainage and controls.'
+        },
+        {
+          icon: 'thermostat',
+          title: 'Heat Pump Service',
+          href: '/heat-pump/',
+          description:
+            'A heat pump cools in summer and heats in winter. Our Heat Pump Service includes sizing, installation, seasonal maintenance and repair.'
+        },
+        {
+          icon: 'verified',
+          title: 'High-Efficiency Heating and Cooling in Vancouver, BC',
+          description: (
+            <>
+              The right high-efficiency heating and cooling in Vancouver, BC, depends on your insulation, ductwork, and electrical capacity. Rebate rules change, so check our{' '}
+              <Link href="/heat-pump-rebate/" style={inlineLinkStyle}>
+                heat pump rebate page
+              </Link>{' '}
+              before you buy.
+            </>
+          )
+        }
+      ]
+    },
+    {
+      id: 'boiler-services',
+      variant: 'editorial-columns',
+      heading: 'Boiler Services',
+      intro: (
+        <>
+          Many character homes and older apartment buildings rely on boilers for radiator or in-floor heat. Our{' '}
+          <Link href="/boiler-services/" style={inlineLinkStyle}>
+            boiler services
+          </Link>{' '}
+          keep them working.
+        </>
+      ),
+      background: '#ffffff',
+      accentColor: 'var(--navy)',
+      cards: [
+        {
+          icon: 'build',
+          title: 'Boiler Installation',
+          href: '/boilers-installation/',
+          description:
+            'We size new boilers to your home’s heat loss and explain standard, combination, and high-efficiency options.'
+        },
+        {
+          icon: 'handyman',
+          title: 'Boiler Repair',
+          href: '/boiler-repair/',
+          description:
+            'Cold radiators, banging pipes or falling pressure need prompt boiler repair. We confirm the price before fixing the fault.'
+        },
+        {
+          icon: 'tune',
+          title: 'Boiler Maintenance',
+          href: '/boilers-maintenance/',
+          description:
+            'An annual boiler maintenance visit checks combustion, venting, pressure, the pump and safety controls.'
+        }
       ]
     }
-  };
+  ],
+  commercialHighlight: {
+    heading: 'Commercial Heating and Cooling in Vancouver',
+    description:
+      'Restaurants, offices, retail stores and strata buildings can’t afford long shutdowns. We provide commercial heating and cooling in Vancouver with planned maintenance, repairs and equipment replacement.',
+    ctaLabel: 'See commercial HVAC',
+    ctaHref: '/commercial-hvac/'
+  },
+  neighbourhoods: {
+    heading: 'Vancouver Heating & Cooling Services for Every Neighbourhood',
+    intro: 'Homes here vary block by block, and the job changes with them:',
+    items: [
+      {
+        area: 'Kitsilano, Mount Pleasant and Grandview-Woodland:',
+        details: 'Character homes often have older piping, limited duct space and dated electrical panels.'
+      },
+      {
+        area: 'Downtown, Yaletown and the West End:',
+        details: 'Condo and apartment work usually needs strata approval and booked building access.'
+      },
+      {
+        area: 'Kerrisdale, Dunbar and Shaughnessy:',
+        details: 'Larger homes may need zoned heating, boiler expertise or more than one system.'
+      },
+      {
+        area: 'East Vancouver, Marpole and Hastings-Sunrise:',
+        details: 'Basement suites add demand on hot water and heating.'
+      }
+    ],
+    footer: 'Our Vancouver heating & cooling services are planned around these differences.'
+  },
+  whyChoose: {
+    heading: 'Why Choose Airlinx',
+    intro: 'People comparing plumbing and heating companies Vancouver-wide should look for proof, not promises. Airlinx offers:',
+    bullets: [
+      'Licensed technicians with over two decades of experience',
+      'Upfront pricing and a competitor price match guarantee',
+      'Service for all major brands',
+      '24/7 assistance, 365 days a year'
+    ],
+    footer:
+      'As a heating company Vancouver customers can reach from our nearby Burnaby office, we provide HVAC Service Vancouver wide, from small repairs to full replacements. Whatever heating and cooling service in Vancouver you need, we’ll explain your options first.'
+  },
+  faqs: [
+    {
+      id: 'faq-1',
+      que: 'How quickly can you reach me in an emergency?',
+      ans: 'Arrival time depends on your location, traffic, and call volume. Phone us, and we’ll give you a realistic estimate.',
+      list: null
+    },
+    {
+      id: 'faq-2',
+      que: 'Do I need a permit for a new heat pump or water heater?',
+      ans: 'Many installations do. Requirements depend on the equipment and the work involved, so ask us to confirm them in your quote.',
+      list: null
+    },
+    {
+      id: 'faq-3',
+      que: 'Should I repair or replace my water heater?',
+      ans: 'Age, leak location, and repair cost decide it. A leaking tank usually needs replacement, while a faulty valve or element can often be repaired.',
+      list: null
+    },
+    {
+      id: 'faq-4',
+      que: 'Can you work in a strata building?',
+      ans: 'Yes. Send us your strata’s requirements and access rules when booking.',
+      list: null
+    }
+  ],
+  bottomCta: {
+    heading: 'Book Your Vancouver Service',
+    description: 'Get plumbing services Vancouver homes and businesses can rely on, day or night.',
+    primaryCta: {
+      label: 'Call 604-363-6622',
+      href: 'tel:604-363-6622',
+      isTel: true
+    },
+    secondaryCta: {
+      label: 'Book an Appointment Online',
+      href: '/contact-us/'
+    }
+  },
+  showBrandSlider: false,
+  showCertifications: true,
+  showLocations: true
+}
 
-
-
-  return (
-    <>
-      <Head>
-        <title>Reliable HVAC Service Vancouver - Airlinx Heating</title>
-        <meta name="description" content="Fully certified heating, cooling and HVAC Service Vancouver. Enjoy transparent upfront pricing on all maintenance & repair work for homes & businesses." />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://airlinxheating.ca/vancouver/" />
-        <JsonLd faqArr={arrayFaq} />
-      </Head>
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(serviceSchema)
-        }}
-      />
-
-      <main>
-        <CommonBanner bg={Banner} title="HVAC Service Vancouver - Book Your Service" color="#fff" variant="h1" />
-        <section>
-          <Container maxWidth="xxl">
-            <Grid container>
-              <Grid item xs={12} md={10} className="mx-auto">
-                <Box py={3}>
-                  <Grid container spacing={3}>
-                    <Grid item xs={12} md={6}>
-                      <Image
-                        src={VancouverLoc}
-                        alt="vancouver science world"
-                        title='vancouver science world'
-                        sizes="100vw"
-                        style={{
-                          width: "100%",
-                          height: "auto",
-                          maxWidth: "100%",
-                          height: "auto"
-                        }} />
-                    </Grid>
-                    <Grid item xs={12} md={6}>
-                      <Typography variant='h2'>Airlinx Heating, Cooling &amp; Plumbing Ltd.&apos;s 24*7 heating services in Vancouver offer you a stress-free living</Typography>
-                      <Typography className='para'>Airlinx Heating, Cooling & Plumbing Ltd. and <a href="/blog/what-to-know-before-hiring-a-company-for-air-conditioning-maintenance-services-in-canada/">air conditioning services in Vancouver</a> are probably one of the best services you will get in the Vancouver area. Installation and replacement for central <Link href="/heating-services/">home heating systems</Link>, installation, repairs, and tune-ups are one of the best things that can happen to our clients.</Typography>
-                      <Typography className='para'>We provide <a href="/furnace/">professional furnace installation</a> from certified HVAC technicians near you, 24*7. We are the only <a href="/commercial-hvac/">HVAC suppliers in Vancouver</a> you can easily count on. Our heating services in Vancouver are undoubtedly the best. With great services, quick assistance, and timely help you can always lead a happy life.</Typography>
-                      <Box mt={3}>
-                        <BlueFilledBtn btnlink="/contact-us/" btnTitle="Book An Appointment" navlink={true} />
-                      </Box>
-                    </Grid>
-                  </Grid>
-                </Box>
-              </Grid>
-            </Grid>
-          </Container>
-        </section>
-        <Different title="What makes Airlinx Heating, Cooling & Plumbing Ltd. different?" titleVariant="h2" titleAlign="center" list={makeDiff} />
-        <CertificationSlider />
-        <Locations />
-        <FaqAndForm faq={true} faqBlackTitle="Frequently Asked" faqBlueTitle="Questions" faqtitleAlign="center" faqVariant="h2" faqArr={arrayFaq} form={true} formBlackTitle="Get a Free" formBlueTitle="Quote" formVariant="h2" formtitleAlign="center" />
-      </main>
-    </>
-  );
+const Vancouver = () => {
+  return <AreaServiceLayout {...vancouverData} />
 }
 
 export default Vancouver
