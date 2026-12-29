@@ -422,46 +422,14 @@ const AreaServiceLayout = ({
 
                   {trailingCard ? (
                     <Grid item xs={12}>
-                      <Box
-                        sx={{
-                          p: { xs: 2.75, sm: 3.5 },
-                          backgroundColor: '#ffffff',
-                          borderRadius: '8px',
-                          border: '1px solid #e2e8f0',
-                          display: 'flex',
-                          flexDirection: { xs: 'column', sm: 'row' },
-                          alignItems: { xs: 'flex-start', sm: 'center' },
-                          gap: { xs: 2, sm: 3 },
-                          boxShadow: '0 2px 10px rgba(0, 0, 0, 0.03)'
-                        }}
-                      >
-                        <Box
-                          sx={{
-                            width: 52,
-                            height: 52,
-                            borderRadius: '14px',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            backgroundColor: 'rgba(19, 148, 205, 0.12)',
-                            color: 'var(--blue)',
-                            flexShrink: 0
-                          }}
+                      <Box sx={{ mt: { xs: 1, md: 1.5 } }}>
+                        <CardHeading card={trailingCard} />
+                        <Typography
+                          className="para"
+                          sx={{ fontSize: '0.98rem !important', lineHeight: 1.78, color: '#555', m: 0 }}
                         >
-                          {(() => {
-                            const IconComp = ICON_MAP[trailingCard.icon] || VerifiedUser
-                            return <IconComp sx={{ fontSize: 28 }} />
-                          })()}
-                        </Box>
-                        <Box>
-                          <CardHeading card={trailingCard} />
-                          <Typography
-                            className="para"
-                            sx={{ fontSize: '0.98rem !important', lineHeight: 1.75, color: '#444', m: 0 }}
-                          >
-                            {trailingCard.description}
-                          </Typography>
-                        </Box>
+                          {trailingCard.description}
+                        </Typography>
                       </Box>
                     </Grid>
                   ) : null}
