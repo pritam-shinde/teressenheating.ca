@@ -173,15 +173,8 @@ const vancouverData = {
           icon: 'handyman',
           title: 'AC Repair',
           href: '/ac-repair/',
-          description: (
-            <>
-              Warm air, weak airflow, water leaks or unusual noises mean your system needs attention. We find the cause and confirm the price before starting the repair.{' '}
-              <Link href="/contact-us/" style={inlineLinkStyle}>
-                Book AC repair
-              </Link>
-              .
-            </>
-          )
+          description:
+            'Warm air, weak airflow, water leaks or unusual noises mean your system needs attention. We find the cause and confirm the price before starting the repair.'
         },
         {
           icon: 'tune',
