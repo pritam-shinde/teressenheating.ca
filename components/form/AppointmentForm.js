@@ -3,7 +3,18 @@ import { useRouter } from 'next/router'
 import { useRef, useState, useEffect } from 'react'
 import dynamic from 'next/dynamic'
 
-const ReCAPTCHA = dynamic(() => import('react-google-recaptcha'), { ssr: false })
+const ReCAPTCHA = dynamic(
+    () =>
+        import('react-google-recaptcha').then((mod) => {
+            const RC = mod.default || mod
+            const ReCAPTCHAWrapper = ({ forwardedRef, ...props }) => (
+                <RC ref={forwardedRef} {...props} />
+            )
+            ReCAPTCHAWrapper.displayName = 'ReCAPTCHAWrapper'
+            return ReCAPTCHAWrapper
+        }),
+    { ssr: false }
+)
 
 const AppointmentForm = () => {
     const router = useRouter()
@@ -153,7 +164,7 @@ const AppointmentForm = () => {
                     message: "",
                 })
                 setRecaptchaToken("")
-                if (recaptchaRef.current) {
+                if (recaptchaRef.current?.reset) {
                     recaptchaRef.current.reset()
                 }
                 router.push('/thank-you/')
@@ -370,7 +381,7 @@ const AppointmentForm = () => {
                         <div className='form-group mb-3 d-flex flex-column align-items-start' style={{ minHeight: '78px' }}>
                             {loadRecaptcha && (
                                 <ReCAPTCHA
-                                    ref={recaptchaRef}
+                                    forwardedRef={recaptchaRef}
                                     sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}
                                     onChange={(token) => {
                                         setRecaptchaToken(token || "")
