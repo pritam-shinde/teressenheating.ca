@@ -377,12 +377,12 @@ const AreaServiceLayout = ({
                             height: '100%',
                             p: { xs: 2.5, sm: 3 },
                             backgroundColor: '#ffffff',
-                            borderRadius: '14px',
-                            border: '1px solid #dbeafe',
+                            borderRadius: '8px',
+                            border: '1px solid #e2e8f0',
                             display: 'flex',
                             alignItems: 'flex-start',
                             gap: 2,
-                            boxShadow: '0 4px 14px rgba(19, 148, 205, 0.05)',
+                            boxShadow: '0 2px 10px rgba(0, 0, 0, 0.03)',
                             transition: 'transform 0.25s ease, border-color 0.25s ease',
                             '&:hover': {
                               transform: 'translateY(-3px)',
@@ -426,14 +426,13 @@ const AreaServiceLayout = ({
                         sx={{
                           p: { xs: 2.75, sm: 3.5 },
                           backgroundColor: '#ffffff',
-                          borderRadius: '16px',
-                          border: '1px solid #bae6fd',
-                          borderLeft: '6px solid var(--blue)',
+                          borderRadius: '8px',
+                          border: '1px solid #e2e8f0',
                           display: 'flex',
                           flexDirection: { xs: 'column', sm: 'row' },
                           alignItems: { xs: 'flex-start', sm: 'center' },
                           gap: { xs: 2, sm: 3 },
-                          boxShadow: '0 6px 20px rgba(19, 148, 205, 0.07)'
+                          boxShadow: '0 2px 10px rgba(0, 0, 0, 0.03)'
                         }}
                       >
                         <Box
@@ -616,7 +615,102 @@ const AreaServiceLayout = ({
       )
     }
 
-    // DEFAULT VARIANT ('cards'): Clean 3-column elevated feature cards
+    // PLAIN NO-CARD NO-ICON STACKED LIST WITH OPTIONAL SIDE IMAGE ('plain-columns')
+    if (variant === 'plain-columns') {
+      const bgColor = sec.background || '#f8fafc'
+
+      return (
+        <section
+          key={sec.id || secIdx}
+          className="py-md-5 py-4"
+          style={{ backgroundColor: bgColor }}
+        >
+          <Container maxWidth="xxl">
+            <Grid container>
+              <Grid item xs={12} md={10} className="mx-auto">
+                <Grid
+                  container
+                  spacing={{ xs: 3.5, md: 5 }}
+                  alignItems="center"
+                >
+                  <Grid item xs={12} md={sec.sideImage ? 7 : 12}>
+                    <Box mb={{ xs: 2.5, md: 3.5 }}>
+                      <SectionalHeading simpletext={sec.heading} variant="h2" />
+                      {sec.intro ? (
+                        <Typography
+                          className="para"
+                          sx={{
+                            mt: 1.5,
+                            fontSize: '1.04rem !important',
+                            lineHeight: 1.8,
+                            maxWidth: sec.sideImage ? '100%' : '900px'
+                          }}
+                        >
+                          {sec.intro}
+                        </Typography>
+                      ) : null}
+                    </Box>
+
+                    {cards.length > 0 ? (
+                      <Box
+                        sx={{
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: 3,
+                          maxWidth: sec.sideImage ? '100%' : '920px'
+                        }}
+                      >
+                        {cards.map((card, cardIdx) => (
+                          <Box key={cardIdx}>
+                            <CardHeading card={card} />
+                            <Typography
+                              className="para"
+                              sx={{
+                                fontSize: '0.98rem !important',
+                                lineHeight: 1.78,
+                                color: '#555',
+                                m: 0
+                              }}
+                            >
+                              {card.description}
+                            </Typography>
+                          </Box>
+                        ))}
+                      </Box>
+                    ) : null}
+                  </Grid>
+
+                  {sec.sideImage ? (
+                    <Grid item xs={12} md={5}>
+                      <Box
+                        sx={{
+                          borderRadius: '8px',
+                          overflow: 'hidden',
+                          border: '1px solid #e2e8f0',
+                          boxShadow: '0 4px 16px rgba(16, 19, 45, 0.06)',
+                          backgroundColor: '#ffffff'
+                        }}
+                      >
+                        <Image
+                          src={sec.sideImage}
+                          alt={sec.sideImageAlt || sec.heading}
+                          title={sec.sideImageTitle || sec.heading}
+                          sizes="(max-width: 900px) 100vw, 40vw"
+                          style={{ width: '100%', height: 'auto', display: 'block' }}
+                        />
+                      </Box>
+                    </Grid>
+                  ) : null}
+                </Grid>
+              </Grid>
+            </Grid>
+          </Container>
+        </section>
+      )
+    }
+
+    // DEFAULT VARIANT ('cards') & SINGLE CARD LIST ('open-grid')
+    const isOpenGrid = variant === 'open-grid'
     const bgColor = sec.background || '#f8fafc'
     const cardBg = bgColor === '#f8fafc' ? '#ffffff' : '#f8fafc'
 
@@ -629,7 +723,7 @@ const AreaServiceLayout = ({
         <Container maxWidth="xxl">
           <Grid container>
             <Grid item xs={12} md={10} className="mx-auto">
-              <Box mb={{ xs: 3, md: 4 }}>
+              <Box mb={{ xs: 3, md: 4.5 }}>
                 <SectionalHeading simpletext={sec.heading} variant="h2" />
                 {sec.intro ? (
                   <Typography
@@ -647,72 +741,131 @@ const AreaServiceLayout = ({
               </Box>
 
               {cards.length > 0 ? (
-                <Grid container spacing={3} alignItems="stretch">
-                  {cards.map((card, cardIdx) => {
-                    const IconComp = ICON_MAP[card.icon] || Build
-                    const gridSizes = getCardGridSizes(cards.length, cardIdx)
-
-                    return (
-                      <Grid
-                        item
-                        xs={gridSizes.xs}
-                        sm={gridSizes.sm}
-                        md={gridSizes.md}
-                        key={cardIdx}
-                      >
+                isOpenGrid ? (
+                  <Box
+                    sx={{
+                      p: { xs: 2.5, sm: 3.5, md: 4 },
+                      backgroundColor: cardBg,
+                      borderRadius: '8px',
+                      border: '1px solid #e2e8f0',
+                      boxShadow: '0 2px 10px rgba(0,0,0,0.03)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 2.75
+                    }}
+                  >
+                    {cards.map((card, cardIdx) => {
+                      const IconComp = ICON_MAP[card.icon] || Build
+                      return (
                         <Box
+                          key={cardIdx}
                           sx={{
-                            height: '100%',
-                            p: { xs: 2.5, md: 3, lg: 3.25 },
-                            backgroundColor: cardBg,
-                            borderRadius: '16px',
-                            border: '1px solid #e2e8f0',
-                            borderTop: `4px solid ${accent}`,
-                            boxShadow: '0 4px 18px rgba(0,0,0,0.03)',
                             display: 'flex',
-                            flexDirection: 'column',
-                            transition: 'transform 0.25s ease, box-shadow 0.25s ease',
-                            '&:hover': {
-                              transform: 'translateY(-4px)',
-                              boxShadow: '0 12px 26px rgba(19, 148, 205, 0.1)'
-                            }
+                            alignItems: 'flex-start',
+                            gap: { xs: 2, sm: 2.5 }
                           }}
                         >
                           <Box
                             sx={{
-                              width: 46,
-                              height: 46,
-                              borderRadius: '12px',
+                              width: 44,
+                              height: 44,
+                              borderRadius: '10px',
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'center',
                               backgroundColor: 'rgba(19, 148, 205, 0.1)',
                               color: accent,
-                              mb: 2,
-                              flexShrink: 0
+                              flexShrink: 0,
+                              mt: '2px'
                             }}
                           >
-                            <IconComp sx={{ fontSize: 25 }} />
+                            <IconComp sx={{ fontSize: 23 }} />
                           </Box>
+                          <Box>
+                            <CardHeading card={card} />
+                            <Typography
+                              className="para"
+                              sx={{
+                                fontSize: '0.98rem !important',
+                                lineHeight: 1.75,
+                                color: '#555',
+                                m: 0
+                              }}
+                            >
+                              {card.description}
+                            </Typography>
+                          </Box>
+                        </Box>
+                      )
+                    })}
+                  </Box>
+                ) : (
+                  <Grid container spacing={3} alignItems="stretch">
+                    {cards.map((card, cardIdx) => {
+                      const IconComp = ICON_MAP[card.icon] || Build
+                      const gridSizes = getCardGridSizes(cards.length, cardIdx)
 
-                          <CardHeading card={card} />
-
-                          <Typography
-                            className="para"
+                      return (
+                        <Grid
+                          item
+                          xs={gridSizes.xs}
+                          sm={gridSizes.sm}
+                          md={gridSizes.md}
+                          key={cardIdx}
+                        >
+                          <Box
                             sx={{
-                              fontSize: '0.96rem !important',
-                              lineHeight: 1.72,
-                              color: '#555',
-                              m: 0
+                              height: '100%',
+                              p: { xs: 2.5, md: 3, lg: 3.25 },
+                              backgroundColor: cardBg,
+                              borderRadius: '8px',
+                              border: '1px solid #e2e8f0',
+                              boxShadow: '0 2px 10px rgba(0,0,0,0.03)',
+                              display: 'flex',
+                              flexDirection: 'column',
+                              transition: 'transform 0.25s ease, box-shadow 0.25s ease',
+                              '&:hover': {
+                                transform: 'translateY(-3px)',
+                                boxShadow: '0 8px 20px rgba(0, 0, 0, 0.06)'
+                              }
                             }}
                           >
-                            {card.description}
-                          </Typography>
-                        </Box>
-                      </Grid>
-                    )
-                  })}
-                </Grid>
+                            <Box
+                              sx={{
+                                width: 46,
+                                height: 46,
+                                borderRadius: '12px',
+                                display: 'flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                backgroundColor: 'rgba(19, 148, 205, 0.1)',
+                                color: accent,
+                                mb: 2,
+                                flexShrink: 0
+                              }}
+                            >
+                              <IconComp sx={{ fontSize: 25 }} />
+                            </Box>
+
+                            <CardHeading card={card} />
+
+                            <Typography
+                              className="para"
+                              sx={{
+                                fontSize: '0.96rem !important',
+                                lineHeight: 1.72,
+                                color: '#555',
+                                m: 0
+                              }}
+                            >
+                              {card.description}
+                            </Typography>
+                          </Box>
+                        </Grid>
+                      )
+                    })}
+                  </Grid>
+                )
               ) : null}
             </Grid>
           </Grid>
@@ -872,61 +1025,63 @@ const AreaServiceLayout = ({
         {/* SECTION 2..N: Configurable Service Sections With Varied Layouts */}
         {serviceSections.map((sec, secIdx) => renderServiceSection(sec, secIdx))}
 
-        {/* SECTION: Commercial HVAC Open Split Band */}
+        {/* SECTION: Commercial HVAC Highlight Card (Matches Page Card Styling) */}
         {commercialHighlight ? (
-          <section
-            style={{
-              backgroundColor: '#f1f5f9',
-              paddingTop: 'clamp(44px, 5vw, 68px)',
-              paddingBottom: 'clamp(44px, 5vw, 68px)'
-            }}
-          >
+          <section className="py-md-5 py-4" style={{ backgroundColor: '#f8fafc' }}>
             <Container maxWidth="xxl">
               <Grid container>
                 <Grid item xs={12} md={10} className="mx-auto">
-                  <Grid container spacing={3} alignItems="center">
-                    <Grid item xs={12} md={8}>
-                      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1.5 }}>
+                  <Box
+                    p={{ xs: 3, sm: 4, md: 4.5 }}
+                    sx={{
+                      backgroundColor: '#ffffff',
+                      borderRadius: '8px',
+                      border: '1px solid #e2e8f0',
+                      boxShadow: '0 2px 10px rgba(0,0,0,0.03)'
+                    }}
+                  >
+                    <Grid container spacing={3} alignItems="center">
+                      <Grid item xs={12} md={8}>
                         <Box
                           sx={{
-                            width: 44,
-                            height: 44,
-                            borderRadius: '10px',
+                            width: 46,
+                            height: 46,
+                            borderRadius: '12px',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            backgroundColor: 'var(--navy)',
-                            color: '#ffffff',
-                            flexShrink: 0
+                            backgroundColor: 'rgba(19, 148, 205, 0.1)',
+                            color: 'var(--blue)',
+                            mb: 2
                           }}
                         >
-                          <Apartment sx={{ fontSize: 23 }} />
+                          <Apartment sx={{ fontSize: 25 }} />
                         </Box>
                         <SectionalHeading simpletext={commercialHighlight.heading} variant="h2" />
-                      </Box>
-                      <Typography
-                        className="para"
-                        sx={{ fontSize: '1.04rem !important', lineHeight: 1.8, color: '#475569 !important', m: 0 }}
+                        <Typography
+                          className="para"
+                          sx={{ mt: 1.25, fontSize: '1.03rem !important', lineHeight: 1.8, color: '#555', mb: 0 }}
+                        >
+                          {commercialHighlight.description}
+                        </Typography>
+                      </Grid>
+                      <Grid
+                        item
+                        xs={12}
+                        md={4}
+                        sx={{
+                          display: 'flex',
+                          justifyContent: { xs: 'flex-start', md: 'flex-end' }
+                        }}
                       >
-                        {commercialHighlight.description}
-                      </Typography>
+                        <BlueFilledBtn
+                          navlink={true}
+                          btnlink={commercialHighlight.ctaHref || '/commercial-hvac/'}
+                          btnTitle={commercialHighlight.ctaLabel || 'See commercial HVAC'}
+                        />
+                      </Grid>
                     </Grid>
-                    <Grid
-                      item
-                      xs={12}
-                      md={4}
-                      sx={{
-                        display: 'flex',
-                        justifyContent: { xs: 'flex-start', md: 'flex-end' }
-                      }}
-                    >
-                      <BlueFilledBtn
-                        navlink={true}
-                        btnlink={commercialHighlight.ctaHref || '/commercial-hvac/'}
-                        btnTitle={commercialHighlight.ctaLabel || 'See commercial HVAC'}
-                      />
-                    </Grid>
-                  </Grid>
+                  </Box>
                 </Grid>
               </Grid>
             </Container>
@@ -946,23 +1101,6 @@ const AreaServiceLayout = ({
                 <Grid item xs={12} md={10} className="mx-auto">
                   <Grid container spacing={{ xs: 3.5, md: 5 }} alignItems="flex-start">
                     <Grid item xs={12} lg={4}>
-                      <Box
-                        sx={{
-                          width: 48,
-                          height: 48,
-                          borderRadius: '14px',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          backgroundColor: 'rgba(56, 189, 248, 0.14)',
-                          border: '1px solid rgba(56, 189, 248, 0.35)',
-                          color: '#38bdf8',
-                          mb: 2
-                        }}
-                      >
-                        <LocationOn sx={{ fontSize: 25 }} />
-                      </Box>
-
                       <Typography
                         component="h2"
                         variant="h2"
@@ -1025,23 +1163,20 @@ const AreaServiceLayout = ({
                                 }
                               }}
                             >
-                              <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, mb: 1.25 }}>
-                                <LocationOn sx={{ color: '#38bdf8', fontSize: 20, flexShrink: 0 }} />
-                                <Typography
-                                  component="h3"
-                                  variant="h3"
-                                  sx={{
-                                    fontSize: '1.05rem !important',
-                                    fontWeight: '700 !important',
-                                    color: '#ffffff !important',
-                                    lineHeight: '1.35 !important',
-                                    textTransform: 'none !important',
-                                    m: 0
-                                  }}
-                                >
-                                  {(item.area || '').replace(/:\s*$/, '')}
-                                </Typography>
-                              </Box>
+                              <Typography
+                                component="h3"
+                                variant="h3"
+                                sx={{
+                                  fontSize: '1.05rem !important',
+                                  fontWeight: '700 !important',
+                                  color: '#ffffff !important',
+                                  lineHeight: '1.35 !important',
+                                  textTransform: 'none !important',
+                                  mb: 1.25
+                                }}
+                              >
+                                {(item.area || '').replace(/:\s*$/, '')}
+                              </Typography>
                               <Typography
                                 sx={{
                                   fontSize: '0.95rem !important',
@@ -1169,24 +1304,35 @@ const AreaServiceLayout = ({
 
         {/* Final Bottom Service Callout Band */}
         {bottomCta ? (
-          <section className="py-md-5 py-4" style={{ backgroundColor: '#f8fafc' }}>
+          <section className="py-md-5 py-4" style={{ backgroundColor: '#ffffff' }}>
             <Container maxWidth="xxl">
               <Grid container>
                 <Grid item xs={12} md={10} className="mx-auto">
                   <Box
                     p={{ xs: 3.5, sm: 4.5, md: 5.5 }}
                     sx={{
-                      background: 'linear-gradient(135deg, #02599a 0%, #1394cd 100%)',
-                      borderRadius: '18px',
-                      boxShadow: '0 14px 36px rgba(19, 148, 205, 0.22)',
+                      background: 'linear-gradient(135deg, #f3f9fd 0%, #e8f4fb 100%)',
+                      borderRadius: '12px',
+                      border: '1px solid #d4e8f5',
+                      boxShadow: '0 8px 24px rgba(16, 19, 45, 0.05)',
                       textAlign: 'center',
-                      '& .blueFilledBtn': {
-                        backgroundColor: '#ffffff !important',
-                        color: 'var(--navy) !important',
-                        borderColor: '#ffffff !important',
+                      '& .cta-primary .blueFilledBtn': {
+                        backgroundColor: 'var(--blue) !important',
+                        color: '#ffffff !important',
+                        borderColor: 'var(--blue) !important',
                         fontWeight: '700 !important'
                       },
-                      '& .blueFilledBtn:hover': {
+                      '& .cta-primary .blueFilledBtn:hover': {
+                        backgroundColor: '#0f7fb3 !important',
+                        borderColor: '#0f7fb3 !important'
+                      },
+                      '& .cta-secondary .blueFilledBtn': {
+                        backgroundColor: '#ffffff !important',
+                        color: 'var(--navy) !important',
+                        border: '1.5px solid var(--navy) !important',
+                        fontWeight: '700 !important'
+                      },
+                      '& .cta-secondary .blueFilledBtn:hover': {
                         backgroundColor: 'var(--navy) !important',
                         color: '#ffffff !important',
                         borderColor: 'var(--navy) !important'
@@ -1197,7 +1343,7 @@ const AreaServiceLayout = ({
                       component="h2"
                       variant="h2"
                       sx={{
-                        color: '#ffffff !important',
+                        color: 'var(--navy) !important',
                         fontSize: { xs: '1.5rem !important', md: '2rem !important' },
                         fontWeight: '700 !important',
                         mb: 1.5
@@ -1207,10 +1353,10 @@ const AreaServiceLayout = ({
                     </Typography>
                     <Typography
                       sx={{
-                        color: '#e2e8f0 !important',
+                        color: '#475569 !important',
                         fontSize: '1.05rem !important',
                         lineHeight: 1.7,
-                        maxWidth: '700px',
+                        maxWidth: '920px',
                         mx: 'auto',
                         mb: 3
                       }}
@@ -1226,20 +1372,24 @@ const AreaServiceLayout = ({
                       }}
                     >
                       {bottomCta.primaryCta ? (
-                        <BlueFilledBtn
-                          anchor={Boolean(bottomCta.primaryCta.isTel)}
-                          navlink={!bottomCta.primaryCta.isTel}
-                          btnlink={bottomCta.primaryCta.href}
-                          btnTitle={bottomCta.primaryCta.label}
-                        />
+                        <Box className="cta-primary">
+                          <BlueFilledBtn
+                            anchor={Boolean(bottomCta.primaryCta.isTel)}
+                            navlink={!bottomCta.primaryCta.isTel}
+                            btnlink={bottomCta.primaryCta.href}
+                            btnTitle={bottomCta.primaryCta.label}
+                          />
+                        </Box>
                       ) : null}
                       {bottomCta.secondaryCta ? (
-                        <BlueFilledBtn
-                          anchor={Boolean(bottomCta.secondaryCta.isTel)}
-                          navlink={!bottomCta.secondaryCta.isTel}
-                          btnlink={bottomCta.secondaryCta.href}
-                          btnTitle={bottomCta.secondaryCta.label}
-                        />
+                        <Box className="cta-secondary">
+                          <BlueFilledBtn
+                            anchor={Boolean(bottomCta.secondaryCta.isTel)}
+                            navlink={!bottomCta.secondaryCta.isTel}
+                            btnlink={bottomCta.secondaryCta.href}
+                            btnTitle={bottomCta.secondaryCta.label}
+                          />
+                        </Box>
                       ) : null}
                     </Box>
                   </Box>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Banner from '../public/areas/area2.webp'
 import VancouverLoc from '../public/vancouver/vancouver.webp'
+import VancouverPlumbingImg from '../public/vancouver/vancouver-plumbing-service.webp'
 import { AreaServiceLayout } from '../sections/sections'
 
 const inlineLinkStyle = {
@@ -45,10 +46,14 @@ const vancouverData = {
   serviceSections: [
     {
       id: 'plumbing-services',
-      variant: 'cards',
+      variant: 'plain-columns',
       heading: 'Plumbing Services in Vancouver',
       intro:
         'From sudden leaks to cold showers, plumbing problems can disrupt your whole day. Airlinx helps Vancouver homes and businesses get water and hot water systems working again.',
+      sideImage: VancouverPlumbingImg,
+      sideImageAlt:
+        'Licensed Airlinx technician servicing residential plumbing and tankless water heater piping in Vancouver',
+      sideImageTitle: 'Plumbing & Water Heater Service Vancouver',
       background: '#f8fafc',
       accentColor: 'var(--blue)',
       cards: [
@@ -81,7 +86,7 @@ const vancouverData = {
     },
     {
       id: 'heating-services',
-      variant: 'split-list',
+      variant: 'open-grid',
       heading: 'Heating Services in Vancouver',
       intro: (
         <>
@@ -209,7 +214,7 @@ const vancouverData = {
     },
     {
       id: 'boiler-services',
-      variant: 'editorial-columns',
+      variant: 'cards',
       heading: 'Boiler Services',
       intro: (
         <>
