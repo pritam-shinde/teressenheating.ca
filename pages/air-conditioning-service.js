@@ -154,11 +154,11 @@ const AirConditioningService = () => {
                         <SectionalHeading simpletext="Airlinx Heating, Cooling & Plumbing Ltd.: We provide superior air conditioning services" variant="h2" />
                         <Box mt={3}>
                           <Grid container>
-                            <Grid item xs={12} md={6}>
+                            <Grid item xs={12} md={12}>
                               <Typography className='para'>Our experts provide reliable and fast repairs of air conditioning services. We service all brands of heat pumps, central A/C, and all types of air conditioning systems.</Typography>
                               <Typography className='para'>We have been providing <a href="/blog/5-common-causes-to-do-regular-heating-and-air-conditioning-services/"> air conditioning services </a> for years to our clients. We are always available 24*7 for your quick assistance service. We meet your needs for routine air conditioning maintenance, air conditioning system replacement, and emergency air conditioning repairs. We also sell and install a wide range of high-efficiency air conditioning system that saves you money.</Typography>
                             </Grid>
-                            <Grid item xs={12} md={6}>
+                            {/* <Grid item xs={12} md={6}>
                               <Image
                                 src={Air}
                                 alt="Air Conditioning Service"
@@ -170,7 +170,7 @@ const AirConditioningService = () => {
                                   maxWidth: "100%",
                                   height: "auto"
                                 }} />
-                            </Grid>
+                            </Grid> */}
                           </Grid>
                         </Box>
                       </Container>
