@@ -124,11 +124,13 @@ const Service = () => {
                                                                 src={s1}
                                                                 alt="AC Remote"
                                                                 title='AC Remote'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainer}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>AC Installation & Replacement</Typography>
@@ -152,11 +154,13 @@ const Service = () => {
                                                                 src={s2}
                                                                 alt="AC Repair"
                                                                 title='AC Repair'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainer}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>AC Repairing</Typography>
@@ -179,12 +183,14 @@ const Service = () => {
                                                             <Image
                                                                 src={s3}
                                                                 alt="Airlinx Expert Technician Cooling Service"
-                                                                className='img-fluid'
                                                                 title='Airlinx Expert Technician Cooling Service'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainer}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>AC maintenance</Typography>
@@ -207,12 +213,14 @@ const Service = () => {
                                                             <Image
                                                                 src={CoolingService}
                                                                 alt="Air Conditioning Service"
-                                                                className='img-fluid'
                                                                 title='Air Conditioning Service'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainer}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>Air Conditioning Service</Typography>
@@ -257,11 +265,13 @@ const Service = () => {
                                                                 src={Furnace}
                                                                 alt="Furnace System"
                                                                 title='Furnace System'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainerRed}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>Furnaces</Typography>
@@ -285,11 +295,13 @@ const Service = () => {
                                                                 src={Boiler}
                                                                 alt="Trusted Service Partner for Boiler Installation"
                                                                 title='Trusted Service Partner for Boiler Installation'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainerRed}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>Boiler</Typography>
@@ -313,11 +325,13 @@ const Service = () => {
                                                                 src={Heatpump}
                                                                 alt="Certified Heat Pump Technician"
                                                                 title='Certified Heat Pump Technician'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainerRed}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>Heat Pump</Typography>
@@ -341,11 +355,13 @@ const Service = () => {
                                                                 src={Fireplace}
                                                                 alt="Professional Fireplace Central System"
                                                                 title='Professional Fireplace Central System'
-                                                                className='img-fluid'
-                                                                sizes="100vw"
+                                                                sizes="(max-width: 600px) 100vw, (max-width: 992px) 50vw, 33vw"
                                                                 style={{
                                                                     width: "100%",
-                                                                    height: "auto"
+                                                                    height: "100%",
+                                                                    aspectRatio: "1 / 1",
+                                                                    objectFit: "cover",
+                                                                    display: "block"
                                                                 }} />
                                                             <Box p={2} className={Styles.titleContainerRed}>
                                                                 <Typography variant='h3' className={`text-white ${Styles.sliderHeading}`}>Fireplace</Typography>
